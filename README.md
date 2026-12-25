@@ -126,27 +126,50 @@ El objetivo del modelo es **proyectar la cobertura vacunal anual para el horizon
 ```text
 lac-immunization-gap-analytics/
 ├── README.md                    # Documentación principal y marco epidemiológico
+├── run_pipeline.py              # Orquestador reproducible de extremo a extremo (Python + R)
 ├── requirements.txt             # Dependencias de Python
 ├── install_packages.R           # Script de instalación de paquetes R
+├── docs/
+│   └── METHODOLOGY.md           # Definiciones operativas y diccionario de datos
 ├── data/
-│   ├── raw/                     # Caché local del CSV y JSON de metadatos OWID
-│   └── processed/               # Series limpias, métricas de brechas y pronósticos
+│   ├── raw/                     # Caché local del CSV, JSON de metadatos y manifest.json
+│   └── processed/               # Series tidy, scorecards, resúmenes y pronósticos
 ├── python/
 │   ├── ingest/                  # Descarga directa, validación de esquema y metadatos
 │   ├── analytics/               # Cálculo de brechas IA2030, caídas YoY y recuperación
 │   ├── forecasting/             # Modelos statsmodels/scikit-learn y backtesting
 │   └── app_streamlit.py         # Dashboard interactivo en Streamlit + Plotly
-├── r/
-│   ├── 01_auditoria_eda.R       # Análisis exploratorio y validación estadística
-│   ├── 02_modelo_fable.R        # Pronósticos 2026–2030 con tsibble + fable (ETS/ARIMA)
-│   ├── 03_reporte_graficos.R    # Visualizaciones editoriales en ggplot2
-│   └── app_shiny/               # Dashboard epidemiológico en R Shiny (opcional/paralelo)
-└── docs/                        # Notas metodológicas y diccionario de datos
+└── r/
+    ├── 01_auditoria_eda.R       # Análisis exploratorio y validación estadística
+    ├── 02_analisis_brechas_global.R  # Resumen IA2030 y benchmark internacional
+    ├── 03_modelo_fable.R        # Pronósticos 2026–2030 con tsibble + fable (ETS/ARIMA)
+    └── app_shiny/               # Dashboard epidemiológico en R Shiny (opcional/paralelo)
 ```
 
 ---
 
-## 8. Limitaciones y Consideraciones Metodológicas
+## 8. Reproducibilidad y Ejecución Rápida (*Quickstart*)
+
+Para reproducir íntegramente el análisis desde cero en cualquier entorno con **Python $\ge 3.11$** y **R $\ge 4.4$**:
+
+```bash
+# 1. Crear entorno virtual e instalar dependencias de Python
+python -m venv .venv
+.venv\Scripts\activate        # En Linux/macOS: source .venv/bin/activate
+pip install -r requirements.txt
+
+# 2. Instalar paquetes de R
+Rscript install_packages.R
+
+# 3. Ejecutar el pipeline reproducible completo (ingesta + auditoría + métricas + resumen)
+python run_pipeline.py
+```
+
+Si ya cuentas con los datos descargados en `data/raw/`, puedes omitir la descarga con `python run_pipeline.py --skip-download`. Para consultar el detalle de variables y fórmulas, revisa [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
+
+---
+
+## 9. Limitaciones y Consideraciones Metodológicas
 
 * **Naturaleza de WUENIC:** Los datos son estimaciones anuales consolidadas por OMS/UNICEF a partir de reportes administrativos y encuestas; no representan registros nominales individuales ni permiten desagregación subnacional (distritos/municipios).
 * **Ausencia de denominador poblacional en este CSV:** El archivo refleja porcentajes de cobertura (`%`). Para estimar el número absoluto de niños no vacunados ("cero dosis"), debe cruzarse en una fase posterior con estimaciones de población infantil (p. ej., *UN World Population Prospects*).
@@ -154,10 +177,10 @@ lac-immunization-gap-analytics/
 
 ---
 
-## 9. Hoja de Ruta
+## 10. Hoja de Ruta
 
 - [x] **Fase 0:** Verificación de endpoints OWID (CSV + JSON de metadatos) y definición del marco epidemiológico en Python + R (`README.md`).
-- [ ] **Fase 1 — Entorno e Ingesta:** Instalación de Python y R, creación de `requirements.txt` / `install_packages.R`, descarga reproducible y auditoría de calidad de datos.
-- [ ] **Fase 2 — Motor Analítico:** Cálculo de brechas IA2030, caídas $\Delta \text{YoY}$ y tipología de recuperación post-pandemia.
+- [x] **Fase 1 — Entorno e Ingesta:** Instalación de Python y R, `requirements.txt`, `install_packages.R`, descarga reproducible con manifiesto `SHA-256` y auditoría de datos.
+- [x] **Fase 2 — Motor Analítico:** Cálculo de brechas IA2030, caídas $\Delta \text{YoY}$, recuperación post-pandemia y orquestador `run_pipeline.py`.
 - [ ] **Fase 3 — Modelo Predictivo 2026–2030:** Implementación de modelos de series temporales (`fable` en R y `statsmodels` en Python) con *backtesting* (2023–2025) e intervalos de confianza.
 - [ ] **Fase 4 — Dashboard Interactivo:** Construcción de las 3 vistas analíticas en Streamlit y/o Shiny y exportación de reportes.

@@ -1,0 +1,177 @@
+entity,code,entity_type,latest_year,antigen,antigen_col,antigen_name,latest_coverage,ia2030_target,latest_gap,latest_meets_ia2030,latest_yoy_delta,latest_alert_level,cov_2019,min_cov_2020_2022,delta_vs_2019,recovery_status,subregion_lac
+Venezuela,VEN,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),50.0,90.0,40.0,False,-12.0,Critical Drop (<=-5 pp),64.0,43.0,-14.0,Lagging / Deteriorating (<-3 pp),South America
+Haiti,HTI,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),58.0,90.0,32.0,False,-2.0,Minor Dip (-3 to 0 pp),54.0,48.0,4.0,Recovered / Above 2019,Latin Caribbean
+Bolivia,BOL,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),59.0,90.0,31.0,False,0.0,Stable or Gain,75.0,68.0,-16.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),75.0,90.0,15.0,False,0.0,Stable or Gain,83.0,74.0,-8.0,Lagging / Deteriorating (<-3 pp),South America
+Guatemala,GTM,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.0,90.0,13.0,False,-13.0,Critical Drop (<=-5 pp),88.0,80.0,-11.0,Lagging / Deteriorating (<-3 pp),Central America
+Ecuador,ECU,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.0,90.0,13.0,False,-10.0,Critical Drop (<=-5 pp),85.0,68.0,-8.0,Lagging / Deteriorating (<-3 pp),South America
+Panama,PAN,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),80.0,90.0,10.0,False,8.0,Stable or Gain,88.0,74.0,-8.0,Lagging / Deteriorating (<-3 pp),Central America
+Paraguay,PRY,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),80.0,90.0,10.0,False,0.0,Stable or Gain,86.0,69.0,-6.0,Lagging / Deteriorating (<-3 pp),South America
+Peru,PER,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain,88.0,72.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Honduras,HND,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,88.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+Brazil,BRA,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,-4.0,Moderate Drop (-5 to -3 pp),70.0,68.0,16.0,Recovered / Above 2019,South America
+Dominican Republic,DOM,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),87.0,90.0,3.0,False,0.0,Stable or Gain,89.0,82.0,-2.0,Near Baseline (-3 to 0 pp),Latin Caribbean
+Mexico,MEX,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),89.0,90.0,1.0,False,11.0,Stable or Gain,82.0,72.0,7.0,Recovered / Above 2019,North/Central America
+Uruguay,URY,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),96.0,90.0,0.0,True,2.0,Stable or Gain,94.0,91.0,2.0,Recovered / Above 2019,South America
+Nicaragua,NIC,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),96.0,90.0,0.0,True,1.0,Stable or Gain,99.0,99.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+El Salvador,SLV,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),99.0,90.0,0.0,True,4.0,Stable or Gain,96.0,89.0,3.0,Recovered / Above 2019,Central America
+Cuba,CUB,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),99.0,90.0,0.0,True,0.0,Stable or Gain,99.0,99.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),96.0,90.0,0.0,True,-3.0,Moderate Drop (-5 to -3 pp),95.0,93.0,1.0,Recovered / Above 2019,Central America
+Colombia,COL,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.0,90.0,0.0,True,3.0,Stable or Gain,94.0,87.0,-2.0,Near Baseline (-3 to 0 pp),South America
+Chile,CHL,country,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),95.0,90.0,0.0,True,0.0,Stable or Gain,96.0,93.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Venezuela,VEN,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),50.0,90.0,40.0,False,-12.0,Critical Drop (<=-5 pp),64.0,43.0,-14.0,Lagging / Deteriorating (<-3 pp),South America
+Haiti,HTI,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),58.0,90.0,32.0,False,-2.0,Minor Dip (-3 to 0 pp),54.0,48.0,4.0,Recovered / Above 2019,Latin Caribbean
+Bolivia,BOL,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),59.0,90.0,31.0,False,0.0,Stable or Gain,75.0,68.0,-16.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),75.0,90.0,15.0,False,0.0,Stable or Gain,83.0,74.0,-8.0,Lagging / Deteriorating (<-3 pp),South America
+Guatemala,GTM,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),77.0,90.0,13.0,False,-13.0,Critical Drop (<=-5 pp),88.0,80.0,-11.0,Lagging / Deteriorating (<-3 pp),Central America
+Ecuador,ECU,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),77.0,90.0,13.0,False,-10.0,Critical Drop (<=-5 pp),85.0,68.0,-8.0,Lagging / Deteriorating (<-3 pp),South America
+Panama,PAN,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),80.0,90.0,10.0,False,8.0,Stable or Gain,88.0,74.0,-8.0,Lagging / Deteriorating (<-3 pp),Central America
+Paraguay,PRY,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),80.0,90.0,10.0,False,0.0,Stable or Gain,86.0,69.0,-6.0,Lagging / Deteriorating (<-3 pp),South America
+Peru,PER,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain,88.0,72.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Honduras,HND,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,88.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+Dominican Republic,DOM,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain,87.0,81.0,-1.0,Near Baseline (-3 to 0 pp),Latin Caribbean
+Brazil,BRA,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,-4.0,Moderate Drop (-5 to -3 pp),72.0,68.0,14.0,Recovered / Above 2019,South America
+Mexico,MEX,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,11.0,Stable or Gain,56.0,77.0,33.0,Recovered / Above 2019,North/Central America
+Uruguay,URY,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),96.0,90.0,0.0,True,2.0,Stable or Gain,94.0,91.0,2.0,Recovered / Above 2019,South America
+Nicaragua,NIC,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),96.0,90.0,0.0,True,1.0,Stable or Gain,99.0,99.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+El Salvador,SLV,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),99.0,90.0,0.0,True,4.0,Stable or Gain,96.0,89.0,3.0,Recovered / Above 2019,Central America
+Cuba,CUB,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),99.0,90.0,0.0,True,0.0,Stable or Gain,99.0,99.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),96.0,90.0,0.0,True,-3.0,Moderate Drop (-5 to -3 pp),94.0,87.0,2.0,Recovered / Above 2019,Central America
+Colombia,COL,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.0,90.0,0.0,True,3.0,Stable or Gain,92.0,87.0,0.0,Recovered / Above 2019,South America
+Chile,CHL,country,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),95.0,90.0,0.0,True,0.0,Stable or Gain,96.0,93.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Venezuela,VEN,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),50.0,90.0,40.0,False,-12.0,Critical Drop (<=-5 pp),64.0,43.0,-14.0,Lagging / Deteriorating (<-3 pp),South America
+Haiti,HTI,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),58.0,90.0,32.0,False,-2.0,Minor Dip (-3 to 0 pp),54.0,48.0,4.0,Recovered / Above 2019,Latin Caribbean
+Bolivia,BOL,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),59.0,90.0,31.0,False,0.0,Stable or Gain,75.0,68.0,-16.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),75.0,90.0,15.0,False,0.0,Stable or Gain,83.0,74.0,-8.0,Lagging / Deteriorating (<-3 pp),South America
+Guatemala,GTM,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),77.0,90.0,13.0,False,-13.0,Critical Drop (<=-5 pp),88.0,80.0,-11.0,Lagging / Deteriorating (<-3 pp),Central America
+Ecuador,ECU,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),77.0,90.0,13.0,False,-10.0,Critical Drop (<=-5 pp),85.0,68.0,-8.0,Lagging / Deteriorating (<-3 pp),South America
+Panama,PAN,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),80.0,90.0,10.0,False,8.0,Stable or Gain,88.0,74.0,-8.0,Lagging / Deteriorating (<-3 pp),Central America
+Paraguay,PRY,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),80.0,90.0,10.0,False,0.0,Stable or Gain,86.0,69.0,-6.0,Lagging / Deteriorating (<-3 pp),South America
+Peru,PER,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain,88.0,72.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Honduras,HND,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),86.0,90.0,4.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,88.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+Dominican Republic,DOM,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain,79.0,80.0,7.0,Recovered / Above 2019,Latin Caribbean
+Brazil,BRA,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),86.0,90.0,4.0,False,-4.0,Moderate Drop (-5 to -3 pp),72.0,68.0,14.0,Recovered / Above 2019,South America
+Mexico,MEX,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),89.0,90.0,1.0,False,11.0,Stable or Gain,82.0,72.0,7.0,Recovered / Above 2019,North/Central America
+Uruguay,URY,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),96.0,90.0,0.0,True,2.0,Stable or Gain,94.0,91.0,2.0,Recovered / Above 2019,South America
+Nicaragua,NIC,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),95.0,90.0,0.0,True,0.0,Stable or Gain,99.0,99.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+El Salvador,SLV,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),99.0,90.0,0.0,True,4.0,Stable or Gain,96.0,89.0,3.0,Recovered / Above 2019,Central America
+Cuba,CUB,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),99.0,90.0,0.0,True,0.0,Stable or Gain,99.0,99.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),96.0,90.0,0.0,True,-3.0,Moderate Drop (-5 to -3 pp),96.0,92.0,0.0,Recovered / Above 2019,Central America
+Colombia,COL,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.0,90.0,0.0,True,3.0,Stable or Gain,92.0,87.0,0.0,Recovered / Above 2019,South America
+Chile,CHL,country,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),95.0,90.0,0.0,True,0.0,Stable or Gain,96.0,93.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Venezuela,VEN,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),54.0,90.0,36.0,False,-13.0,Critical Drop (<=-5 pp),55.0,53.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Bolivia,BOL,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),68.0,90.0,22.0,False,0.0,Stable or Gain,81.0,75.0,-13.0,Lagging / Deteriorating (<-3 pp),South America
+Haiti,HTI,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),71.0,90.0,19.0,False,1.0,Stable or Gain,81.0,67.0,-10.0,Lagging / Deteriorating (<-3 pp),Latin Caribbean
+Ecuador,ECU,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),79.0,90.0,11.0,False,-8.0,Critical Drop (<=-5 pp),85.0,70.0,-6.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),81.0,90.0,9.0,False,0.0,Stable or Gain,85.0,80.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Paraguay,PRY,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),82.0,90.0,8.0,False,0.0,Stable or Gain,88.0,78.0,-6.0,Lagging / Deteriorating (<-3 pp),South America
+Guatemala,GTM,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),85.0,90.0,5.0,False,-11.0,Critical Drop (<=-5 pp),94.0,81.0,-9.0,Lagging / Deteriorating (<-3 pp),Central America
+Honduras,HND,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),88.0,90.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp),92.0,90.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+Mexico,MEX,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.0,90.0,1.0,False,6.0,Stable or Gain,84.0,77.0,5.0,Recovered / Above 2019,North/Central America
+Panama,PAN,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),94.0,90.0,0.0,True,1.0,Stable or Gain,97.0,93.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+Peru,PER,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),91.0,90.0,0.0,True,0.0,Stable or Gain,96.0,89.0,-5.0,Lagging / Deteriorating (<-3 pp),South America
+Uruguay,URY,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),99.0,90.0,0.0,True,2.0,Stable or Gain,99.0,97.0,0.0,Recovered / Above 2019,South America
+Nicaragua,NIC,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),96.0,90.0,0.0,True,2.0,Stable or Gain,99.0,96.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+El Salvador,SLV,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),99.0,90.0,0.0,True,1.0,Stable or Gain,96.0,94.0,3.0,Recovered / Above 2019,Central America
+Dominican Republic,DOM,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),98.0,90.0,0.0,True,0.0,Stable or Gain,95.0,85.0,3.0,Recovered / Above 2019,Latin Caribbean
+Cuba,CUB,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),99.0,90.0,0.0,True,0.0,Stable or Gain,99.0,99.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),97.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp),96.0,93.0,1.0,Recovered / Above 2019,Central America
+Colombia,COL,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),94.0,90.0,0.0,True,6.0,Stable or Gain,95.0,89.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Chile,CHL,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),98.0,90.0,0.0,True,0.0,Stable or Gain,99.0,98.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Brazil,BRA,country,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),98.0,90.0,0.0,True,10.0,Stable or Gain,86.0,73.0,12.0,Recovered / Above 2019,South America
+Venezuela,VEN,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),53.0,95.0,42.0,False,-18.0,Critical Drop (<=-5 pp),93.0,52.0,-40.0,Lagging / Deteriorating (<-3 pp),South America
+Haiti,HTI,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),62.0,95.0,33.0,False,-15.0,Critical Drop (<=-5 pp),74.0,63.0,-12.0,Lagging / Deteriorating (<-3 pp),Latin Caribbean
+Bolivia,BOL,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),67.0,95.0,28.0,False,0.0,Stable or Gain,79.0,69.0,-12.0,Lagging / Deteriorating (<-3 pp),South America
+Ecuador,ECU,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),78.0,95.0,17.0,False,-9.0,Critical Drop (<=-5 pp),83.0,65.0,-5.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),82.0,95.0,13.0,False,0.0,Stable or Gain,86.0,77.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Peru,PER,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain,85.0,74.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Panama,PAN,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),87.0,95.0,8.0,False,-9.0,Critical Drop (<=-5 pp),97.0,80.0,-10.0,Lagging / Deteriorating (<-3 pp),Central America
+Honduras,HND,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),87.0,95.0,8.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,89.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+Mexico,MEX,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),88.0,95.0,7.0,False,8.0,Stable or Gain,73.0,86.0,15.0,Recovered / Above 2019,North/Central America
+Paraguay,PRY,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),90.0,95.0,5.0,False,0.0,Stable or Gain,87.0,54.0,3.0,Recovered / Above 2019,South America
+Guatemala,GTM,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),90.0,95.0,5.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,86.0,0.0,Recovered / Above 2019,Central America
+Brazil,BRA,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),90.0,95.0,5.0,False,-6.0,Critical Drop (<=-5 pp),91.0,73.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Colombia,COL,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),91.0,95.0,4.0,False,-2.0,Minor Dip (-3 to 0 pp),95.0,86.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Nicaragua,NIC,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,-1.0,Sustained Decline (>=2 yrs),99.0,99.0,-5.0,Lagging / Deteriorating (<-3 pp),Central America
+Uruguay,URY,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),98.0,95.0,0.0,True,1.0,Stable or Gain,96.0,93.0,2.0,Recovered / Above 2019,South America
+El Salvador,SLV,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),98.0,95.0,0.0,True,2.0,Stable or Gain,96.0,80.0,2.0,Recovered / Above 2019,Central America
+Dominican Republic,DOM,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,0.0,Stable or Gain,96.0,82.0,-1.0,Near Baseline (-3 to 0 pp),Latin Caribbean
+Cuba,CUB,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),99.0,95.0,0.0,True,0.0,Stable or Gain,99.0,98.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),98.0,95.0,0.0,True,2.0,Stable or Gain,95.0,89.0,3.0,Recovered / Above 2019,Central America
+Chile,CHL,country,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,2.0,Stable or Gain,95.0,91.0,0.0,Recovered / Above 2019,South America
+Venezuela,VEN,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),0.0,90.0,90.0,False,0.0,Stable or Gain,0.0,0.0,0.0,Recovered / Above 2019,South America
+Haiti,HTI,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),39.0,90.0,51.0,False,-6.0,Critical Drop (<=-5 pp),27.0,45.0,12.0,Recovered / Above 2019,Latin Caribbean
+Bolivia,BOL,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),59.0,90.0,31.0,False,0.0,Stable or Gain,75.0,68.0,-16.0,Lagging / Deteriorating (<-3 pp),South America
+Ecuador,ECU,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),76.0,90.0,14.0,False,-10.0,Critical Drop (<=-5 pp),83.0,62.0,-7.0,Lagging / Deteriorating (<-3 pp),South America
+Panama,PAN,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),77.0,90.0,13.0,False,-8.0,Critical Drop (<=-5 pp),96.0,74.0,-19.0,Lagging / Deteriorating (<-3 pp),Central America
+Mexico,MEX,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.0,90.0,12.0,False,2.0,Stable or Gain,86.0,77.0,-8.0,Lagging / Deteriorating (<-3 pp),North/Central America
+Argentina,ARG,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),79.0,90.0,11.0,False,0.0,Stable or Gain,80.0,75.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Peru,PER,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),80.0,90.0,10.0,False,0.0,Stable or Gain,80.0,71.0,0.0,Recovered / Above 2019,South America
+Guatemala,GTM,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),85.0,90.0,5.0,False,-7.0,Critical Drop (<=-5 pp),92.0,79.0,-7.0,Lagging / Deteriorating (<-3 pp),Central America
+Honduras,HND,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),86.0,90.0,4.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,88.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+Dominican Republic,DOM,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),87.0,90.0,3.0,False,0.0,Stable or Gain,67.0,69.0,20.0,Recovered / Above 2019,Latin Caribbean
+Brazil,BRA,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),88.0,90.0,2.0,False,-5.0,Critical Drop (<=-5 pp),78.0,69.0,10.0,Recovered / Above 2019,South America
+Colombia,COL,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),89.0,90.0,1.0,False,-2.0,Minor Dip (-3 to 0 pp),93.0,84.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Paraguay,PRY,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),91.0,90.0,0.0,True,0.0,Stable or Gain,89.0,62.0,2.0,Recovered / Above 2019,South America
+Uruguay,URY,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),97.0,90.0,0.0,True,1.0,Stable or Gain,95.0,94.0,2.0,Recovered / Above 2019,South America
+Nicaragua,NIC,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),96.0,90.0,0.0,True,1.0,Stable or Gain,99.0,99.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+El Salvador,SLV,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),98.0,90.0,0.0,True,2.0,Stable or Gain,96.0,90.0,2.0,Recovered / Above 2019,Central America
+Cuba,CUB,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),99.0,90.0,0.0,True,,Stable or Gain,,,,No 2019 Baseline,Latin Caribbean
+Costa Rica,CRI,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),98.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp),95.0,87.0,3.0,Recovered / Above 2019,Central America
+Chile,CHL,country,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),94.0,90.0,0.0,True,1.0,Stable or Gain,95.0,89.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Haiti,HTI,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),47.0,90.0,43.0,False,1.0,Stable or Gain,66.0,37.0,-19.0,Lagging / Deteriorating (<-3 pp),Latin Caribbean
+Ecuador,ECU,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),59.0,90.0,31.0,False,0.0,Stable or Gain,85.0,59.0,-26.0,Lagging / Deteriorating (<-3 pp),South America
+Bolivia,BOL,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),59.0,90.0,31.0,False,-8.0,Critical Drop (<=-5 pp),75.0,68.0,-16.0,Lagging / Deteriorating (<-3 pp),South America
+Venezuela,VEN,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),62.0,90.0,28.0,False,0.0,Stable or Gain,62.0,47.0,0.0,Recovered / Above 2019,South America
+Panama,PAN,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,1.0,Stable or Gain,88.0,74.0,-16.0,Lagging / Deteriorating (<-3 pp),Central America
+Argentina,ARG,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),74.0,90.0,16.0,False,3.0,Stable or Gain,83.0,74.0,-9.0,Lagging / Deteriorating (<-3 pp),South America
+Honduras,HND,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),75.0,90.0,15.0,False,4.0,Stable or Gain,88.0,77.0,-13.0,Lagging / Deteriorating (<-3 pp),Central America
+Mexico,MEX,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),78.0,90.0,12.0,False,-7.0,Critical Drop (<=-5 pp),82.0,72.0,-4.0,Lagging / Deteriorating (<-3 pp),North/Central America
+Peru,PER,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,-4.0,Moderate Drop (-5 to -3 pp),87.0,72.0,-7.0,Lagging / Deteriorating (<-3 pp),South America
+Paraguay,PRY,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,5.0,Stable or Gain,84.0,58.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Guatemala,GTM,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),81.0,90.0,9.0,False,-7.0,Critical Drop (<=-5 pp),94.0,78.0,-13.0,Lagging / Deteriorating (<-3 pp),Central America
+Brazil,BRA,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.0,90.0,8.0,False,-3.0,Moderate Drop (-5 to -3 pp),85.0,68.0,-3.0,Near Baseline (-3 to 0 pp),South America
+Dominican Republic,DOM,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),88.0,90.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp),92.0,80.0,-4.0,Lagging / Deteriorating (<-3 pp),Latin Caribbean
+Colombia,COL,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),89.0,90.0,1.0,False,-1.0,Minor Dip (-3 to 0 pp),94.0,86.0,-5.0,Lagging / Deteriorating (<-3 pp),South America
+El Salvador,SLV,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),95.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp),97.0,85.0,-2.0,Near Baseline (-3 to 0 pp),Central America
+Cuba,CUB,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),99.0,90.0,0.0,True,0.0,Stable or Gain,99.0,98.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),99.0,90.0,0.0,True,0.0,Stable or Gain,96.0,92.0,3.0,Recovered / Above 2019,Central America
+Uruguay,URY,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),94.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp),93.0,90.0,1.0,Recovered / Above 2019,South America
+Chile,CHL,country,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),95.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp),96.0,93.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Venezuela,VEN,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),53.0,90.0,37.0,False,-18.0,Critical Drop (<=-5 pp),93.0,52.0,-40.0,Lagging / Deteriorating (<-3 pp),South America
+Haiti,HTI,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),62.0,90.0,28.0,False,-15.0,Critical Drop (<=-5 pp),74.0,63.0,-12.0,Lagging / Deteriorating (<-3 pp),Latin Caribbean
+Bolivia,BOL,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),67.0,90.0,23.0,False,0.0,Stable or Gain,79.0,69.0,-12.0,Lagging / Deteriorating (<-3 pp),South America
+Ecuador,ECU,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),78.0,90.0,12.0,False,-9.0,Critical Drop (<=-5 pp),83.0,65.0,-5.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),82.0,90.0,8.0,False,0.0,Stable or Gain,86.0,77.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Peru,PER,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),84.0,90.0,6.0,False,0.0,Stable or Gain,85.0,74.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Panama,PAN,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.0,90.0,3.0,False,-9.0,Critical Drop (<=-5 pp),97.0,80.0,-10.0,Lagging / Deteriorating (<-3 pp),Central America
+Honduras,HND,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.0,90.0,3.0,False,-1.0,Minor Dip (-3 to 0 pp),90.0,89.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+Mexico,MEX,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),88.0,90.0,2.0,False,8.0,Stable or Gain,73.0,86.0,15.0,Recovered / Above 2019,North/Central America
+Paraguay,PRY,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),90.0,90.0,0.0,True,0.0,Stable or Gain,87.0,54.0,3.0,Recovered / Above 2019,South America
+Uruguay,URY,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),98.0,90.0,0.0,True,1.0,Stable or Gain,96.0,93.0,2.0,Recovered / Above 2019,South America
+Guatemala,GTM,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp),90.0,86.0,0.0,Recovered / Above 2019,Central America
+Nicaragua,NIC,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.0,90.0,0.0,True,-1.0,Sustained Decline (>=2 yrs),99.0,99.0,-5.0,Lagging / Deteriorating (<-3 pp),Central America
+El Salvador,SLV,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),98.0,90.0,0.0,True,2.0,Stable or Gain,96.0,80.0,2.0,Recovered / Above 2019,Central America
+Dominican Republic,DOM,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.0,90.0,0.0,True,0.0,Stable or Gain,96.0,82.0,-1.0,Near Baseline (-3 to 0 pp),Latin Caribbean
+Cuba,CUB,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),99.0,90.0,0.0,True,0.0,Stable or Gain,99.0,98.0,0.0,Recovered / Above 2019,Latin Caribbean
+Costa Rica,CRI,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),98.0,90.0,0.0,True,2.0,Stable or Gain,95.0,89.0,3.0,Recovered / Above 2019,Central America
+Colombia,COL,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),91.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp),95.0,86.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Chile,CHL,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.0,90.0,0.0,True,2.0,Stable or Gain,95.0,91.0,0.0,Recovered / Above 2019,South America
+Brazil,BRA,country,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),90.0,90.0,0.0,True,-6.0,Critical Drop (<=-5 pp),91.0,73.0,-1.0,Near Baseline (-3 to 0 pp),South America
+Venezuela,VEN,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),0.0,90.0,90.0,False,0.0,Stable or Gain,0.0,0.0,0.0,Recovered / Above 2019,South America
+Haiti,HTI,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),52.0,90.0,38.0,False,3.0,Stable or Gain,51.0,31.0,1.0,Recovered / Above 2019,Latin Caribbean
+Bolivia,BOL,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),62.0,90.0,28.0,False,0.0,Stable or Gain,78.0,71.0,-16.0,Lagging / Deteriorating (<-3 pp),South America
+Argentina,ARG,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.0,90.0,17.0,False,0.0,Stable or Gain,77.0,72.0,-4.0,Lagging / Deteriorating (<-3 pp),South America
+Ecuador,ECU,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),76.0,90.0,14.0,False,-9.0,Critical Drop (<=-5 pp),85.0,60.0,-9.0,Lagging / Deteriorating (<-3 pp),South America
+Paraguay,PRY,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),80.0,90.0,10.0,False,0.0,Stable or Gain,86.0,68.0,-6.0,Lagging / Deteriorating (<-3 pp),South America
+Guatemala,GTM,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),83.0,90.0,7.0,False,-6.0,Critical Drop (<=-5 pp),90.0,64.0,-7.0,Lagging / Deteriorating (<-3 pp),Central America
+Dominican Republic,DOM,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),83.0,90.0,7.0,False,0.0,Stable or Gain,80.0,77.0,3.0,Recovered / Above 2019,Latin Caribbean
+Mexico,MEX,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),85.0,90.0,5.0,False,2.0,Stable or Gain,71.0,69.0,14.0,Recovered / Above 2019,North/Central America
+Honduras,HND,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),87.0,90.0,3.0,False,-1.0,Minor Dip (-3 to 0 pp),91.0,89.0,-4.0,Lagging / Deteriorating (<-3 pp),Central America
+Panama,PAN,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),87.0,90.0,3.0,False,-4.0,Moderate Drop (-5 to -3 pp),94.0,84.0,-7.0,Lagging / Deteriorating (<-3 pp),Central America
+Peru,PER,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),87.0,90.0,3.0,False,0.0,Stable or Gain,90.0,76.0,-3.0,Near Baseline (-3 to 0 pp),South America
+Brazil,BRA,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),88.0,90.0,2.0,False,-2.0,Minor Dip (-3 to 0 pp),83.0,69.0,5.0,Recovered / Above 2019,South America
+Nicaragua,NIC,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),96.0,90.0,0.0,True,2.0,Stable or Gain,99.0,99.0,-3.0,Near Baseline (-3 to 0 pp),Central America
+El Salvador,SLV,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),99.0,90.0,0.0,True,2.0,Stable or Gain,97.0,92.0,2.0,Recovered / Above 2019,Central America
+Costa Rica,CRI,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),95.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp),59.0,85.0,36.0,Recovered / Above 2019,Central America
+Colombia,COL,country,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),91.0,90.0,0.0,True,5.0,Stable or Gain,95.0,85.0,-4.0,Lagging / Deteriorating (<-3 pp),South America

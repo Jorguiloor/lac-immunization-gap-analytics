@@ -1,0 +1,1218 @@
+entity,code,entity_type,year,antigen,antigen_col,antigen_name,coverage,ia2030_target,gap_to_target,meets_ia2030,yoy_delta,alert_level
+Americas (WHO),WHO_AMR,who_region,1980,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),51.0,90.0,39.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1981,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),54.0,90.0,36.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1982,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),58.0,90.0,32.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1983,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),60.0,90.0,30.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1984,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),64.0,90.0,26.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1985,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),64.0,90.0,26.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1986,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),65.0,90.0,25.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1987,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),69.0,90.0,21.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1988,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1989,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1990,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),74.0,90.0,16.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1991,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),80.0,90.0,10.0,False,6.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1992,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),79.0,90.0,11.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1993,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.0,90.0,9.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1994,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1995,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1996,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),85.0,90.0,5.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1997,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1998,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),88.0,90.0,2.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1999,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.0,90.0,0.0,True,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2000,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2001,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2002,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2003,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2004,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2005,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2006,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2007,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2008,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2009,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2010,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2013,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,-2.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2014,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.0,90.0,0.0,True,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2015,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2017,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),87.0,90.0,3.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2018,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),88.0,90.0,2.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2020,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.0,90.0,9.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2021,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.0,90.0,9.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1985,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1986,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1987,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1988,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1989,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1990,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1991,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1992,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1993,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),5.0,90.0,85.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1994,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),12.0,90.0,78.0,False,7.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1995,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),24.0,90.0,66.0,False,12.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1996,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),29.0,90.0,61.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1997,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),28.0,90.0,62.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1998,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),31.0,90.0,59.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1999,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),48.0,90.0,42.0,False,17.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2000,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),70.0,90.0,20.0,False,22.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2001,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),72.0,90.0,18.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2002,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),75.0,90.0,15.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2003,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,9.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2004,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2005,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2006,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2007,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2008,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.0,90.0,0.0,True,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2010,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2011,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2014,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),88.0,90.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2016,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),88.0,90.0,2.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2017,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),82.0,90.0,8.0,False,-6.0,Critical Drop (<=-5 pp)
+Americas (WHO),WHO_AMR,who_region,2018,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),82.0,90.0,8.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),79.0,90.0,11.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2020,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),81.0,90.0,9.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2021,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),81.0,90.0,9.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.0,90.0,7.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),85.0,90.0,5.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1990,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1991,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1992,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1993,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1994,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1995,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),22.0,90.0,68.0,False,22.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1996,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),26.0,90.0,64.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1997,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),26.0,90.0,64.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1998,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),33.0,90.0,57.0,False,7.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1999,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),38.0,90.0,52.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2000,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),75.0,90.0,15.0,False,37.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2001,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),77.0,90.0,13.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2002,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),81.0,90.0,9.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2003,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),85.0,90.0,5.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2004,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),89.0,90.0,1.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2005,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),93.0,90.0,0.0,True,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2006,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2007,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2008,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2010,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2014,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.0,90.0,0.0,True,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2015,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2017,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),86.0,90.0,4.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2018,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),87.0,90.0,3.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.0,90.0,7.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2020,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),81.0,90.0,9.0,False,-2.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2021,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),80.0,90.0,10.0,False,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2022,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.0,90.0,7.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),85.0,90.0,5.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),72.0,90.0,18.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.0,90.0,1.0,False,17.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2017,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),92.0,90.0,0.0,True,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2018,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),90.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2019,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),90.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2020,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2021,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.0,90.0,1.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.0,90.0,1.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.0,90.0,1.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),91.0,90.0,0.0,True,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1980,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),52.0,95.0,43.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1981,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),59.0,95.0,36.0,False,7.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1982,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),59.0,95.0,36.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1983,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),59.0,95.0,36.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1984,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),62.0,95.0,33.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1985,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),68.0,95.0,27.0,False,6.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1986,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),68.0,95.0,27.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1987,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),66.0,95.0,29.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1988,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),74.0,95.0,21.0,False,8.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1989,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),76.0,95.0,19.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1990,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),80.0,95.0,15.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1991,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),82.0,95.0,13.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1992,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1993,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1994,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1995,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),87.0,95.0,8.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1996,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1997,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.0,95.0,6.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1998,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),91.0,95.0,4.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1999,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2000,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2001,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2002,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2003,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2004,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2005,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2006,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2007,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2008,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2010,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2014,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2017,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),88.0,95.0,7.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2018,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),91.0,95.0,4.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),87.0,95.0,8.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2020,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2021,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),85.0,95.0,10.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2023,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),87.0,95.0,8.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.0,95.0,6.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),88.0,95.0,7.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2008,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),29.0,90.0,61.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),34.0,90.0,56.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2010,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),51.0,90.0,39.0,False,17.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),69.0,90.0,21.0,False,18.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),77.0,90.0,13.0,False,8.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),80.0,90.0,10.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2014,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),83.0,90.0,7.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),85.0,90.0,5.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),83.0,90.0,7.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2017,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),82.0,90.0,8.0,False,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2018,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),82.0,90.0,8.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),81.0,90.0,9.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2020,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),76.0,90.0,14.0,False,-5.0,Critical Drop (<=-5 pp)
+Americas (WHO),WHO_AMR,who_region,2021,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),75.0,90.0,15.0,False,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2022,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),77.0,90.0,13.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),79.0,90.0,11.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),81.0,90.0,9.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),80.0,90.0,10.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1980,Pol3,coverage__antigen_pol3,Polio (3rd dose),67.0,90.0,23.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1981,Pol3,coverage__antigen_pol3,Polio (3rd dose),61.0,90.0,29.0,False,-6.0,Critical Drop (<=-5 pp)
+Americas (WHO),WHO_AMR,who_region,1982,Pol3,coverage__antigen_pol3,Polio (3rd dose),66.0,90.0,24.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1983,Pol3,coverage__antigen_pol3,Polio (3rd dose),67.0,90.0,23.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1984,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1985,Pol3,coverage__antigen_pol3,Polio (3rd dose),66.0,90.0,24.0,False,-6.0,Critical Drop (<=-5 pp)
+Americas (WHO),WHO_AMR,who_region,1986,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,6.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1987,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.0,90.0,14.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1988,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1989,Pol3,coverage__antigen_pol3,Polio (3rd dose),77.0,90.0,13.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,1990,Pol3,coverage__antigen_pol3,Polio (3rd dose),75.0,90.0,15.0,False,-2.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,1991,Pol3,coverage__antigen_pol3,Polio (3rd dose),77.0,90.0,13.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1992,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.0,90.0,14.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1993,Pol3,coverage__antigen_pol3,Polio (3rd dose),77.0,90.0,13.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1994,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.0,90.0,8.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1995,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1996,Pol3,coverage__antigen_pol3,Polio (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1997,Pol3,coverage__antigen_pol3,Polio (3rd dose),88.0,90.0,2.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1998,Pol3,coverage__antigen_pol3,Polio (3rd dose),89.0,90.0,1.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1999,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2000,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2001,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2002,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2003,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2004,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2005,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2006,Pol3,coverage__antigen_pol3,Polio (3rd dose),94.0,90.0,0.0,True,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2007,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2008,Pol3,coverage__antigen_pol3,Polio (3rd dose),94.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2010,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,Pol3,coverage__antigen_pol3,Polio (3rd dose),90.0,90.0,0.0,True,-3.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2014,Pol3,coverage__antigen_pol3,Polio (3rd dose),90.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,Pol3,coverage__antigen_pol3,Polio (3rd dose),87.0,90.0,3.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2017,Pol3,coverage__antigen_pol3,Polio (3rd dose),87.0,90.0,3.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2018,Pol3,coverage__antigen_pol3,Polio (3rd dose),87.0,90.0,3.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,Pol3,coverage__antigen_pol3,Polio (3rd dose),87.0,90.0,3.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2020,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,-7.0,Critical Drop (<=-5 pp)
+Americas (WHO),WHO_AMR,who_region,2021,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.0,90.0,8.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),83.0,90.0,7.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1980,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),21.0,90.0,69.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1981,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),24.0,90.0,66.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1982,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),24.0,90.0,66.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1983,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),24.0,90.0,66.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1984,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),24.0,90.0,66.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1985,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),24.0,90.0,66.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1986,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),25.0,90.0,65.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1987,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),24.0,90.0,66.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1988,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),29.0,90.0,61.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1989,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),28.0,90.0,62.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1990,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),29.0,90.0,61.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1991,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),29.0,90.0,61.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1992,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),27.0,90.0,63.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,1993,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),28.0,90.0,62.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1994,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),29.0,90.0,61.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1995,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),34.0,90.0,56.0,False,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1996,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),34.0,90.0,56.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1997,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),41.0,90.0,49.0,False,7.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1998,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),61.0,90.0,29.0,False,20.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,1999,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),61.0,90.0,29.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2000,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),85.0,90.0,5.0,False,24.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2001,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),88.0,90.0,2.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2002,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.0,90.0,3.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2003,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,5.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2004,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2005,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2006,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2007,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2008,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.0,90.0,0.0,True,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2010,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2014,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2017,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),88.0,90.0,2.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2018,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),91.0,90.0,0.0,True,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.0,90.0,3.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2020,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.0,90.0,4.0,False,-1.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2021,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),85.0,90.0,5.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2023,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.0,90.0,3.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),89.0,90.0,1.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),88.0,90.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Americas (WHO),WHO_AMR,who_region,2006,RotaC,coverage__antigen_rotac,Rotavirus (completed series),11.0,90.0,79.0,False,,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2007,RotaC,coverage__antigen_rotac,Rotavirus (completed series),18.0,90.0,72.0,False,7.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2008,RotaC,coverage__antigen_rotac,Rotavirus (completed series),37.0,90.0,53.0,False,19.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2009,RotaC,coverage__antigen_rotac,Rotavirus (completed series),55.0,90.0,35.0,False,18.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2010,RotaC,coverage__antigen_rotac,Rotavirus (completed series),63.0,90.0,27.0,False,8.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2011,RotaC,coverage__antigen_rotac,Rotavirus (completed series),69.0,90.0,21.0,False,6.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2012,RotaC,coverage__antigen_rotac,Rotavirus (completed series),71.0,90.0,19.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2013,RotaC,coverage__antigen_rotac,Rotavirus (completed series),72.0,90.0,18.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2014,RotaC,coverage__antigen_rotac,Rotavirus (completed series),72.0,90.0,18.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2015,RotaC,coverage__antigen_rotac,Rotavirus (completed series),76.0,90.0,14.0,False,4.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2016,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.0,90.0,17.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2017,RotaC,coverage__antigen_rotac,Rotavirus (completed series),71.0,90.0,19.0,False,-2.0,Sustained Decline (>=2 yrs)
+Americas (WHO),WHO_AMR,who_region,2018,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.0,90.0,17.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2019,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.0,90.0,16.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2020,RotaC,coverage__antigen_rotac,Rotavirus (completed series),71.0,90.0,19.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Americas (WHO),WHO_AMR,who_region,2021,RotaC,coverage__antigen_rotac,Rotavirus (completed series),71.0,90.0,19.0,False,0.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2022,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.0,90.0,16.0,False,3.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2023,RotaC,coverage__antigen_rotac,Rotavirus (completed series),76.0,90.0,14.0,False,2.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2024,RotaC,coverage__antigen_rotac,Rotavirus (completed series),77.0,90.0,13.0,False,1.0,Stable or Gain
+Americas (WHO),WHO_AMR,who_region,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),77.0,90.0,13.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1980,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),37.0,90.0,53.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1981,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),42.0,90.0,48.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1982,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),47.0,90.0,43.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1983,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),49.0,90.0,41.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1984,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),56.0,90.0,34.0,False,7.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1985,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),55.0,90.0,35.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1986,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),56.0,90.0,34.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1987,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),59.0,90.0,31.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1988,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),62.0,90.0,28.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1989,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),64.0,90.0,26.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1990,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),68.0,90.0,22.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1991,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),78.0,90.0,12.0,False,10.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1992,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.0,90.0,13.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1993,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),79.0,90.0,11.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1994,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),80.0,90.0,10.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1995,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1996,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),82.0,90.0,8.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1997,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1998,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1999,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),89.0,90.0,1.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2000,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2001,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2002,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2003,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2004,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2005,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.0,90.0,0.0,True,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),89.0,90.0,1.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),89.0,90.0,1.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),85.0,90.0,5.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),80.0,90.0,10.0,False,-6.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.0,90.0,13.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),76.0,90.0,14.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),79.0,90.0,11.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),82.0,90.0,8.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1985,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1986,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1987,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1988,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1989,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1990,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1991,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1992,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1993,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),1.0,90.0,89.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1994,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),2.0,90.0,88.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1995,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),10.0,90.0,80.0,False,8.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1996,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),13.0,90.0,77.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1997,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),11.0,90.0,79.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1998,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),13.0,90.0,77.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1999,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),36.0,90.0,54.0,False,23.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2000,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),65.0,90.0,25.0,False,29.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2001,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),68.0,90.0,22.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2002,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),73.0,90.0,17.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2003,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.0,90.0,7.0,False,10.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2004,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2005,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.0,90.0,0.0,True,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.0,90.0,1.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),87.0,90.0,3.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),87.0,90.0,3.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),79.0,90.0,11.0,False,-8.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),79.0,90.0,11.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),75.0,90.0,15.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),78.0,90.0,12.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),76.0,90.0,14.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),79.0,90.0,11.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),82.0,90.0,8.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.0,90.0,7.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.0,90.0,7.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1990,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1991,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1992,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1993,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1994,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1995,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1996,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),2.0,90.0,88.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1997,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),2.0,90.0,88.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1998,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),11.0,90.0,79.0,False,9.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1999,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),17.0,90.0,73.0,False,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2000,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),69.0,90.0,21.0,False,52.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2001,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),72.0,90.0,18.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2002,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),76.0,90.0,14.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2003,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),82.0,90.0,8.0,False,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2004,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),87.0,90.0,3.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2005,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.0,90.0,0.0,True,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),89.0,90.0,1.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),89.0,90.0,1.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.0,90.0,7.0,False,-6.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),85.0,90.0,5.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),80.0,90.0,10.0,False,-5.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),76.0,90.0,14.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),76.0,90.0,14.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),79.0,90.0,11.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),82.0,90.0,8.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.0,90.0,7.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.0,90.0,7.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),62.0,90.0,28.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,24.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),90.0,90.0,0.0,True,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),88.0,90.0,2.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),87.0,90.0,3.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),82.0,90.0,8.0,False,-5.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),81.0,90.0,9.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.0,90.0,1.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1980,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),42.0,95.0,53.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1981,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),49.0,95.0,46.0,False,7.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1982,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),48.0,95.0,47.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1983,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),48.0,95.0,47.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1984,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),52.0,95.0,43.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1985,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),60.0,95.0,35.0,False,8.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1986,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),61.0,95.0,34.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1987,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),60.0,95.0,35.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1988,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),66.0,95.0,29.0,False,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1989,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),69.0,95.0,26.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1990,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),76.0,95.0,19.0,False,7.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1991,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),80.0,95.0,15.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1992,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),82.0,95.0,13.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1993,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),82.0,95.0,13.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1994,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),82.0,95.0,13.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1995,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1996,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1997,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.0,95.0,6.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1998,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),91.0,95.0,4.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1999,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2000,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2001,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2002,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2003,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2004,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2005,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.0,95.0,1.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.0,95.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.0,95.0,3.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.0,95.0,2.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,-7.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),91.0,95.0,4.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,-5.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),81.0,95.0,14.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),87.0,95.0,8.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),3.0,90.0,87.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),11.0,90.0,79.0,False,8.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),35.0,90.0,55.0,False,24.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),60.0,90.0,30.0,False,25.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),71.0,90.0,19.0,False,11.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),76.0,90.0,14.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),80.0,90.0,10.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),82.0,90.0,8.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),79.0,90.0,11.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.0,90.0,12.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.0,90.0,12.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),77.0,90.0,13.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),74.0,90.0,16.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),72.0,90.0,18.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),73.0,90.0,17.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),77.0,90.0,13.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),79.0,90.0,11.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.0,90.0,12.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1980,Pol3,coverage__antigen_pol3,Polio (3rd dose),60.0,90.0,30.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1981,Pol3,coverage__antigen_pol3,Polio (3rd dose),52.0,90.0,38.0,False,-8.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1982,Pol3,coverage__antigen_pol3,Polio (3rd dose),58.0,90.0,32.0,False,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1983,Pol3,coverage__antigen_pol3,Polio (3rd dose),60.0,90.0,30.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1984,Pol3,coverage__antigen_pol3,Polio (3rd dose),67.0,90.0,23.0,False,7.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1985,Pol3,coverage__antigen_pol3,Polio (3rd dose),59.0,90.0,31.0,False,-8.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1986,Pol3,coverage__antigen_pol3,Polio (3rd dose),65.0,90.0,25.0,False,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1987,Pol3,coverage__antigen_pol3,Polio (3rd dose),68.0,90.0,22.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1988,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.0,90.0,17.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1989,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1990,Pol3,coverage__antigen_pol3,Polio (3rd dose),70.0,90.0,20.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,1991,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.0,90.0,14.0,False,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1992,Pol3,coverage__antigen_pol3,Polio (3rd dose),77.0,90.0,13.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1993,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.0,90.0,14.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1994,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1995,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1996,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1997,Pol3,coverage__antigen_pol3,Polio (3rd dose),87.0,90.0,3.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1998,Pol3,coverage__antigen_pol3,Polio (3rd dose),88.0,90.0,2.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1999,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2000,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2001,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2002,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2003,Pol3,coverage__antigen_pol3,Polio (3rd dose),94.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2004,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2005,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,Pol3,coverage__antigen_pol3,Polio (3rd dose),94.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,Pol3,coverage__antigen_pol3,Polio (3rd dose),94.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,Pol3,coverage__antigen_pol3,Polio (3rd dose),88.0,90.0,2.0,False,-5.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,Pol3,coverage__antigen_pol3,Polio (3rd dose),89.0,90.0,1.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,-7.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.0,90.0,14.0,False,-9.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,Pol3,coverage__antigen_pol3,Polio (3rd dose),74.0,90.0,16.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,Pol3,coverage__antigen_pol3,Polio (3rd dose),78.0,90.0,12.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.0,90.0,8.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),79.0,90.0,11.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1980,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.0,90.0,90.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1981,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1982,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1983,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1984,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1985,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1986,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),2.0,90.0,88.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1987,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),3.0,90.0,87.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1988,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),3.0,90.0,87.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1989,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),3.0,90.0,87.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1990,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),5.0,90.0,85.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1991,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),6.0,90.0,84.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1992,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),5.0,90.0,85.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,1993,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),6.0,90.0,84.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1994,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),6.0,90.0,84.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1995,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),13.0,90.0,77.0,False,7.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1996,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),13.0,90.0,77.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1997,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),23.0,90.0,67.0,False,10.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1998,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),49.0,90.0,41.0,False,26.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,1999,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),49.0,90.0,41.0,False,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2000,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),82.0,90.0,8.0,False,33.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2001,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.0,90.0,4.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2002,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),85.0,90.0,5.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2003,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),91.0,90.0,0.0,True,6.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2004,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2005,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),91.0,90.0,0.0,True,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,-2.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.0,90.0,0.0,True,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.0,90.0,0.0,True,-3.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.0,90.0,0.0,True,0.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.0,90.0,4.0,False,-7.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),91.0,90.0,0.0,True,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.0,90.0,4.0,False,-5.0,Critical Drop (<=-5 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),84.0,90.0,6.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),83.0,90.0,7.0,False,-1.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),81.0,90.0,9.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),84.0,90.0,6.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.0,90.0,3.0,False,3.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.0,90.0,4.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2006,RotaC,coverage__antigen_rotac,Rotavirus (completed series),15.0,90.0,75.0,False,,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2007,RotaC,coverage__antigen_rotac,Rotavirus (completed series),26.0,90.0,64.0,False,11.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2008,RotaC,coverage__antigen_rotac,Rotavirus (completed series),53.0,90.0,37.0,False,27.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2009,RotaC,coverage__antigen_rotac,Rotavirus (completed series),62.0,90.0,28.0,False,9.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2010,RotaC,coverage__antigen_rotac,Rotavirus (completed series),66.0,90.0,24.0,False,4.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2011,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.0,90.0,17.0,False,7.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2012,RotaC,coverage__antigen_rotac,Rotavirus (completed series),75.0,90.0,15.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2013,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.0,90.0,16.0,False,-1.0,Minor Dip (-3 to 0 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2014,RotaC,coverage__antigen_rotac,Rotavirus (completed series),75.0,90.0,15.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2015,RotaC,coverage__antigen_rotac,Rotavirus (completed series),80.0,90.0,10.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2016,RotaC,coverage__antigen_rotac,Rotavirus (completed series),76.0,90.0,14.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2017,RotaC,coverage__antigen_rotac,Rotavirus (completed series),72.0,90.0,18.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2018,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.0,90.0,17.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2019,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.0,90.0,16.0,False,1.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2020,RotaC,coverage__antigen_rotac,Rotavirus (completed series),70.0,90.0,20.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+Latin America and the Caribbean (UNICEF),,unicef_region,2021,RotaC,coverage__antigen_rotac,Rotavirus (completed series),68.0,90.0,22.0,False,-2.0,Sustained Decline (>=2 yrs)
+Latin America and the Caribbean (UNICEF),,unicef_region,2022,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.0,90.0,17.0,False,5.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2023,RotaC,coverage__antigen_rotac,Rotavirus (completed series),75.0,90.0,15.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2024,RotaC,coverage__antigen_rotac,Rotavirus (completed series),77.0,90.0,13.0,False,2.0,Stable or Gain
+Latin America and the Caribbean (UNICEF),,unicef_region,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),77.0,90.0,13.0,False,0.0,Stable or Gain
+South America,OWID_SAM,continent,1980,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),35.13651,90.0,54.86349,False,,Stable or Gain
+South America,OWID_SAM,continent,1981,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),42.443363,90.0,47.556637,False,7.306852999999997,Stable or Gain
+South America,OWID_SAM,continent,1982,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),49.267147,90.0,40.732853,False,6.823784000000003,Stable or Gain
+South America,OWID_SAM,continent,1983,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),53.36625,90.0,36.63375,False,4.0991029999999995,Stable or Gain
+South America,OWID_SAM,continent,1984,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),59.492393,90.0,30.507607,False,6.126142999999999,Stable or Gain
+South America,OWID_SAM,continent,1985,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),61.919632,90.0,28.080368,False,2.427239,Stable or Gain
+South America,OWID_SAM,continent,1986,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),57.27675,90.0,32.72325,False,-4.642882,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,1987,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),58.808468,90.0,31.191532000000002,False,1.531717999999998,Stable or Gain
+South America,OWID_SAM,continent,1988,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),62.380806,90.0,27.619194,False,3.572338000000002,Stable or Gain
+South America,OWID_SAM,continent,1989,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),62.69479,90.0,27.305210000000002,False,0.3139839999999978,Stable or Gain
+South America,OWID_SAM,continent,1990,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),71.52581,90.0,18.474189999999993,False,8.83102000000001,Stable or Gain
+South America,OWID_SAM,continent,1991,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),75.858574,90.0,14.141425999999996,False,4.332763999999997,Stable or Gain
+South America,OWID_SAM,continent,1992,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),74.3386,90.0,15.6614,False,-1.5199740000000048,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1993,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.837105,90.0,12.162895000000006,False,3.4985049999999944,Stable or Gain
+South America,OWID_SAM,continent,1994,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.18845,90.0,12.811549999999997,False,-0.6486549999999909,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1995,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.5194,90.0,8.480599999999995,False,4.330950000000001,Stable or Gain
+South America,OWID_SAM,continent,1996,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),78.72925,90.0,11.270750000000007,False,-2.7901500000000112,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1997,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),79.78393,90.0,10.216070000000002,False,1.0546800000000047,Stable or Gain
+South America,OWID_SAM,continent,1998,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.782616,90.0,6.217383999999996,False,3.9986860000000064,Stable or Gain
+South America,OWID_SAM,continent,1999,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),88.35243,90.0,1.6475700000000018,False,4.569813999999994,Stable or Gain
+South America,OWID_SAM,continent,2000,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.7119,90.0,0.0,True,2.3594700000000017,Stable or Gain
+South America,OWID_SAM,continent,2001,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),89.77683,90.0,0.2231699999999961,False,-0.9350699999999961,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2002,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.45592,90.0,0.0,True,1.6790900000000022,Stable or Gain
+South America,OWID_SAM,continent,2003,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.39251,90.0,0.0,True,1.9365899999999954,Stable or Gain
+South America,OWID_SAM,continent,2004,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.94241,90.0,0.0,True,0.5498999999999938,Stable or Gain
+South America,OWID_SAM,continent,2005,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.93154,90.0,0.0,True,-0.010869999999997049,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2006,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.56521,90.0,0.0,True,-0.36633000000000493,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2007,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.79605,90.0,0.0,True,-0.7691599999999994,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2008,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),91.67894,90.0,0.0,True,-1.1171099999999967,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2009,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),94.765755,90.0,0.0,True,3.0868150000000014,Stable or Gain
+South America,OWID_SAM,continent,2010,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),93.569,90.0,0.0,True,-1.196754999999996,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2011,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.7903,90.0,0.0,True,-0.7787000000000006,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2012,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.12327,90.0,0.0,True,-0.6670299999999969,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2013,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.48746,90.0,0.0,True,0.3641899999999936,Stable or Gain
+South America,OWID_SAM,continent,2014,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),90.20131,90.0,0.0,True,-2.286149999999992,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2015,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),92.58963,90.0,0.0,True,2.388319999999993,Stable or Gain
+South America,OWID_SAM,continent,2016,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),89.1084,90.0,0.8915999999999968,False,-3.4812299999999965,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2017,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.27002,90.0,5.729979999999998,False,-4.838380000000001,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2018,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),85.36475,90.0,4.635249999999999,False,1.0947299999999984,Stable or Gain
+South America,OWID_SAM,continent,2019,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.5641,90.0,12.435900000000004,False,-7.8006500000000045,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2020,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),75.73587,90.0,14.264129999999994,False,-1.8282299999999907,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2021,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),73.16361,90.0,16.836389999999994,False,-2.57226,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2022,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),76.68919,90.0,13.310810000000004,False,3.525579999999991,Stable or Gain
+South America,OWID_SAM,continent,2023,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),80.9572,90.0,9.0428,False,4.268010000000004,Stable or Gain
+South America,OWID_SAM,continent,2024,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.24496,90.0,5.755039999999994,False,3.287760000000006,Stable or Gain
+South America,OWID_SAM,continent,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.348526,90.0,8.651473999999993,False,-2.8964339999999993,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1994,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),1.8838834,90.0,88.1161166,False,,Stable or Gain
+South America,OWID_SAM,continent,1995,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),13.3548565,90.0,76.6451435,False,11.4709731,Stable or Gain
+South America,OWID_SAM,continent,1996,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),18.571535,90.0,71.428465,False,5.2166785,Stable or Gain
+South America,OWID_SAM,continent,1997,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),12.9998665,90.0,77.0001335,False,-5.571668500000001,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,1998,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),15.126672,90.0,74.873328,False,2.1268054999999997,Stable or Gain
+South America,OWID_SAM,continent,1999,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),49.979733,90.0,40.020267,False,34.853061000000004,Stable or Gain
+South America,OWID_SAM,continent,2000,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),59.23197,90.0,30.768030000000003,False,9.252236999999994,Stable or Gain
+South America,OWID_SAM,continent,2001,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),63.339134,90.0,26.660866,False,4.1071640000000045,Stable or Gain
+South America,OWID_SAM,continent,2002,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),70.84509,90.0,19.15491,False,7.505955999999998,Stable or Gain
+South America,OWID_SAM,continent,2003,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),85.73464,90.0,4.265360000000001,False,14.88955,Stable or Gain
+South America,OWID_SAM,continent,2004,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),88.95301,90.0,1.0469899999999939,False,3.2183700000000073,Stable or Gain
+South America,OWID_SAM,continent,2005,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.849075,90.0,0.0,True,1.896064999999993,Stable or Gain
+South America,OWID_SAM,continent,2006,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.76769,90.0,0.0,True,1.9186150000000026,Stable or Gain
+South America,OWID_SAM,continent,2007,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.774536,90.0,0.0,True,-0.9931540000000041,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2008,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),90.09206,90.0,0.0,True,-1.682475999999994,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2009,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),94.60302,90.0,0.0,True,4.510959999999997,Stable or Gain
+South America,OWID_SAM,continent,2010,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.172554,90.0,0.0,True,-2.4304659999999956,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2011,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.327545,90.0,0.0,True,0.15499099999999544,Stable or Gain
+South America,OWID_SAM,continent,2012,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.61658,90.0,0.0,True,0.2890349999999984,Stable or Gain
+South America,OWID_SAM,continent,2013,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.023056,90.0,0.0,True,-0.5935240000000022,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2014,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),91.53785,90.0,0.0,True,-0.4852059999999909,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2015,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),92.58963,90.0,0.0,True,1.0517799999999937,Stable or Gain
+South America,OWID_SAM,continent,2016,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),89.1084,90.0,0.8915999999999968,False,-3.4812299999999965,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2017,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.586296,90.0,6.413703999999996,False,-5.522103999999999,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2018,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),85.36475,90.0,4.635249999999999,False,1.7784539999999964,Stable or Gain
+South America,OWID_SAM,continent,2019,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),78.25294,90.0,11.747060000000005,False,-7.1118100000000055,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2020,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),75.73587,90.0,14.264129999999994,False,-2.5170699999999897,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2021,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),73.16361,90.0,16.836389999999994,False,-2.57226,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2022,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),76.68919,90.0,13.310810000000004,False,3.525579999999991,Stable or Gain
+South America,OWID_SAM,continent,2023,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),80.49812,90.0,9.50188,False,3.8089300000000037,Stable or Gain
+South America,OWID_SAM,continent,2024,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.24496,90.0,5.755039999999994,False,3.746840000000006,Stable or Gain
+South America,OWID_SAM,continent,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),81.348526,90.0,8.651473999999993,False,-2.8964339999999993,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1996,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),3.4921668,90.0,86.5078332,False,,Stable or Gain
+South America,OWID_SAM,continent,1997,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),4.0464935,90.0,85.9535065,False,0.5543267000000003,Stable or Gain
+South America,OWID_SAM,continent,1998,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),17.070198,90.0,72.929802,False,13.023704500000001,Stable or Gain
+South America,OWID_SAM,continent,1999,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),22.462091,90.0,67.537909,False,5.391893,Stable or Gain
+South America,OWID_SAM,continent,2000,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),68.91182,90.0,21.088179999999994,False,46.449729000000005,Stable or Gain
+South America,OWID_SAM,continent,2001,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),71.56748,90.0,18.432519999999997,False,2.6556599999999975,Stable or Gain
+South America,OWID_SAM,continent,2002,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),76.32974,90.0,13.670259999999999,False,4.762259999999998,Stable or Gain
+South America,OWID_SAM,continent,2003,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.59187,90.0,6.40813,False,7.262129999999999,Stable or Gain
+South America,OWID_SAM,continent,2004,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),90.533646,90.0,0.0,True,6.941776000000004,Stable or Gain
+South America,OWID_SAM,continent,2005,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),93.902565,90.0,0.0,True,3.368918999999991,Stable or Gain
+South America,OWID_SAM,continent,2006,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.44884,90.0,0.0,True,-1.4537249999999915,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2007,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.16667,90.0,0.0,True,-0.2821700000000078,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2008,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.6808,90.0,0.0,True,-0.48586999999999136,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2009,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),94.6991,90.0,0.0,True,3.0182999999999964,Stable or Gain
+South America,OWID_SAM,continent,2010,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),93.50317,90.0,0.0,True,-1.1959300000000042,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2011,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.77118,90.0,0.0,True,-0.7319899999999961,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2012,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.12327,90.0,0.0,True,-0.647909999999996,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2013,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.91135,90.0,0.0,True,0.7880799999999937,Stable or Gain
+South America,OWID_SAM,continent,2014,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),91.09234,90.0,0.0,True,-1.8190100000000058,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2015,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),92.58963,90.0,0.0,True,1.4972900000000067,Stable or Gain
+South America,OWID_SAM,continent,2016,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),89.1084,90.0,0.8915999999999968,False,-3.4812299999999965,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2017,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),82.235146,90.0,7.764854,False,-6.873254000000003,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2018,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),83.55873,90.0,6.441270000000003,False,1.3235839999999968,Stable or Gain
+South America,OWID_SAM,continent,2019,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),78.25294,90.0,11.747060000000005,False,-5.305790000000002,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2020,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),75.73587,90.0,14.264129999999994,False,-2.5170699999999897,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2021,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),73.16361,90.0,16.836389999999994,False,-2.57226,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2022,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),76.68919,90.0,13.310810000000004,False,3.525579999999991,Stable or Gain
+South America,OWID_SAM,continent,2023,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),80.9572,90.0,9.0428,False,4.268010000000004,Stable or Gain
+South America,OWID_SAM,continent,2024,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),84.24496,90.0,5.755039999999994,False,3.287760000000006,Stable or Gain
+South America,OWID_SAM,continent,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),81.348526,90.0,8.651473999999993,False,-2.8964339999999993,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2015,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),62.741173,90.0,27.258826999999997,False,,Stable or Gain
+South America,OWID_SAM,continent,2016,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),81.38617,90.0,8.613829999999993,False,18.644997000000004,Stable or Gain
+South America,OWID_SAM,continent,2017,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),88.19223,90.0,1.807770000000005,False,6.806059999999988,Stable or Gain
+South America,OWID_SAM,continent,2018,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),85.09201,90.0,4.907989999999998,False,-3.100219999999993,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2019,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),85.60368,90.0,4.396320000000003,False,0.5116699999999952,Stable or Gain
+South America,OWID_SAM,continent,2020,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),82.736435,90.0,7.263565,False,-2.867244999999997,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2021,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),77.85118,90.0,12.14882,False,-4.885255000000001,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2022,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),82.025055,90.0,7.974945000000005,False,4.173874999999995,Stable or Gain
+South America,OWID_SAM,continent,2023,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),83.91249,90.0,6.087509999999995,False,1.8874350000000106,Stable or Gain
+South America,OWID_SAM,continent,2024,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),85.323074,90.0,4.676925999999995,False,1.410584,Stable or Gain
+South America,OWID_SAM,continent,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),89.21823,90.0,0.7817699999999945,False,3.895156,Stable or Gain
+South America,OWID_SAM,continent,1980,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),47.32758,95.0,47.67242,False,,Stable or Gain
+South America,OWID_SAM,continent,1981,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),58.688114,95.0,36.311886,False,11.360534000000001,Stable or Gain
+South America,OWID_SAM,continent,1982,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),55.76373,95.0,39.23627,False,-2.9243839999999963,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1983,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),57.63614,95.0,37.36386,False,1.872409999999995,Stable or Gain
+South America,OWID_SAM,continent,1984,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),63.99634,95.0,31.003660000000004,False,6.360199999999999,Stable or Gain
+South America,OWID_SAM,continent,1985,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),60.63737,95.0,34.36263,False,-3.3589699999999993,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,1986,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),62.436707,95.0,32.563293,False,1.7993370000000013,Stable or Gain
+South America,OWID_SAM,continent,1987,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),63.68812,95.0,31.311880000000002,False,1.2514129999999994,Stable or Gain
+South America,OWID_SAM,continent,1988,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),64.83655,95.0,30.163449999999997,False,1.1484300000000047,Stable or Gain
+South America,OWID_SAM,continent,1989,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),64.856415,95.0,30.143585,False,0.019864999999995803,Stable or Gain
+South America,OWID_SAM,continent,1990,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),76.53064,95.0,18.469359999999995,False,11.674225000000007,Stable or Gain
+South America,OWID_SAM,continent,1991,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),81.037964,95.0,13.962035999999998,False,4.507323999999997,Stable or Gain
+South America,OWID_SAM,continent,1992,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.83849,95.0,11.161510000000007,False,2.8005259999999907,Stable or Gain
+South America,OWID_SAM,continent,1993,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.045296,95.0,10.954704000000007,False,0.20680600000000027,Stable or Gain
+South America,OWID_SAM,continent,1994,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),81.48804,95.0,13.511960000000002,False,-2.5572559999999953,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1995,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),85.96658,95.0,9.033420000000007,False,4.478539999999995,Stable or Gain
+South America,OWID_SAM,continent,1996,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),82.39459,95.0,12.605410000000006,False,-3.5719899999999996,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,1997,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.54103,95.0,5.458969999999994,False,7.146440000000013,Stable or Gain
+South America,OWID_SAM,continent,1998,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),90.92567,95.0,4.074330000000003,False,1.3846399999999903,Stable or Gain
+South America,OWID_SAM,continent,1999,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.465996,95.0,1.534003999999996,False,2.5403260000000074,Stable or Gain
+South America,OWID_SAM,continent,2000,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.66387,95.0,0.33612999999999715,False,1.1978739999999988,Stable or Gain
+South America,OWID_SAM,continent,2001,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),96.257835,95.0,0.0,True,1.5939649999999972,Stable or Gain
+South America,OWID_SAM,continent,2002,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.023445,95.0,0.9765550000000047,False,-2.2343900000000048,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2003,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.93777,95.0,0.06222999999999956,False,0.9143250000000052,Stable or Gain
+South America,OWID_SAM,continent,2004,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.622604,95.0,1.3773960000000045,False,-1.315166000000005,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2005,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.72198,95.0,2.278019999999998,False,-0.9006239999999934,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2006,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.25601,95.0,0.0,True,2.5340300000000013,Stable or Gain
+South America,OWID_SAM,continent,2007,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.295876,95.0,0.0,True,0.03986600000000351,Stable or Gain
+South America,OWID_SAM,continent,2008,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),96.00276,95.0,0.0,True,0.7068839999999881,Stable or Gain
+South America,OWID_SAM,continent,2009,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.61462,95.0,0.0,True,-0.3881399999999928,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2010,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.00138,95.0,0.9986200000000025,False,-1.6132400000000047,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2011,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),94.93023,95.0,0.06977000000000544,False,0.9288499999999971,Stable or Gain
+South America,OWID_SAM,continent,2012,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),95.24847,95.0,0.0,True,0.31824000000000296,Stable or Gain
+South America,OWID_SAM,continent,2013,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.506676,95.0,1.4933240000000012,False,-1.7417939999999987,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2014,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.4206,95.0,1.5794000000000068,False,-0.08607600000000559,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2015,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),93.18839,95.0,1.8116100000000017,False,-0.23220999999999492,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2016,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),92.239296,95.0,2.760704000000004,False,-0.9490940000000023,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2017,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),88.73732,95.0,6.262680000000003,False,-3.501975999999999,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2018,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.99408,95.0,5.005920000000003,False,1.2567599999999999,Stable or Gain
+South America,OWID_SAM,continent,2019,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.63315,95.0,5.3668499999999995,False,-0.3609299999999962,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2020,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),80.00948,95.0,14.990520000000004,False,-9.623670000000004,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2021,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),76.226814,95.0,18.773185999999995,False,-3.782665999999992,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2022,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),78.42446,95.0,16.575540000000004,False,2.1976459999999918,Stable or Gain
+South America,OWID_SAM,continent,2023,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),85.79666,95.0,9.203339999999997,False,7.3722000000000065,Stable or Gain
+South America,OWID_SAM,continent,2024,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),89.3039,95.0,5.696100000000001,False,3.507239999999996,Stable or Gain
+South America,OWID_SAM,continent,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.5276,95.0,10.472399999999993,False,-4.776299999999992,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2009,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),0.7972102,90.0,89.2027898,False,,Stable or Gain
+South America,OWID_SAM,continent,2010,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),21.096748,90.0,68.903252,False,20.299537800000003,Stable or Gain
+South America,OWID_SAM,continent,2011,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),55.05256,90.0,34.94744,False,33.955811999999995,Stable or Gain
+South America,OWID_SAM,continent,2012,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),70.981636,90.0,19.018364000000005,False,15.929075999999995,Stable or Gain
+South America,OWID_SAM,continent,2013,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.521126,90.0,11.478874000000005,False,7.539490000000001,Stable or Gain
+South America,OWID_SAM,continent,2014,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),81.082184,90.0,8.917816000000002,False,2.5610580000000027,Stable or Gain
+South America,OWID_SAM,continent,2015,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),84.3945,90.0,5.605500000000006,False,3.3123159999999956,Stable or Gain
+South America,OWID_SAM,continent,2016,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.434875,90.0,11.565124999999995,False,-5.959624999999988,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2017,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),76.32381,90.0,13.676190000000005,False,-2.1110650000000106,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2018,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),76.984184,90.0,13.015816000000001,False,0.6603740000000045,Stable or Gain
+South America,OWID_SAM,continent,2019,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),74.8537,90.0,15.146299999999997,False,-2.1304839999999956,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2020,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),73.12955,90.0,16.870450000000005,False,-1.7241500000000087,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2021,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),67.66402,90.0,22.335980000000006,False,-5.465530000000001,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2022,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),69.45597,90.0,20.544030000000006,False,1.79195,Stable or Gain
+South America,OWID_SAM,continent,2023,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),77.041176,90.0,12.958824000000007,False,7.5852059999999994,Stable or Gain
+South America,OWID_SAM,continent,2024,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),81.28761,90.0,8.71239,False,4.246434000000008,Stable or Gain
+South America,OWID_SAM,continent,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),78.15584,90.0,11.844160000000002,False,-3.131770000000003,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,1980,Pol3,coverage__antigen_pol3,Polio (3rd dose),53.61987,90.0,36.38013,False,,Stable or Gain
+South America,OWID_SAM,continent,1981,Pol3,coverage__antigen_pol3,Polio (3rd dose),39.21132,90.0,50.78868,False,-14.408549999999998,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,1982,Pol3,coverage__antigen_pol3,Polio (3rd dose),47.66602,90.0,42.33398,False,8.454700000000003,Stable or Gain
+South America,OWID_SAM,continent,1983,Pol3,coverage__antigen_pol3,Polio (3rd dose),53.85006,90.0,36.14994,False,6.184039999999996,Stable or Gain
+South America,OWID_SAM,continent,1984,Pol3,coverage__antigen_pol3,Polio (3rd dose),57.478374,90.0,32.521626,False,3.628314000000003,Stable or Gain
+South America,OWID_SAM,continent,1985,Pol3,coverage__antigen_pol3,Polio (3rd dose),56.62888,90.0,33.37112,False,-0.849494,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1986,Pol3,coverage__antigen_pol3,Polio (3rd dose),56.375145,90.0,33.624855,False,-0.25373499999999893,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,1987,Pol3,coverage__antigen_pol3,Polio (3rd dose),60.88316,90.0,29.116840000000003,False,4.508014999999993,Stable or Gain
+South America,OWID_SAM,continent,1988,Pol3,coverage__antigen_pol3,Polio (3rd dose),67.218,90.0,22.781999999999996,False,6.334840000000007,Stable or Gain
+South America,OWID_SAM,continent,1989,Pol3,coverage__antigen_pol3,Polio (3rd dose),64.82646,90.0,25.173540000000003,False,-2.391540000000006,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1990,Pol3,coverage__antigen_pol3,Polio (3rd dose),69.40551,90.0,20.594489999999993,False,4.579050000000009,Stable or Gain
+South America,OWID_SAM,continent,1991,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.35679,90.0,16.643209999999996,False,3.951279999999997,Stable or Gain
+South America,OWID_SAM,continent,1992,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.461174,90.0,16.538826,False,0.10438399999999604,Stable or Gain
+South America,OWID_SAM,continent,1993,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.76149,90.0,16.238510000000005,False,0.30031599999999514,Stable or Gain
+South America,OWID_SAM,continent,1994,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.61255,90.0,13.387450000000001,False,2.851060000000004,Stable or Gain
+South America,OWID_SAM,continent,1995,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.497185,90.0,7.502814999999998,False,5.884635000000003,Stable or Gain
+South America,OWID_SAM,continent,1996,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.1419,90.0,7.858099999999993,False,-0.35528499999999497,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1997,Pol3,coverage__antigen_pol3,Polio (3rd dose),86.24622,90.0,3.753780000000006,False,4.104319999999987,Stable or Gain
+South America,OWID_SAM,continent,1998,Pol3,coverage__antigen_pol3,Polio (3rd dose),87.110985,90.0,2.8890150000000006,False,0.8647650000000056,Stable or Gain
+South America,OWID_SAM,continent,1999,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.362755,90.0,0.0,True,5.251770000000008,Stable or Gain
+South America,OWID_SAM,continent,2000,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.09919,90.0,0.0,True,-0.26356500000001404,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2001,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.19754,90.0,0.0,True,0.0983500000000106,Stable or Gain
+South America,OWID_SAM,continent,2002,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.05406,90.0,0.0,True,0.8565200000000033,Stable or Gain
+South America,OWID_SAM,continent,2003,Pol3,coverage__antigen_pol3,Polio (3rd dose),95.125336,90.0,0.0,True,2.0712759999999975,Stable or Gain
+South America,OWID_SAM,continent,2004,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.68062,90.0,0.0,True,-2.4447159999999997,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2005,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.92659,90.0,0.0,True,-0.7540300000000002,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2006,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.73688,90.0,0.0,True,1.8102899999999948,Stable or Gain
+South America,OWID_SAM,continent,2007,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.17337,90.0,0.0,True,-0.5635099999999937,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2008,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.859184,90.0,0.0,True,0.6858139999999935,Stable or Gain
+South America,OWID_SAM,continent,2009,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.972404,90.0,0.0,True,0.11321999999999832,Stable or Gain
+South America,OWID_SAM,continent,2010,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.021645,90.0,0.0,True,-0.9507589999999908,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2011,Pol3,coverage__antigen_pol3,Polio (3rd dose),92.35302,90.0,0.0,True,-0.6686250000000058,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2012,Pol3,coverage__antigen_pol3,Polio (3rd dose),91.43726,90.0,0.0,True,-0.9157600000000059,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2013,Pol3,coverage__antigen_pol3,Polio (3rd dose),90.110214,90.0,0.0,True,-1.3270459999999957,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2014,Pol3,coverage__antigen_pol3,Polio (3rd dose),90.58069,90.0,0.0,True,0.470476000000005,Stable or Gain
+South America,OWID_SAM,continent,2015,Pol3,coverage__antigen_pol3,Polio (3rd dose),93.461525,90.0,0.0,True,2.8808349999999905,Stable or Gain
+South America,OWID_SAM,continent,2016,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.36048,90.0,9.639520000000005,False,-13.101045,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2017,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.25423,90.0,4.745769999999993,False,4.893750000000011,Stable or Gain
+South America,OWID_SAM,continent,2018,Pol3,coverage__antigen_pol3,Polio (3rd dose),83.47724,90.0,6.522760000000005,False,-1.776990000000012,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2019,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.09665,90.0,5.903350000000003,False,0.619410000000002,Stable or Gain
+South America,OWID_SAM,continent,2020,Pol3,coverage__antigen_pol3,Polio (3rd dose),75.00437,90.0,14.995630000000006,False,-9.092280000000002,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2021,Pol3,coverage__antigen_pol3,Polio (3rd dose),71.74715,90.0,18.252849999999995,False,-3.2572199999999896,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2022,Pol3,coverage__antigen_pol3,Polio (3rd dose),75.13877,90.0,14.861230000000006,False,3.391619999999989,Stable or Gain
+South America,OWID_SAM,continent,2023,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.65822,90.0,9.34178,False,5.519450000000006,Stable or Gain
+South America,OWID_SAM,continent,1982,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.38212347,90.0,89.61787653,False,,Stable or Gain
+South America,OWID_SAM,continent,1983,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.46939957,90.0,89.53060043,False,0.08727609999999997,Stable or Gain
+South America,OWID_SAM,continent,1984,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.47206447,90.0,89.52793553,False,0.0026649000000000256,Stable or Gain
+South America,OWID_SAM,continent,1985,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.41938955,90.0,89.58061045,False,-0.052674920000000014,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1986,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.5832862,90.0,89.4167138,False,0.16389664999999998,Stable or Gain
+South America,OWID_SAM,continent,1987,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.62917805,90.0,89.37082195,False,0.04589185000000007,Stable or Gain
+South America,OWID_SAM,continent,1988,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.52073544,90.0,89.47926456,False,-0.10844261,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1989,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),0.6029372,90.0,89.3970628,False,0.0822017599999999,Stable or Gain
+South America,OWID_SAM,continent,1990,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.5506124,90.0,85.4493876,False,3.9476752000000004,Stable or Gain
+South America,OWID_SAM,continent,1991,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.6695166,90.0,85.3304834,False,0.11890419999999935,Stable or Gain
+South America,OWID_SAM,continent,1992,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.2707515,90.0,85.7292485,False,-0.39876509999999943,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1993,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.5130816,90.0,85.48691840000001,False,0.24233009999999933,Stable or Gain
+South America,OWID_SAM,continent,1994,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.5449085,90.0,85.4550915,False,0.031826900000000435,Stable or Gain
+South America,OWID_SAM,continent,1995,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),16.345201,90.0,73.654799,False,11.8002925,Stable or Gain
+South America,OWID_SAM,continent,1996,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),15.515122,90.0,74.484878,False,-0.8300789999999996,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,1997,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),26.671759,90.0,63.328241,False,11.156637000000002,Stable or Gain
+South America,OWID_SAM,continent,1998,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),34.285706,90.0,55.714294,False,7.613946999999996,Stable or Gain
+South America,OWID_SAM,continent,1999,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),34.202427,90.0,55.797573,False,-0.08327899999999744,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2000,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),86.40453,90.0,3.595470000000006,False,52.202102999999994,Stable or Gain
+South America,OWID_SAM,continent,2001,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),87.95091,90.0,2.0490900000000067,False,1.5463799999999992,Stable or Gain
+South America,OWID_SAM,continent,2002,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),85.88325,90.0,4.116749999999996,False,-2.0676599999999894,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2003,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.93777,90.0,0.0,True,9.054519999999997,Stable or Gain
+South America,OWID_SAM,continent,2004,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.622604,90.0,0.0,True,-1.315166000000005,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2005,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.72198,90.0,0.0,True,-0.9006239999999934,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2006,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.25601,90.0,0.0,True,2.5340300000000013,Stable or Gain
+South America,OWID_SAM,continent,2007,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.295876,90.0,0.0,True,0.03986600000000351,Stable or Gain
+South America,OWID_SAM,continent,2008,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),96.00276,90.0,0.0,True,0.7068839999999881,Stable or Gain
+South America,OWID_SAM,continent,2009,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.61462,90.0,0.0,True,-0.3881399999999928,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2010,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.00138,90.0,0.0,True,-1.6132400000000047,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2011,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),94.93023,90.0,0.0,True,0.9288499999999971,Stable or Gain
+South America,OWID_SAM,continent,2012,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),95.24847,90.0,0.0,True,0.31824000000000296,Stable or Gain
+South America,OWID_SAM,continent,2013,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.506676,90.0,0.0,True,-1.7417939999999987,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2014,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.4206,90.0,0.0,True,-0.08607600000000559,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2015,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),93.18839,90.0,0.0,True,-0.23220999999999492,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2016,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),92.239296,90.0,0.0,True,-0.9490940000000023,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2017,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),88.73732,90.0,1.2626800000000031,False,-3.501975999999999,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2018,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),89.99408,90.0,0.005920000000003256,False,1.2567599999999999,Stable or Gain
+South America,OWID_SAM,continent,2019,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),89.63315,90.0,0.36684999999999945,False,-0.3609299999999962,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2020,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),80.00948,90.0,9.990520000000004,False,-9.623670000000004,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2021,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),76.226814,90.0,13.773185999999995,False,-3.782665999999992,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2022,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),78.42446,90.0,11.575540000000004,False,2.1976459999999918,Stable or Gain
+South America,OWID_SAM,continent,2023,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),85.79666,90.0,4.203339999999997,False,7.3722000000000065,Stable or Gain
+South America,OWID_SAM,continent,2024,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),89.3039,90.0,0.6961000000000013,False,3.507239999999996,Stable or Gain
+South America,OWID_SAM,continent,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),84.5276,90.0,5.472399999999993,False,-4.776299999999992,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2006,RotaC,coverage__antigen_rotac,Rotavirus (completed series),22.58732,90.0,67.41268,False,,Stable or Gain
+South America,OWID_SAM,continent,2007,RotaC,coverage__antigen_rotac,Rotavirus (completed series),38.87474,90.0,51.12526,False,16.287420000000004,Stable or Gain
+South America,OWID_SAM,continent,2008,RotaC,coverage__antigen_rotac,Rotavirus (completed series),46.922382,90.0,43.077618,False,8.047641999999996,Stable or Gain
+South America,OWID_SAM,continent,2009,RotaC,coverage__antigen_rotac,Rotavirus (completed series),60.69448,90.0,29.30552,False,13.772098,Stable or Gain
+South America,OWID_SAM,continent,2010,RotaC,coverage__antigen_rotac,Rotavirus (completed series),65.31555,90.0,24.68445,False,4.621070000000003,Stable or Gain
+South America,OWID_SAM,continent,2011,RotaC,coverage__antigen_rotac,Rotavirus (completed series),70.276886,90.0,19.723113999999995,False,4.961336000000003,Stable or Gain
+South America,OWID_SAM,continent,2012,RotaC,coverage__antigen_rotac,Rotavirus (completed series),72.095276,90.0,17.904724,False,1.8183899999999937,Stable or Gain
+South America,OWID_SAM,continent,2013,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.44983,90.0,15.550169999999994,False,2.3545540000000074,Stable or Gain
+South America,OWID_SAM,continent,2014,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.12279,90.0,15.877210000000005,False,-0.3270400000000109,Minor Dip (-3 to 0 pp)
+South America,OWID_SAM,continent,2015,RotaC,coverage__antigen_rotac,Rotavirus (completed series),82.93354,90.0,7.066460000000006,False,8.810749999999999,Stable or Gain
+South America,OWID_SAM,continent,2016,RotaC,coverage__antigen_rotac,Rotavirus (completed series),78.75939,90.0,11.240610000000004,False,-4.174149999999997,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2017,RotaC,coverage__antigen_rotac,Rotavirus (completed series),72.991425,90.0,17.008574999999993,False,-5.76796499999999,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2018,RotaC,coverage__antigen_rotac,Rotavirus (completed series),72.58046,90.0,17.419539999999998,False,-0.41096500000000447,Sustained Decline (>=2 yrs)
+South America,OWID_SAM,continent,2019,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.993355,90.0,16.006645000000006,False,1.4128949999999918,Stable or Gain
+South America,OWID_SAM,continent,2020,RotaC,coverage__antigen_rotac,Rotavirus (completed series),67.79671,90.0,22.203289999999996,False,-6.1966449999999895,Critical Drop (<=-5 pp)
+South America,OWID_SAM,continent,2021,RotaC,coverage__antigen_rotac,Rotavirus (completed series),64.77633,90.0,25.22367,False,-3.020380000000003,Moderate Drop (-5 to -3 pp)
+South America,OWID_SAM,continent,2022,RotaC,coverage__antigen_rotac,Rotavirus (completed series),69.77743,90.0,20.222570000000005,False,5.001099999999994,Stable or Gain
+South America,OWID_SAM,continent,2023,RotaC,coverage__antigen_rotac,Rotavirus (completed series),73.90743,90.0,16.092569999999995,False,4.13000000000001,Stable or Gain
+South America,OWID_SAM,continent,2024,RotaC,coverage__antigen_rotac,Rotavirus (completed series),75.6352,90.0,14.364800000000002,False,1.7277699999999925,Stable or Gain
+South America,OWID_SAM,continent,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),74.881645,90.0,15.118354999999994,False,-0.7535549999999915,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,1980,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),20.0,90.0,70.0,False,,Stable or Gain
+World,OWID_WRL,global,1981,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),23.0,90.0,67.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1982,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),25.0,90.0,65.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1983,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),37.0,90.0,53.0,False,12.0,Stable or Gain
+World,OWID_WRL,global,1984,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),44.0,90.0,46.0,False,7.0,Stable or Gain
+World,OWID_WRL,global,1985,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),48.0,90.0,42.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,1986,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),51.0,90.0,39.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1987,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),55.0,90.0,35.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,1988,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),63.0,90.0,27.0,False,8.0,Stable or Gain
+World,OWID_WRL,global,1989,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),68.0,90.0,22.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,1990,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),76.0,90.0,14.0,False,8.0,Stable or Gain
+World,OWID_WRL,global,1991,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),71.0,90.0,19.0,False,-5.0,Critical Drop (<=-5 pp)
+World,OWID_WRL,global,1992,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),69.0,90.0,21.0,False,-2.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,1993,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),69.0,90.0,21.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1994,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1995,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1996,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1997,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),71.0,90.0,19.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,1998,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),71.0,90.0,19.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1999,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),71.0,90.0,19.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2000,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2001,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2002,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2003,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),74.0,90.0,16.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2004,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),76.0,90.0,14.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2005,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),77.0,90.0,13.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2006,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),78.0,90.0,12.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2007,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),78.0,90.0,12.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2008,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.0,90.0,9.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2009,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2010,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2011,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2012,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2013,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2014,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2015,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),85.0,90.0,5.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2016,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2017,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2018,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2019,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2020,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),83.0,90.0,7.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+World,OWID_WRL,global,2021,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),81.0,90.0,9.0,False,-2.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),85.0,90.0,5.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2023,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2024,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2025,DTP3,coverage__antigen_dtpcv3,Diphtheria-Tetanus-Pertussis (3rd dose),85.0,90.0,5.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1985,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,,Stable or Gain
+World,OWID_WRL,global,1986,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1987,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1988,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1989,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1990,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),1.0,90.0,89.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1991,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),1.0,90.0,89.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1992,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),3.0,90.0,87.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1993,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),4.0,90.0,86.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1994,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),7.0,90.0,83.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1995,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),11.0,90.0,79.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,1996,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),13.0,90.0,77.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1997,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),14.0,90.0,76.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1998,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),15.0,90.0,75.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1999,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),18.0,90.0,72.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2000,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),29.0,90.0,61.0,False,11.0,Stable or Gain
+World,OWID_WRL,global,2001,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),31.0,90.0,59.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2002,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),37.0,90.0,53.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2003,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),44.0,90.0,46.0,False,7.0,Stable or Gain
+World,OWID_WRL,global,2004,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),48.0,90.0,42.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2005,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),54.0,90.0,36.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2006,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),58.0,90.0,32.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2007,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),63.0,90.0,27.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,2008,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),69.0,90.0,21.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2009,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),73.0,90.0,17.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2010,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),72.0,90.0,18.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2011,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),74.0,90.0,16.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2012,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),79.0,90.0,11.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,2013,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),78.0,90.0,12.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2014,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),81.0,90.0,9.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2015,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.0,90.0,7.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2016,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2017,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2018,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2019,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),86.0,90.0,4.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2020,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),83.0,90.0,7.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+World,OWID_WRL,global,2021,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),81.0,90.0,9.0,False,-2.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2023,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2024,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2025,HepB3,coverage__antigen_hepb3,Hepatitis B (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1990,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,,Stable or Gain
+World,OWID_WRL,global,1991,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),0.0,90.0,90.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1992,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),1.0,90.0,89.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1993,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),1.0,90.0,89.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1994,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),1.0,90.0,89.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1995,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),4.0,90.0,86.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1996,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),5.0,90.0,85.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1997,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),5.0,90.0,85.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1998,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),7.0,90.0,83.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1999,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),8.0,90.0,82.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2000,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),13.0,90.0,77.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,2001,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),14.0,90.0,76.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2002,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),16.0,90.0,74.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2003,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),17.0,90.0,73.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2004,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),19.0,90.0,71.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2005,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),20.0,90.0,70.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2006,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),21.0,90.0,69.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2007,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),24.0,90.0,66.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2008,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),27.0,90.0,63.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2009,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),38.0,90.0,52.0,False,11.0,Stable or Gain
+World,OWID_WRL,global,2010,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),40.0,90.0,50.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2011,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),42.0,90.0,48.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2012,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),44.0,90.0,46.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2013,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),50.0,90.0,40.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2014,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),54.0,90.0,36.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2015,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),63.0,90.0,27.0,False,9.0,Stable or Gain
+World,OWID_WRL,global,2016,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),70.0,90.0,20.0,False,7.0,Stable or Gain
+World,OWID_WRL,global,2017,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),71.0,90.0,19.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2018,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),73.0,90.0,17.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2019,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),74.0,90.0,16.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2020,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),73.0,90.0,17.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2021,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),72.0,90.0,18.0,False,-1.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),77.0,90.0,13.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,2023,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),77.0,90.0,13.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2024,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),78.0,90.0,12.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2025,Hib3,coverage__antigen_hib3,Haemophilus influenzae type b (3rd dose),78.0,90.0,12.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2015,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),26.0,90.0,64.0,False,,Stable or Gain
+World,OWID_WRL,global,2016,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),45.0,90.0,45.0,False,19.0,Stable or Gain
+World,OWID_WRL,global,2017,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),61.0,90.0,29.0,False,16.0,Stable or Gain
+World,OWID_WRL,global,2018,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),75.0,90.0,15.0,False,14.0,Stable or Gain
+World,OWID_WRL,global,2019,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),84.0,90.0,6.0,False,9.0,Stable or Gain
+World,OWID_WRL,global,2020,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),82.0,90.0,8.0,False,-2.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2021,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),81.0,90.0,9.0,False,-1.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),85.0,90.0,5.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2023,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),85.0,90.0,5.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2024,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2025,IPV1,coverage__antigen_ipv1,Inactivated Polio Vaccine (1st dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1980,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),16.0,95.0,79.0,False,,Stable or Gain
+World,OWID_WRL,global,1981,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),19.0,95.0,76.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1982,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),20.0,95.0,75.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1983,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),36.0,95.0,59.0,False,16.0,Stable or Gain
+World,OWID_WRL,global,1984,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),40.0,95.0,55.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,1985,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),46.0,95.0,49.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,1986,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),46.0,95.0,49.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1987,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),53.0,95.0,42.0,False,7.0,Stable or Gain
+World,OWID_WRL,global,1988,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),62.0,95.0,33.0,False,9.0,Stable or Gain
+World,OWID_WRL,global,1989,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),67.0,95.0,28.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,1990,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),73.0,95.0,22.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,1991,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),68.0,95.0,27.0,False,-5.0,Critical Drop (<=-5 pp)
+World,OWID_WRL,global,1992,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),68.0,95.0,27.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1993,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),69.0,95.0,26.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1994,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),71.0,95.0,24.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1995,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),73.0,95.0,22.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1996,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),73.0,95.0,22.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1997,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),71.0,95.0,24.0,False,-2.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,1998,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),70.0,95.0,25.0,False,-1.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,1999,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),71.0,95.0,24.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2000,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),71.0,95.0,24.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2001,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),72.0,95.0,23.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2002,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),72.0,95.0,23.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2003,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),73.0,95.0,22.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2004,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),75.0,95.0,20.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2005,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),77.0,95.0,18.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2006,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),79.0,95.0,16.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2007,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),79.0,95.0,16.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2008,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),81.0,95.0,14.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2009,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2010,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2011,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2012,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2013,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2014,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2015,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2016,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),85.0,95.0,10.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2017,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),85.0,95.0,10.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2018,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2019,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),86.0,95.0,9.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2020,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,-3.0,Moderate Drop (-5 to -3 pp)
+World,OWID_WRL,global,2021,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),81.0,95.0,14.0,False,-2.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2023,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),83.0,95.0,12.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2024,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2025,MCV1,coverage__antigen_mcv1,Measles-Containing Vaccine (1st dose),84.0,95.0,11.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2008,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),4.0,90.0,86.0,False,,Stable or Gain
+World,OWID_WRL,global,2009,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),6.0,90.0,84.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2010,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),10.0,90.0,80.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2011,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),15.0,90.0,75.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,2012,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),19.0,90.0,71.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2013,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),26.0,90.0,64.0,False,7.0,Stable or Gain
+World,OWID_WRL,global,2014,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),32.0,90.0,58.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2015,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),38.0,90.0,52.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2016,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),41.0,90.0,49.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2017,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),45.0,90.0,45.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2018,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),48.0,90.0,42.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2019,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),51.0,90.0,39.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2020,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),52.0,90.0,38.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2021,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),51.0,90.0,39.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2022,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),60.0,90.0,30.0,False,9.0,Stable or Gain
+World,OWID_WRL,global,2023,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),66.0,90.0,24.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2024,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),69.0,90.0,21.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2025,PCVc,coverage__antigen_pcvc,Pneumococcal Conjugate (final dose),71.0,90.0,19.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1980,Pol3,coverage__antigen_pol3,Polio (3rd dose),21.0,90.0,69.0,False,,Stable or Gain
+World,OWID_WRL,global,1981,Pol3,coverage__antigen_pol3,Polio (3rd dose),22.0,90.0,68.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1982,Pol3,coverage__antigen_pol3,Polio (3rd dose),41.0,90.0,49.0,False,19.0,Stable or Gain
+World,OWID_WRL,global,1983,Pol3,coverage__antigen_pol3,Polio (3rd dose),42.0,90.0,48.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1984,Pol3,coverage__antigen_pol3,Polio (3rd dose),46.0,90.0,44.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,1985,Pol3,coverage__antigen_pol3,Polio (3rd dose),50.0,90.0,40.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,1986,Pol3,coverage__antigen_pol3,Polio (3rd dose),50.0,90.0,40.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1987,Pol3,coverage__antigen_pol3,Polio (3rd dose),56.0,90.0,34.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,1988,Pol3,coverage__antigen_pol3,Polio (3rd dose),64.0,90.0,26.0,False,8.0,Stable or Gain
+World,OWID_WRL,global,1989,Pol3,coverage__antigen_pol3,Polio (3rd dose),70.0,90.0,20.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,1990,Pol3,coverage__antigen_pol3,Polio (3rd dose),75.0,90.0,15.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,1991,Pol3,coverage__antigen_pol3,Polio (3rd dose),71.0,90.0,19.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+World,OWID_WRL,global,1992,Pol3,coverage__antigen_pol3,Polio (3rd dose),69.0,90.0,21.0,False,-2.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,1993,Pol3,coverage__antigen_pol3,Polio (3rd dose),70.0,90.0,20.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1994,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,1995,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.0,90.0,17.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1996,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.0,90.0,17.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1997,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.0,90.0,17.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1998,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,1999,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2000,Pol3,coverage__antigen_pol3,Polio (3rd dose),72.0,90.0,18.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2001,Pol3,coverage__antigen_pol3,Polio (3rd dose),73.0,90.0,17.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2002,Pol3,coverage__antigen_pol3,Polio (3rd dose),74.0,90.0,16.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2003,Pol3,coverage__antigen_pol3,Polio (3rd dose),75.0,90.0,15.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2004,Pol3,coverage__antigen_pol3,Polio (3rd dose),76.0,90.0,14.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2005,Pol3,coverage__antigen_pol3,Polio (3rd dose),78.0,90.0,12.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2006,Pol3,coverage__antigen_pol3,Polio (3rd dose),79.0,90.0,11.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2007,Pol3,coverage__antigen_pol3,Polio (3rd dose),80.0,90.0,10.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2008,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.0,90.0,8.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2009,Pol3,coverage__antigen_pol3,Polio (3rd dose),83.0,90.0,7.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2010,Pol3,coverage__antigen_pol3,Polio (3rd dose),83.0,90.0,7.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2011,Pol3,coverage__antigen_pol3,Polio (3rd dose),83.0,90.0,7.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2012,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2013,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2014,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2015,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2016,Pol3,coverage__antigen_pol3,Polio (3rd dose),85.0,90.0,5.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2017,Pol3,coverage__antigen_pol3,Polio (3rd dose),86.0,90.0,4.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2018,Pol3,coverage__antigen_pol3,Polio (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2019,Pol3,coverage__antigen_pol3,Polio (3rd dose),86.0,90.0,4.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2020,Pol3,coverage__antigen_pol3,Polio (3rd dose),82.0,90.0,8.0,False,-4.0,Moderate Drop (-5 to -3 pp)
+World,OWID_WRL,global,2021,Pol3,coverage__antigen_pol3,Polio (3rd dose),81.0,90.0,9.0,False,-1.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2023,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2024,Pol3,coverage__antigen_pol3,Polio (3rd dose),84.0,90.0,6.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1980,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),3.0,90.0,87.0,False,,Stable or Gain
+World,OWID_WRL,global,1981,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.0,90.0,86.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1982,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.0,90.0,86.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1983,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),4.0,90.0,86.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1984,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),5.0,90.0,85.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1985,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),5.0,90.0,85.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1986,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),5.0,90.0,85.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1987,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),5.0,90.0,85.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1988,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),6.0,90.0,84.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1989,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),7.0,90.0,83.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1990,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),7.0,90.0,83.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1991,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),8.0,90.0,82.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1992,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),8.0,90.0,82.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1993,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),9.0,90.0,81.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1994,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),10.0,90.0,80.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1995,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),11.0,90.0,79.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1996,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),12.0,90.0,78.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,1997,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),12.0,90.0,78.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,1998,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),15.0,90.0,75.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,1999,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),16.0,90.0,74.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2000,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),20.0,90.0,70.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2001,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),21.0,90.0,69.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2002,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),21.0,90.0,69.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2003,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),22.0,90.0,68.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2004,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),23.0,90.0,67.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2005,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),23.0,90.0,67.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2006,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),25.0,90.0,65.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2007,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),25.0,90.0,65.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2008,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),25.0,90.0,65.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2009,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),25.0,90.0,65.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2010,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),34.0,90.0,56.0,False,9.0,Stable or Gain
+World,OWID_WRL,global,2011,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),37.0,90.0,53.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2012,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),39.0,90.0,51.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2013,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),42.0,90.0,48.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2014,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),44.0,90.0,46.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2015,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),46.0,90.0,44.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2016,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),47.0,90.0,43.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2017,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),51.0,90.0,39.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2018,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),68.0,90.0,22.0,False,17.0,Stable or Gain
+World,OWID_WRL,global,2019,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),69.0,90.0,21.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2020,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),68.0,90.0,22.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2021,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),66.0,90.0,24.0,False,-2.0,Sustained Decline (>=2 yrs)
+World,OWID_WRL,global,2022,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),72.0,90.0,18.0,False,6.0,Stable or Gain
+World,OWID_WRL,global,2023,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),71.0,90.0,19.0,False,-1.0,Minor Dip (-3 to 0 pp)
+World,OWID_WRL,global,2024,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),73.0,90.0,17.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2025,RCV1,coverage__antigen_rcv1,Rubella-Containing Vaccine (1st dose),73.0,90.0,17.0,False,0.0,Stable or Gain
+World,OWID_WRL,global,2006,RotaC,coverage__antigen_rotac,Rotavirus (completed series),1.0,90.0,89.0,False,,Stable or Gain
+World,OWID_WRL,global,2007,RotaC,coverage__antigen_rotac,Rotavirus (completed series),2.0,90.0,88.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2008,RotaC,coverage__antigen_rotac,Rotavirus (completed series),4.0,90.0,86.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2009,RotaC,coverage__antigen_rotac,Rotavirus (completed series),6.0,90.0,84.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2010,RotaC,coverage__antigen_rotac,Rotavirus (completed series),8.0,90.0,82.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2011,RotaC,coverage__antigen_rotac,Rotavirus (completed series),9.0,90.0,81.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2012,RotaC,coverage__antigen_rotac,Rotavirus (completed series),11.0,90.0,79.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2013,RotaC,coverage__antigen_rotac,Rotavirus (completed series),14.0,90.0,76.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2014,RotaC,coverage__antigen_rotac,Rotavirus (completed series),18.0,90.0,72.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2015,RotaC,coverage__antigen_rotac,Rotavirus (completed series),22.0,90.0,68.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2016,RotaC,coverage__antigen_rotac,Rotavirus (completed series),24.0,90.0,66.0,False,2.0,Stable or Gain
+World,OWID_WRL,global,2017,RotaC,coverage__antigen_rotac,Rotavirus (completed series),27.0,90.0,63.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2018,RotaC,coverage__antigen_rotac,Rotavirus (completed series),35.0,90.0,55.0,False,8.0,Stable or Gain
+World,OWID_WRL,global,2019,RotaC,coverage__antigen_rotac,Rotavirus (completed series),40.0,90.0,50.0,False,5.0,Stable or Gain
+World,OWID_WRL,global,2020,RotaC,coverage__antigen_rotac,Rotavirus (completed series),48.0,90.0,42.0,False,8.0,Stable or Gain
+World,OWID_WRL,global,2021,RotaC,coverage__antigen_rotac,Rotavirus (completed series),49.0,90.0,41.0,False,1.0,Stable or Gain
+World,OWID_WRL,global,2022,RotaC,coverage__antigen_rotac,Rotavirus (completed series),52.0,90.0,38.0,False,3.0,Stable or Gain
+World,OWID_WRL,global,2023,RotaC,coverage__antigen_rotac,Rotavirus (completed series),56.0,90.0,34.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2024,RotaC,coverage__antigen_rotac,Rotavirus (completed series),60.0,90.0,30.0,False,4.0,Stable or Gain
+World,OWID_WRL,global,2025,RotaC,coverage__antigen_rotac,Rotavirus (completed series),61.0,90.0,29.0,False,1.0,Stable or Gain
