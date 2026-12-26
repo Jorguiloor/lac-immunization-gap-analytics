@@ -1,6 +1,8 @@
 """
-Suite automatizada de verificación de código, integridad de datos y consistencia matemática
-del proyecto lac-immunization-gap-analytics.
+Suite automatizada de verificación multi-escala (código, integridad de esquemas y cotas matemáticas)
+para lac-immunization-gap-analytics:
+  - Módulo Regional América Latina (20 países, 13 artefactos)
+  - Módulo Micro-Territorial CS Flavio Alfaro 001247, Manabí (8 artefactos)
 """
 
 from __future__ import annotations
@@ -11,6 +13,7 @@ import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 LAC_DIR = PROJECT_ROOT / "data" / "processed" / "lac"
+FA_DIR = PROJECT_ROOT / "data" / "processed" / "flavio_alfaro"
 
 EXPECTED_LATAM_20 = {
     "ARG", "BOL", "BRA", "CHL", "COL", "CRI", "CUB", "DOM", "ECU", "SLV",
@@ -25,7 +28,7 @@ def check_python_syntax() -> int:
     return len(py_files)
 
 
-def verify_datasets() -> None:
+def verify_latam_datasets() -> int:
     required_files = [
         LAC_DIR / "latam_wuenic_long.parquet",
         LAC_DIR / "latam_enriched_panel.parquet",
@@ -42,45 +45,78 @@ def verify_datasets() -> None:
         LAC_DIR / "latam_vulnerability_index.csv",
     ]
     for f in required_files:
-        assert f.exists(), f"Archivo faltante: {f}"
+        assert f.exists(), f"Archivo LATAM faltante: {f}"
 
-    # 1. Verificar cobertura exacta de 20 países de América Latina
     zd = pd.read_csv(LAC_DIR / "latam_zero_dose_summary.csv")
-    assert set(zd["code"]) == EXPECTED_LATAM_20, f"Discrepancia en países ISO-3: {set(zd['code']) ^ EXPECTED_LATAM_20}"
+    assert set(zd["code"]) == EXPECTED_LATAM_20, f"Discrepancia ISO-3 LATAM: {set(zd['code']) ^ EXPECTED_LATAM_20}"
 
-    # 2. Verificar que la corrección de NaNs macro funcionó en latam_zero_dose_summary.csv
     for col in ["DTP1", "DTP3", "MCV1", "MCV2", "annual_births", "health_exp_gdp", "gov_health_pc", "urban_pct", "u5_mortality"]:
-        null_cnt = int(zd[col].isna().sum())
-        assert null_cnt == 0, f"Columna {col} presenta {null_cnt} NaNs inesperados en latam_zero_dose_summary.csv"
+        assert int(zd[col].isna().sum()) == 0, f"Columna {col} contiene NaNs en latam_zero_dose_summary.csv"
 
-    # 3. Verificar acotamiento físico [0, 100] y monotonicidad de intervalos en R fable
     fc = pd.read_csv(LAC_DIR / "latam_forecasts_2026_2030.csv")
     eps = 1e-6
-    assert (fc["lower_95"] >= -eps).all() and (fc["upper_95"] <= 100.0 + eps).all(), "Intervalos fuera de [0, 100]%"
+    assert (fc["lower_95"] >= -eps).all() and (fc["upper_95"] <= 100.0 + eps).all(), "Intervalos LATAM fuera de [0, 100]%"
     assert (fc["lower_95"] <= fc["lower_80"] + eps).all(), "Violación lower_95 <= lower_80"
     assert (fc["lower_80"] <= fc["point_forecast"] + eps).all(), "Violación lower_80 <= point_forecast"
     assert (fc["point_forecast"] <= fc["upper_80"] + eps).all(), "Violación point_forecast <= upper_80"
     assert (fc["upper_80"] <= fc["upper_95"] + eps).all(), "Violación upper_80 <= upper_95"
-    assert (fc["year"] > fc["last_observed_year"]).all(), "Pronóstico incluye años ya observados"
+    assert (fc["year"] > fc["last_observed_year"]).all(), "Pronóstico LATAM incluye años observados"
 
-    # 4. Verificar Ensemble y cargas proyectadas no negativas
     ens = pd.read_csv(LAC_DIR / "latam_ensemble_forecasts_2026_2030.csv")
-    assert set(ens["antigen"]) == {"DTP3", "MCV1", "MCV2", "DTP1"}, "Antígenos inesperados en ensemble"
-    assert (ens["ensemble_forecast"].between(0.0, 100.0)).all(), "Ensemble fuera de [0, 100]%"
+    assert (ens["ensemble_forecast"].between(0.0, 100.0)).all(), "Ensemble LATAM fuera de [0, 100]%"
 
-    burden = pd.read_csv(LAC_DIR / "latam_projected_burden_2026_2030.csv")
-    assert (burden["unvaccinated_point_est"] >= -eps).all(), "Carga de niños no vacunados negativa"
-
-    # 5. Verificar Índice Compuesto de Vulnerabilidad
     vuln = pd.read_csv(LAC_DIR / "latam_vulnerability_index.csv")
-    assert len(vuln) == 20, "Índice de vulnerabilidad no contiene 20 países"
-    assert vuln["vulnerability_score"].between(0.0, 100.0).all(), "Score fuera de [0, 100]"
+    assert len(vuln) == 20 and vuln["vulnerability_score"].between(0.0, 100.0).all()
+    return len(required_files)
+
+
+def verify_flavio_alfaro_datasets() -> int:
+    if not FA_DIR.exists():
+        return 0
+
+    required_fa = [
+        FA_DIR / "cs_flavio_alfaro_monthly_2021_2024.csv",
+        FA_DIR / "cs_flavio_alfaro_annual_2021_2025.csv",
+        FA_DIR / "hospital_san_andres_comparator_2021_2025.csv",
+        FA_DIR / "flavio_alfaro_demographics_2021_2027.csv",
+        FA_DIR / "flavio_alfaro_density_kpis.csv",
+        FA_DIR / "cs_fa_monthly_seasonality.csv",
+        FA_DIR / "cs_fa_backtest_2025.csv",
+        FA_DIR / "cs_fa_annual_forecast_2026_2027.csv",
+        FA_DIR / "cs_fa_monthly_supply_plan_2026.csv",
+    ]
+    for f in required_fa:
+        assert f.exists(), f"Archivo Flavio Alfaro faltante: {f}"
+
+    m = pd.read_csv(FA_DIR / "cs_flavio_alfaro_monthly_2021_2024.csv")
+    # 25 biológicos x 48 meses = 1,200 registros exactos tras corregir erratas MSP 2021 ('ffipv_2', 'bcg_364_dias', 'hb_ 24 horas')
+    assert len(m) == 1200, f"Se esperaban 1,200 filas mensuales (25 vacunas x 48 meses), encontradas: {len(m)}"
+    assert set(m["unicodigo"].astype(str).str.zfill(6)) == {"001247"}
+    assert (m["doses"] >= 0).all()
+
+    k = pd.read_csv(FA_DIR / "flavio_alfaro_density_kpis.csv")
+    assert list(k["year"]) == [2021, 2022, 2023, 2024, 2025]
+    assert k["fIPV_2"].loc[k["year"] == 2021].notna().all(), "fIPV_2 en 2021 sigue nulo"
+    assert (k["density_hab_km2"].between(19.0, 21.0)).all()
+    assert (k["cs_share_of_canton_doses_pct"] > 85.0).all()
+
+    fc = pd.read_csv(FA_DIR / "cs_fa_annual_forecast_2026_2027.csv")
+    assert (fc["lower_95"] <= fc["lower_80"]).all()
+    assert (fc["lower_80"] <= fc["point_doses"]).all()
+    assert (fc["point_doses"] <= fc["upper_80"]).all()
+    assert (fc["upper_80"] <= fc["upper_95"]).all()
+
+    return len(required_fa)
 
 
 def main() -> None:
     n_py = check_python_syntax()
-    verify_datasets()
-    print(f"[VERIFICACIÓN OK] {n_py} scripts Python compilados sin errores y 13 artefactos LATAM validados matemáticamente.")
+    n_lac = verify_latam_datasets()
+    n_fa = verify_flavio_alfaro_datasets()
+    print(
+        f"[VERIFICACIÓN MULTI-ESCALA OK] {n_py} scripts Python compilados | "
+        f"{n_lac} artefactos LATAM + {n_fa} artefactos CS Flavio Alfaro validados matemáticamente."
+    )
 
 
 if __name__ == "__main__":

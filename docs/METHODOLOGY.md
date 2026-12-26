@@ -1,43 +1,39 @@
-# Metodología Epidemiológica, Econométrica y Diccionario de Datos
+# Metodología Epidemiológica, Econométrica y Diccionario de Datos Multi-Escala
 
-Este documento describe las definiciones operativas, el flujo de transformación de 10 pasos y los artefactos generados por `lac-immunization-gap-analytics` para garantizar **reproducibilidad científica** y **rigor estadístico**.
-
----
-
-## 1. Flujo Reproducible de 10 Pasos + QA (`run_pipeline.py`)
-
-1. `python/ingest/download_owid_wuenic.py`: ingesta directa OWID WUENIC (`CSV` + `JSON`) con manifiesto `SHA-256`.
-2. `r/01_auditoria_eda.R`: auditoría exploratoria de las `219` entidades (`195` países + `24` agregados).
-3. `python/analytics/build_immunization_metrics.py`: transformación *tidy*, brechas IA2030 y alertas de caída $\Delta \text{YoY}$.
-4. `r/02_analisis_brechas_global.R`: resumen internacional de cumplimiento IA2030.
-5. `python/lac/filter_latam.py`: aislamiento estructural de los **20 países soberanos de América Latina** (definición CEPAL/OPS) y benchmarks regionales.
-6. `python/lac/ingest_latam_enrichment.py`: integración con caché crudo (`data/raw/lac/manifest_lac.json`) de **OMS GHO (`DTP1`, `MCV2`)**, **ONU WPP (`nacimientos 1980–2030`)** y **Banco Mundial WDI** (gasto en salud, PIB per cápita PPP, urbanización y mortalidad `<5`).
-7. `r/lac/01_latam_forecast_fable.R`: modelado univariado en escala `scaled_logit` para los **11 antígenos** (`ETS_Damped`, `ETS_SES`, `ARIMA_Auto`, `ARIMA_COVID`), calibración empírica de intervalos (`IC 80%`/`95%`) y proyección `2026–2030`.
-8. `r/lac/02_multivariate_panel_analysis.R`: econometría de panel con efectos fijos de país y **errores estándar robustos clusterizados por país (`sandwich::vcovCL` HC1)**, descomponiendo la erosión pre-COVID (`2016–2019`), el choque COVID-19 (`2020–2022`) y el rebote post-COVID (`2023–2025`).
-9. `python/lac/multivariate_forecast_latam.py`: *backtesting* **recursivo multi-paso real (`h=1..3`, `2023–2025`)** con `Ridge`, `RandomForest` e `HistGBM`, construcción del **Ensemble Híbrido (`50% R fable + 50% Mejor ML Python`)** y estimación de carga proyectada de niños no vacunados (`2026–2030`).
-10. `python/lac/build_latam_risk_index.py` + `python/tests/verify_pipeline.py`: cálculo del **Índice Compuesto de Vulnerabilidad Vacunal OPS/PAHO** (`0–100`, 5 Tiers operativos) y verificación automatizada de código y cotas matemáticas.
+Este documento detalla las definiciones matemáticas, el flujo reproducible de **12 pasos + QA** y el diccionario de artefactos procesados en `data/processed/lac/` y `data/processed/flavio_alfaro/`.
 
 ---
 
-## 2. Definiciones Operativas de Indicadores
+## 1. Flujo Reproducible de 12 Pasos (`run_pipeline.py`)
 
-| Indicador | Fórmula / Regla | Interpretación en Salud Pública |
-| :--- | :--- | :--- |
-| **Meta IA2030 (`ia2030_target`)** | $95\%$ para `MCV1` y `MCV2`; $90\%$ para el resto | Umbral OMS/OPS de control e inmunidad colectiva. |
-| **Cero Dosis (`zero_dose_pct`)** | $\max(0,\ 100 - \text{DTP1})$ | Porcentaje de niños sin acceso inicial al programa de inmunización. |
-| **Deserción Primaria (`dropout_dtp1_dtp3_pct`)** | $\frac{\text{DTP1} - \text{DTP3}}{\text{DTP1}} \times 100$ | Falla de retención/seguimiento del servicio de atención primaria (alerta $\ge 10\%$). |
-| **Deserción Sarampión (`dropout_mcv1_mcv2_pct`)** | $\frac{\text{MCV1} - \text{MCV2}}{\text{MCV1}} \times 100$ | Pérdida de protección completa entre 1ª y 2ª dosis de sarampión. |
-| **Cobertura Ponderada LATAM** | $\frac{\sum_i \text{Cobertura}_{i,t} \cdot \text{Nacimientos}_{i,t}}{\sum_i \text{Nacimientos}_{i,t}}$ | Cobertura poblacional real de la cohorte regional de nacimientos. |
-| **Índice de Vulnerabilidad (`vulnerability_score`)** | $0.30 S_{\text{acceso}} + 0.20 S_{\text{retención}} + 0.25 S_{\text{sarampión}} + 0.15 S_{\text{tendencia}} + 0.10 S_{\text{proy2030}}$ | Escala `[0, 100]` que clasifica a los 20 países en 5 Tiers de intervención OPS. |
+1. **Pasos 1–4 (Escala Global — `195` países + `24` agregados):** Ingesta directa OWID WUENIC (`CSV` + `JSON` con `manifest.json` SHA-256), auditoría R, cálculo de brechas IA2030 ($\ge 95\%$ sarampión, $\ge 90\%$ resto) y *benchmarks* OMS/UNICEF/Banco Mundial.
+2. **Pasos 5–10 (Escala Regional — América Latina, `20` países, `11` antígenos):**
+   * Enriquecimiento con **OMS GHO (`DTP1`, `MCV2`)**, **ONU WPP (`nacimientos 1980–2030`)** y **Banco Mundial WDI** (`data/raw/lac/manifest_lac.json`).
+   * Pronósticos `2026–2030` en R `fable` con transformación `scaled_logit`, intervención `ARIMA_COVID` y calibración empírica de intervalos (`IC 80%`/`95%`).
+   * Econometría de efectos fijos con errores robustos clusterizados por país (`sandwich::vcovCL` HC1) para medir erosión pre-COVID (`2016–2019`), choque COVID (`2020–2022`) y recuperación (`2023–2025`).
+   * *Backtesting* recursivo multi-paso `h=1..3` en Python (`Ridge`, `RandomForest`, `HistGBM`), **Ensemble Híbrido `50/50` (R + Python)**, carga proyectada de niños no vacunados e **Índice de Vulnerabilidad OPS/PAHO** (`5` Tiers).
+3. **Pasos 11–12 (Escala Micro-Territorial — CS Flavio Alfaro `001247`, Manabí, `2021–2027`):**
+   * Lectura XML en memoria (modo solo lectura) de los paquetes MSP `2021–2024` (`.zip`, formato ancho mensual) y `2025` (`.rar`, formato largo anual con transición `Pentavalente + fIPV → Hexavalente`).
+   * Integración demográfica con Censos INEC `2010` (`25,004` hab) y `2022` (`26,415` hab; `1,343.43 km²`; `19.66 hab/km²`; `68.5%` rural dispersa; radio equivalente $R_{\text{eq}} = \sqrt{A/\pi} = 20.68\text{ km}$).
+   * Estacionalidad mensual (`48` meses), *backtesting* mensual$\rightarrow$anual contra el cierre real `2025`, proyección `2026–2027` y plan mensual de abastecimiento de cadena de frío `2026` (`+10%` margen de reserva).
 
 ---
 
-## 3. Artefactos Principales en `data/processed/lac/`
+## 2. Indicadores Clave Multi-Escala
 
-* `latam_enriched_panel.parquet` / `.csv`: panel maestro país-año (`1980–2030`, `1,020` filas, `20` países).
-* `latam_weighted_trends.csv`: comparación anual `1980–2025` entre cobertura ponderada por nacimientos y promedio simple.
-* `latam_zero_dose_summary.csv`: corte `2025` de Cero Dosis, deserción `DTP1→DTP3` y `MCV1→MCV2`, cargas absolutas y covariables macro con `macro_ref_year`.
-* `latam_forecasts_2026_2030.csv` y `latam_interval_calibration.csv`: pronósticos R `fable` para los `11` antígenos y validación empírica de intervalos.
-* `latam_ensemble_forecasts_2026_2030.csv` y `latam_projected_burden_2026_2030.csv`: pronósticos híbridos R+Python y niños no vacunados proyectados a `2030`.
-* `latam_determinants_regression.csv` y `latam_regime_erosion_analysis.csv`: resultados econométricos con errores estándar clusterizados por país.
-* `latam_vulnerability_index.csv`: ranking regional y tipología operativa OPS/PAHO.
+| Escala | Indicador | Fórmula Operativa | Propósito |
+| :---: | :--- | :--- | :--- |
+| **LATAM** | Cobertura Ponderada | $\frac{\sum_i \text{Cob}_{i,t} \cdot \text{Nac}_{i,t}}{\sum_i \text{Nac}_{i,t}}$ | Elimina el sesgo de equiparar países con distinta cohorte demográfica |
+| **LATAM** | Cero Dosis / Deserción | $100 - \text{DTP1}$ ; $\frac{\text{DTP1} - \text{DTP3}}{\text{DTP1}} \times 100$ | Distingue barreras de acceso inicial frente a fallas de seguimiento |
+| **Micro (CS)** | Presión Demográfica y Espacial | $\frac{\text{Dosis}_t}{\text{Pob}_t}\times 1000$ ; $\frac{\text{Dosis}_t}{1343.43\text{ km}^2}$ | Mide intensidad operativa por habitante y por $\text{km}^2$ en territorio rural |
+| **Micro (CS)** | Esquema Comparable (`comparable_core_doses`) | Excluye `fIPV_1/2` suelto (`2021–2024`) y `TDAP` (`2025`) | Permite comparar `2021–2024` con `2025` tras la introducción de Hexavalente |
+| **Micro (CS)** | Stock Mensual Cadena de Frío | $\lceil \hat{D}_{2026} \cdot w_m \cdot 1.10 \rceil$ | Planificación logística mensual basada en peso estacional empírico $w_m$ |
+
+---
+
+## 3. Diccionario de Artefactos Micro-Territoriales (`data/processed/flavio_alfaro/`)
+
+* `cs_flavio_alfaro_monthly_2021_2024.csv`: `1,200` registros exactos (`25` biológicos $\times$ `48` meses) verificados para `unicodigo = 001247`.
+* `cs_flavio_alfaro_annual_2021_2025.csv` y `hospital_san_andres_comparator_2021_2025.csv`: series anuales armonizadas del CS Tipo B (`001247`) y del Hospital Básico (`001413`).
+* `flavio_alfaro_demographics_2021_2027.csv` y `flavio_alfaro_density_kpis.csv`: población urbana/rural, densidad `hab/km²`, cohorte `<1 año`, dosis físicas vs. comparables, participación cantonal, deserción intra-esquema y comparación contra WUENIC Ecuador.
+* `cs_fa_monthly_seasonality.csv`, `cs_fa_backtest_2025.csv`, `cs_fa_annual_forecast_2026_2027.csv` y `cs_fa_monthly_supply_plan_2026.csv`: salidas estadísticas y logísticas de R `fable`.

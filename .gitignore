@@ -12,11 +12,13 @@ venv/
 renv/library/
 renv/staging/
 
-# Datos crudos descargados y procesados globales (data/processed/lac/ se versiona para despliegue directo del dashboard LATAM)
+# Datos crudos pesados y archivos comprimidos locales (data/processed/lac/ y data/processed/flavio_alfaro/ se versionan limpios)
 data/raw/*.csv
 data/raw/*.json
 data/raw/lac/*.csv
 data/raw/lac/*.json
+data/Flavio Alfaro Data/*.zip
+data/Flavio Alfaro Data/*.rar
 data/processed/*.csv
 data/processed/*.parquet
 
