@@ -12,9 +12,11 @@ venv/
 renv/library/
 renv/staging/
 
-# Datos descargados y artefactos temporales (opcional mantener raw/ en caché local)
+# Datos crudos descargados y procesados globales (data/processed/lac/ se versiona para despliegue directo del dashboard LATAM)
 data/raw/*.csv
 data/raw/*.json
+data/raw/lac/*.csv
+data/raw/lac/*.json
 data/processed/*.csv
 data/processed/*.parquet
 

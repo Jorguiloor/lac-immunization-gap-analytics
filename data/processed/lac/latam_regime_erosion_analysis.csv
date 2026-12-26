@@ -1,0 +1,13 @@
+indicator,regime_period,estimate_pp_vs_2000_2015,clustered_se,p.value,n_obs,n_countries
+DTP3,2_PreCOVID_Erosion_2016_2019,-1.58,1.21,0.193,520,20
+DTP3,3_COVID_Shock_2020_2022,-7.73,2.27,7.09e-4,520,20
+DTP3,4_PostCOVID_Recovery_2023_2025,-5.63,2.19,0.0105,520,20
+MCV1,2_PreCOVID_Erosion_2016_2019,-0.74,1.21,0.541,520,20
+MCV1,3_COVID_Shock_2020_2022,-7.37,2.17,7.37e-4,520,20
+MCV1,4_PostCOVID_Recovery_2023_2025,-3.99,2.19,0.0692,520,20
+MCV2,2_PreCOVID_Erosion_2016_2019,30.8,5.62,6.69e-8,520,20
+MCV2,3_COVID_Shock_2020_2022,31.36,7.62,4.55e-5,520,20
+MCV2,4_PostCOVID_Recovery_2023_2025,34.23,8.46,6e-5,520,20
+dropout_dtp1_dtp3_pct,2_PreCOVID_Erosion_2016_2019,0.56,0.78,0.467,520,20
+dropout_dtp1_dtp3_pct,3_COVID_Shock_2020_2022,2.9,0.91,0.00147,520,20
+dropout_dtp1_dtp3_pct,4_PostCOVID_Recovery_2023_2025,0.12,0.88,0.894,520,20

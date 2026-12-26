@@ -126,31 +126,39 @@ El objetivo del modelo es **proyectar la cobertura vacunal anual para el horizon
 ```text
 lac-immunization-gap-analytics/
 ├── README.md                    # Documentación principal y marco epidemiológico
-├── run_pipeline.py              # Orquestador reproducible de extremo a extremo (Python + R)
+├── run_pipeline.py              # Orquestador reproducible de 10 pasos + QA (Global + LATAM)
 ├── requirements.txt             # Dependencias de Python
-├── install_packages.R           # Script de instalación de paquetes R
+├── install_packages.R           # Script de instalación de paquetes R (tidyverts + sandwich/lmtest)
 ├── docs/
-│   └── METHODOLOGY.md           # Definiciones operativas y diccionario de datos
+│   ├── METHODOLOGY.md           # Definiciones operativas, econometría y diccionario de datos
+│   └── AUDIT_AND_LIMITATIONS.md # Auditoría técnica de sesgos, correcciones y riesgos residuales
 ├── data/
-│   ├── raw/                     # Caché local del CSV, JSON de metadatos y manifest.json
-│   └── processed/               # Series tidy, scorecards, resúmenes y pronósticos
+│   ├── raw/                     # Caché crudo OWID global y data/raw/lac/ (OMS, ONU WPP, WDI)
+│   └── processed/               # Series globales y subcarpeta lac/ (13 artefactos verificados)
 ├── python/
-│   ├── ingest/                  # Descarga directa, validación de esquema y metadatos
-│   ├── analytics/               # Cálculo de brechas IA2030, caídas YoY y recuperación
-│   ├── forecasting/             # Modelos statsmodels/scikit-learn y backtesting
-│   └── app_streamlit.py         # Dashboard interactivo en Streamlit + Plotly
+│   ├── ingest/                  # Descarga global OWID WUENIC con manifiesto SHA-256
+│   ├── analytics/               # Brechas IA2030, caídas YoY y recuperación (195 países)
+│   ├── lac/                     # Módulo profundo América Latina (20 países):
+│   │   ├── filter_latam.py              # Filtrado CEPAL/OPS y benchmarks
+│   │   ├── ingest_latam_enrichment.py   # OMS (DTP1, MCV2) + ONU WPP + Banco Mundial
+│   │   ├── multivariate_forecast_latam.py # ML recursivo, Ensemble R+Python y carga 2030
+│   │   ├── build_latam_risk_index.py    # Índice compuesto de vulnerabilidad y Tiers OPS
+│   │   └── app_latam_streamlit.py       # Dashboard interactivo de 5 pestañas
+│   └── tests/
+│       └── verify_pipeline.py   # Suite automatizada de verificación de código e integridad
 └── r/
-    ├── 01_auditoria_eda.R       # Análisis exploratorio y validación estadística
-    ├── 02_analisis_brechas_global.R  # Resumen IA2030 y benchmark internacional
-    ├── 03_modelo_fable.R        # Pronósticos 2026–2030 con tsibble + fable (ETS/ARIMA)
-    └── app_shiny/               # Dashboard epidemiológico en R Shiny (opcional/paralelo)
+    ├── 01_auditoria_eda.R       # Auditoría exploratoria inicial (219 entidades)
+    ├── 02_analisis_brechas_global.R # Resumen global IA2030 y benchmark internacional
+    └── lac/
+        ├── 01_latam_forecast_fable.R        # Pronósticos 2026–2030 (scaled_logit + calibración IC)
+        └── 02_multivariate_panel_analysis.R # Efectos fijos con errores clusterizados (vcovCL)
 ```
 
 ---
 
 ## 8. Reproducibilidad y Ejecución Rápida (*Quickstart*)
 
-Para reproducir íntegramente el análisis desde cero en cualquier entorno con **Python $\ge 3.11$** y **R $\ge 4.4$**:
+Para reproducir íntegramente el análisis global y de América Latina (10 pasos + suite QA) en cualquier entorno con **Python $\ge 3.11$** y **R $\ge 4.4$**:
 
 ```bash
 # 1. Crear entorno virtual e instalar dependencias de Python
@@ -161,19 +169,22 @@ pip install -r requirements.txt
 # 2. Instalar paquetes de R
 Rscript install_packages.R
 
-# 3. Ejecutar el pipeline reproducible completo (ingesta + auditoría + métricas + resumen)
+# 3. Ejecutar el pipeline reproducible completo (10 pasos + suite QA)
 python run_pipeline.py
+
+# 4. Iniciar el dashboard interactivo de América Latina (5 pestañas)
+streamlit run python/lac/app_latam_streamlit.py
 ```
 
-Si ya cuentas con los datos descargados en `data/raw/`, puedes omitir la descarga con `python run_pipeline.py --skip-download`. Para consultar el detalle de variables y fórmulas, revisa [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
+Si ya cuentas con los datos crudos cacheados en `data/raw/` y `data/raw/lac/`, ejecuta sin red usando `python run_pipeline.py --skip-download`. Consulta el detalle metodológico en [docs/METHODOLOGY.md](docs/METHODOLOGY.md) y la auditoría de sesgos y limitaciones en [docs/AUDIT_AND_LIMITATIONS.md](docs/AUDIT_AND_LIMITATIONS.md).
 
 ---
 
 ## 9. Limitaciones y Consideraciones Metodológicas
 
 * **Naturaleza de WUENIC:** Los datos son estimaciones anuales consolidadas por OMS/UNICEF a partir de reportes administrativos y encuestas; no representan registros nominales individuales ni permiten desagregación subnacional (distritos/municipios).
-* **Ausencia de denominador poblacional en este CSV:** El archivo refleja porcentajes de cobertura (`%`). Para estimar el número absoluto de niños no vacunados ("cero dosis"), debe cruzarse en una fase posterior con estimaciones de población infantil (p. ej., *UN World Population Prospects*).
-* **Corte temporal por antígeno:** En la actualización verificada, `coverage__antigen_pol3` llega hasta **2024**, mientras que los otros 8 antígenos alcanzan **2025**. El pipeline debe respetar el último año disponible por antígeno sin asumir ceros ni imputar silenciosamente.
+* **Ponderación demográfica resuelta en el módulo LATAM:** Mientras el CSV base de OWID solo reporta porcentajes (`%`), el módulo `lac/` integra nacimientos anuales de *UN World Population Prospects* (`1980–2030`) para calcular coberturas regionales **ponderadas por nacimientos** y estimar el volumen absoluto de niños Cero Dosis (`sin DTP1`) e incompletos (`sin DTP3` / `sin MCV2`).
+* **Corte temporal por antígeno:** En la actualización verificada, `coverage__antigen_pol3` llega hasta **2024**, mientras que los otros antígenos alcanzan **2025**. El pipeline respeta estrictamente `last_observed_year` por serie.
 
 ---
 
@@ -181,6 +192,6 @@ Si ya cuentas con los datos descargados en `data/raw/`, puedes omitir la descarg
 
 - [x] **Fase 0:** Verificación de endpoints OWID (CSV + JSON de metadatos) y definición del marco epidemiológico en Python + R (`README.md`).
 - [x] **Fase 1 — Entorno e Ingesta:** Instalación de Python y R, `requirements.txt`, `install_packages.R`, descarga reproducible con manifiesto `SHA-256` y auditoría de datos.
-- [x] **Fase 2 — Motor Analítico:** Cálculo de brechas IA2030, caídas $\Delta \text{YoY}$, recuperación post-pandemia y orquestador `run_pipeline.py`.
-- [ ] **Fase 3 — Modelo Predictivo 2026–2030:** Implementación de modelos de series temporales (`fable` en R y `statsmodels` en Python) con *backtesting* (2023–2025) e intervalos de confianza.
-- [ ] **Fase 4 — Dashboard Interactivo:** Construcción de las 3 vistas analíticas en Streamlit y/o Shiny y exportación de reportes.
+- [x] **Fase 2 — Motor Analítico Global y Filtrado LATAM:** Cálculo de brechas IA2030, caídas $\Delta \text{YoY}$, recuperación post-pandemia y módulo dedicado para los 20 países de América Latina.
+- [x] **Fase 3 — Modelado Predictivo y Econometría LATAM (2026–2030):** Modelos `fable` (`scaled_logit`, `ARIMA_COVID`, calibración de intervalos), econometría con errores clusterizados (`vcovCL`), ML recursivo multivariado, Ensemble R+Python e Índice de Vulnerabilidad OPS.
+- [x] **Fase 4 — Dashboard Interactivo y Suite QA:** Dashboard Streamlit de 5 pestañas (`app_latam_streamlit.py`) y verificación automatizada (`verify_pipeline.py`).

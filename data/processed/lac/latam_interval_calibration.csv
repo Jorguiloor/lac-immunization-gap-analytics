@@ -1,0 +1,6 @@
+.model,n_eval,empirical_cov_80_pct,empirical_cov_95_pct,mean_width_80_pp,mean_width_95_pp
+ARIMA_Auto,554,79.6,92.4,26.25,38.23
+ARIMA_COVID,554,65.7,81.4,21.39,32.05
+ETS_Damped,554,78.3,90.8,26.45,38.54
+ETS_SES,554,82.9,94,27.03,39.47
+Naive,554,85.4,95.1,24.83,35.13

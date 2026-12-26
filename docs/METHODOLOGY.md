@@ -1,23 +1,21 @@
-# Metodología Epidemiológica y Diccionario de Datos
+# Metodología Epidemiológica, Econométrica y Diccionario de Datos
 
-Este documento describe las definiciones operativas, el flujo de transformación y la estructura de los conjuntos de datos generados por `lac-immunization-gap-analytics` para garantizar **reproducibilidad científica** y **transparencia técnica**.
+Este documento describe las definiciones operativas, el flujo de transformación de 10 pasos y los artefactos generados por `lac-immunization-gap-analytics` para garantizar **reproducibilidad científica** y **rigor estadístico**.
 
 ---
 
-## 1. Flujo de Reproducibilidad
+## 1. Flujo Reproducible de 10 Pasos + QA (`run_pipeline.py`)
 
-El pipeline sigue una arquitectura determinista en dos lenguajes (**Python** para ingesta y ETL; **R** para auditoría estadística y resúmenes epidemiológicos):
-
-1. `python/ingest/download_owid_wuenic.py`: descarga directa del CSV y JSON de metadatos desde OWID, generando `data/raw/manifest.json` con hashes `SHA-256` y marca temporal UTC.
-2. `r/01_auditoria_eda.R`: auditoría de completitud, rangos temporales por antígeno y separación de entidades ISO-3 vs. agregados internacionales.
-3. `python/analytics/build_immunization_metrics.py`: transformación a formato largo (*tidy*), cálculo de brechas IA2030, caídas interanuales ($\Delta \text{YoY}$), niveles de alerta y clasificación de recuperación post-COVID-19.
-4. `r/02_analisis_brechas_global.R`: generación de tablas agregadas de cumplimiento global y *benchmarks* regionales.
-
-Todo el flujo puede ejecutarse de extremo a extremo mediante:
-```bash
-python run_pipeline.py
-```
-(o `python run_pipeline.py --skip-download` si ya existe caché local en `data/raw/`).
+1. `python/ingest/download_owid_wuenic.py`: ingesta directa OWID WUENIC (`CSV` + `JSON`) con manifiesto `SHA-256`.
+2. `r/01_auditoria_eda.R`: auditoría exploratoria de las `219` entidades (`195` países + `24` agregados).
+3. `python/analytics/build_immunization_metrics.py`: transformación *tidy*, brechas IA2030 y alertas de caída $\Delta \text{YoY}$.
+4. `r/02_analisis_brechas_global.R`: resumen internacional de cumplimiento IA2030.
+5. `python/lac/filter_latam.py`: aislamiento estructural de los **20 países soberanos de América Latina** (definición CEPAL/OPS) y benchmarks regionales.
+6. `python/lac/ingest_latam_enrichment.py`: integración con caché crudo (`data/raw/lac/manifest_lac.json`) de **OMS GHO (`DTP1`, `MCV2`)**, **ONU WPP (`nacimientos 1980–2030`)** y **Banco Mundial WDI** (gasto en salud, PIB per cápita PPP, urbanización y mortalidad `<5`).
+7. `r/lac/01_latam_forecast_fable.R`: modelado univariado en escala `scaled_logit` para los **11 antígenos** (`ETS_Damped`, `ETS_SES`, `ARIMA_Auto`, `ARIMA_COVID`), calibración empírica de intervalos (`IC 80%`/`95%`) y proyección `2026–2030`.
+8. `r/lac/02_multivariate_panel_analysis.R`: econometría de panel con efectos fijos de país y **errores estándar robustos clusterizados por país (`sandwich::vcovCL` HC1)**, descomponiendo la erosión pre-COVID (`2016–2019`), el choque COVID-19 (`2020–2022`) y el rebote post-COVID (`2023–2025`).
+9. `python/lac/multivariate_forecast_latam.py`: *backtesting* **recursivo multi-paso real (`h=1..3`, `2023–2025`)** con `Ridge`, `RandomForest` e `HistGBM`, construcción del **Ensemble Híbrido (`50% R fable + 50% Mejor ML Python`)** y estimación de carga proyectada de niños no vacunados (`2026–2030`).
+10. `python/lac/build_latam_risk_index.py` + `python/tests/verify_pipeline.py`: cálculo del **Índice Compuesto de Vulnerabilidad Vacunal OPS/PAHO** (`0–100`, 5 Tiers operativos) y verificación automatizada de código y cotas matemáticas.
 
 ---
 
@@ -25,31 +23,21 @@ python run_pipeline.py
 
 | Indicador | Fórmula / Regla | Interpretación en Salud Pública |
 | :--- | :--- | :--- |
-| **Meta IA2030 (`ia2030_target`)** | $95\%$ para `MCV1`; $90\%$ para el resto de antígenos | Umbral de referencia de la Agenda de Inmunización 2030 (OMS). |
-| **Brecha (`gap_to_target`)** | $\max(0,\ \text{Meta}_a - \text{Cobertura}_{i,a,t})$ | Puntos porcentuales faltantes para alcanzar la meta internacional. |
-| **Variación YoY (`yoy_delta`)** | $\text{Cobertura}_{t} - \text{Cobertura}_{t-1}$ (solo si $t - (t-1) = 1$) | Cambio anual real; no se interpolan años faltantes. |
-| **Nivel de Alerta (`alert_level`)** | `Critical Drop (<= -5 pp)`<br>`Moderate Drop (-5 to -3 pp)`<br>`Sustained Decline (>= 2 yrs)`<br>`Minor Dip (-3 to 0 pp)`<br>`Stable or Gain` | Priorización de retrocesos agudos o tendencias negativas persistentes. |
-| **Recuperación (`recovery_status`)** | Compara el último año disponible ($t_{\max} > 2019$) frente a `cov_2019` | `Recovered / Above 2019` ($\Delta \ge 0$), `Near Baseline` ($[-3, 0)$), `Lagging / Deteriorating` ($< -3$). |
+| **Meta IA2030 (`ia2030_target`)** | $95\%$ para `MCV1` y `MCV2`; $90\%$ para el resto | Umbral OMS/OPS de control e inmunidad colectiva. |
+| **Cero Dosis (`zero_dose_pct`)** | $\max(0,\ 100 - \text{DTP1})$ | Porcentaje de niños sin acceso inicial al programa de inmunización. |
+| **Deserción Primaria (`dropout_dtp1_dtp3_pct`)** | $\frac{\text{DTP1} - \text{DTP3}}{\text{DTP1}} \times 100$ | Falla de retención/seguimiento del servicio de atención primaria (alerta $\ge 10\%$). |
+| **Deserción Sarampión (`dropout_mcv1_mcv2_pct`)** | $\frac{\text{MCV1} - \text{MCV2}}{\text{MCV1}} \times 100$ | Pérdida de protección completa entre 1ª y 2ª dosis de sarampión. |
+| **Cobertura Ponderada LATAM** | $\frac{\sum_i \text{Cobertura}_{i,t} \cdot \text{Nacimientos}_{i,t}}{\sum_i \text{Nacimientos}_{i,t}}$ | Cobertura poblacional real de la cohorte regional de nacimientos. |
+| **Índice de Vulnerabilidad (`vulnerability_score`)** | $0.30 S_{\text{acceso}} + 0.20 S_{\text{retención}} + 0.25 S_{\text{sarampión}} + 0.15 S_{\text{tendencia}} + 0.10 S_{\text{proy2030}}$ | Escala `[0, 100]` que clasifica a los 20 países en 5 Tiers de intervención OPS. |
 
 ---
 
-## 3. Diccionario de Datos Procesados (`data/processed/`)
+## 3. Artefactos Principales en `data/processed/lac/`
 
-### `wuenic_long.parquet` / `wuenic_long.csv`
-Serie anual en formato *tidy* (`51,232` registros):
-* `entity` (`string`): Nombre oficial de país, territorio o agregado OWID.
-* `code` (`string`): Código ISO-3 para países; nulo o prefijo `OWID_` para agregados.
-* `entity_type` (`string`): `country`, `global`, `who_region`, `unicef_region`, `income_group` o `continent`.
-* `year` (`int`): Año de estimación (`1980–2025`, según antígeno).
-* `antigen` (`string`): Código corto (`DTP3`, `MCV1`, `Pol3`, `RCV1`, `HepB3`, `Hib3`, `RotaC`, `PCVc`, `IPV1`).
-* `coverage` (`float`): Cobertura estimada (`0–100%`).
-* `ia2030_target`, `gap_to_target`, `meets_ia2030`, `yoy_delta`, `alert_level`: métricas epidemiológicas calculadas.
-
-### `country_antigen_scorecard.csv`
-Resumen del último año disponible por entidad $\times$ antígeno (`1,866` filas):
-* Incluye `latest_year`, `latest_coverage`, `latest_gap`, `latest_yoy_delta`, `latest_alert_level`, `cov_2019`, `min_cov_2020_2022`, `delta_vs_2019` y `recovery_status`.
-
-### `global_ia2030_summary.csv` y `regional_benchmark_dtp3_mcv1.csv`
-Tablas agregadas generadas en R para reporte internacional:
-* Porcentaje de países que cumplen metas IA2030, mediana global, brecha media y conteo de países con caídas críticas o rezago frente a 2019.
-* Comparativa de `DTP3` y `MCV1` entre `World`, regiones OMS, regiones UNICEF y grupos de ingreso del Banco Mundial.
+* `latam_enriched_panel.parquet` / `.csv`: panel maestro país-año (`1980–2030`, `1,020` filas, `20` países).
+* `latam_weighted_trends.csv`: comparación anual `1980–2025` entre cobertura ponderada por nacimientos y promedio simple.
+* `latam_zero_dose_summary.csv`: corte `2025` de Cero Dosis, deserción `DTP1→DTP3` y `MCV1→MCV2`, cargas absolutas y covariables macro con `macro_ref_year`.
+* `latam_forecasts_2026_2030.csv` y `latam_interval_calibration.csv`: pronósticos R `fable` para los `11` antígenos y validación empírica de intervalos.
+* `latam_ensemble_forecasts_2026_2030.csv` y `latam_projected_burden_2026_2030.csv`: pronósticos híbridos R+Python y niños no vacunados proyectados a `2030`.
+* `latam_determinants_regression.csv` y `latam_regime_erosion_analysis.csv`: resultados econométricos con errores estándar clusterizados por país.
+* `latam_vulnerability_index.csv`: ranking regional y tipología operativa OPS/PAHO.

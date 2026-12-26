@@ -1,0 +1,17 @@
+antigen,model,eval_protocol,n_train,n_test,RMSE,MAE
+DTP3,Naive_MultiStep_2022,Recursive 3-step (2023-2025),520,60,7.161,5.283
+DTP3,Ridge_Panel,Recursive 3-step (2023-2025),520,60,6.389,4.588
+DTP3,RandomForest_Panel,Recursive 3-step (2023-2025),520,60,6.365,4.572
+DTP3,HistGBM_Panel,Recursive 3-step (2023-2025),520,60,6.408,4.497
+MCV1,Naive_MultiStep_2022,Recursive 3-step (2023-2025),520,60,10.546,6.883
+MCV1,Ridge_Panel,Recursive 3-step (2023-2025),520,60,7.289,5.529
+MCV1,RandomForest_Panel,Recursive 3-step (2023-2025),520,60,7.363,5.349
+MCV1,HistGBM_Panel,Recursive 3-step (2023-2025),520,60,7.68,5.371
+MCV2,Naive_MultiStep_2022,Recursive 3-step (2023-2025),420,60,14.155,9.967
+MCV2,Ridge_Panel,Recursive 3-step (2023-2025),420,60,13.013,8.444
+MCV2,RandomForest_Panel,Recursive 3-step (2023-2025),420,60,11.617,7.423
+MCV2,HistGBM_Panel,Recursive 3-step (2023-2025),420,60,11.986,8.137
+DTP1,Naive_MultiStep_2022,Recursive 3-step (2023-2025),420,60,5.492,3.933
+DTP1,Ridge_Panel,Recursive 3-step (2023-2025),420,60,5.469,3.777
+DTP1,RandomForest_Panel,Recursive 3-step (2023-2025),420,60,7.656,4.999
+DTP1,HistGBM_Panel,Recursive 3-step (2023-2025),420,60,7.988,5.21

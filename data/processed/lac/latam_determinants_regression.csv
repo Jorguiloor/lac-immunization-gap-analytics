@@ -1,0 +1,22 @@
+antigen,term,estimate,std.error,statistic,p.value,se_type,n_obs,n_clusters,r_squared,adj_r_squared
+DTP3,health_exp_gdp,0.141,0.989,0.14,0.887,Country-Clustered (HC1),434,18,0.704,0.686
+DTP3,log_gdp_pc,5.313,8.263,0.64,0.521,Country-Clustered (HC1),434,18,0.704,0.686
+DTP3,urban_pct,0.479,0.29,1.65,0.0993,Country-Clustered (HC1),434,18,0.704,0.686
+DTP3,log_u5_mort,5.13,5.044,1.02,0.31,Country-Clustered (HC1),434,18,0.704,0.686
+DTP3,erosion_2016_2019,-2.94,1.484,-1.98,0.0483,Country-Clustered (HC1),434,18,0.704,0.686
+DTP3,covid_2020_2022,-8.881,2.26,-3.93,1e-4,Country-Clustered (HC1),434,18,0.704,0.686
+DTP3,post_2023_2024,-7.039,2.539,-2.77,0.00582,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,health_exp_gdp,-0.78,0.762,-1.02,0.307,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,log_gdp_pc,4.026,5.559,0.72,0.469,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,urban_pct,0.478,0.381,1.26,0.21,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,log_u5_mort,8.058,3.632,2.22,0.0271,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,erosion_2016_2019,-0.287,1.239,-0.23,0.817,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,covid_2020_2022,-5.55,1.735,-3.2,0.00149,Country-Clustered (HC1),434,18,0.704,0.686
+MCV1,post_2023_2024,-2.586,2.17,-1.19,0.234,Country-Clustered (HC1),434,18,0.704,0.686
+MCV2,health_exp_gdp,-2.772,3.463,-0.8,0.424,Country-Clustered (HC1),434,18,0.662,0.642
+MCV2,log_gdp_pc,45.888,31.307,1.47,0.143,Country-Clustered (HC1),434,18,0.662,0.642
+MCV2,urban_pct,1.115,1.613,0.69,0.49,Country-Clustered (HC1),434,18,0.662,0.642
+MCV2,log_u5_mort,-26.295,20.298,-1.3,0.196,Country-Clustered (HC1),434,18,0.662,0.642
+MCV2,erosion_2016_2019,9.133,6.66,1.37,0.171,Country-Clustered (HC1),434,18,0.662,0.642
+MCV2,covid_2020_2022,9.4,11.4,0.82,0.41,Country-Clustered (HC1),434,18,0.662,0.642
+MCV2,post_2023_2024,2.537,11.405,0.22,0.824,Country-Clustered (HC1),434,18,0.662,0.642

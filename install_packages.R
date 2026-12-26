@@ -1,10 +1,13 @@
 # Instalación de paquetes requeridos para analítica epidemiológica,
-# modelado predictivo (tidyverts) y dashboard en R Shiny.
+# econometría de panel (errores clusterizados), modelado predictivo (tidyverts) y Shiny.
 
 options(repos = c(CRAN = "https://cloud.r-project.org"))
 
 required_packages <- c(
   "tidyverse",
+  "broom",
+  "sandwich",
+  "lmtest",
   "jsonlite",
   "tsibble",
   "fable",
