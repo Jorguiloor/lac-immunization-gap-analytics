@@ -1,0 +1,115 @@
+name,place_type,dpa_parroquia,parish_name,lat,lon,dist_cs_km,est_road_km,est_travel_min,strategy
+Pueblo Arrecho,hamlet,130551,San Francisco de Novillo,-0.13308,-79.69431,38.31,51.7,97,Brigada móvil rural prioritaria
+El Rocio,hamlet,130550,Flavio Alfaro,-0.16652,-79.66422,37.74,50.9,95,Brigada móvil rural prioritaria
+La Union,hamlet,130550,Flavio Alfaro,-0.22256,-79.63723,36.09,48.7,91,Brigada móvil rural prioritaria
+Boca de Bijagual,hamlet,130550,Flavio Alfaro,-0.23254,-79.6371,35.49,47.9,90,Brigada móvil rural prioritaria
+La Boya,hamlet,130550,Flavio Alfaro,-0.18005,-79.6821,35.27,47.6,89,Brigada móvil rural prioritaria
+La Laguna,hamlet,130550,Flavio Alfaro,-0.21537,-79.66219,34.32,46.3,87,Brigada móvil rural prioritaria
+Catangal,hamlet,130551,San Francisco de Novillo,-0.15939,-79.73457,33.3,45.0,84,Brigada móvil rural prioritaria
+San Andres,hamlet,130550,Flavio Alfaro,-0.19658,-79.69138,33.25,44.9,84,Brigada móvil rural prioritaria
+Vaca de Monte,hamlet,130551,San Francisco de Novillo,-0.13238,-79.78507,33.16,44.8,84,Brigada móvil rural prioritaria
+Boca Vaca de Monte,hamlet,130551,San Francisco de Novillo,-0.12149,-79.82486,32.8,44.3,83,Brigada móvil rural prioritaria
+Monses,hamlet,130551,San Francisco de Novillo,-0.13113,-79.83889,31.36,42.3,79,Brigada móvil rural prioritaria
+El Roble,hamlet,130550,Flavio Alfaro,-0.27449,-79.65811,31.12,42.0,79,Brigada móvil rural prioritaria
+Los Santos,hamlet,130550,Flavio Alfaro,-0.20672,-79.72429,29.89,40.4,76,Brigada móvil rural prioritaria
+Bijagual,hamlet,130550,Flavio Alfaro,-0.23896,-79.69654,29.7,40.1,75,Brigada móvil rural prioritaria
+Boca de Pata de Mula,hamlet,130551,San Francisco de Novillo,-0.1749,-79.77048,29.69,40.1,75,Brigada móvil rural prioritaria
+Daza,hamlet,130550,Flavio Alfaro,-0.26505,-79.67904,29.62,40.0,75,Brigada móvil rural prioritaria
+San José,hamlet,130550,Flavio Alfaro,-0.19417,-79.74469,29.51,39.8,75,Brigada móvil rural prioritaria
+Yuca,hamlet,130550,Flavio Alfaro,-0.23421,-79.72291,27.82,37.6,70,Brigada móvil rural prioritaria
+La Chontilla,hamlet,130551,San Francisco de Novillo,-0.15904,-79.86777,27.69,37.4,70,Brigada móvil rural prioritaria
+Los Guillles,hamlet,130550,Flavio Alfaro,-0.25972,-79.70506,27.55,37.2,70,Brigada móvil rural prioritaria
+La Perra,hamlet,130550,Flavio Alfaro,-0.21977,-79.74641,27.17,36.7,69,Brigada móvil rural prioritaria
+Domincal,hamlet,130551,San Francisco de Novillo,-0.18964,-79.79428,26.97,36.4,68,Brigada móvil rural prioritaria
+La Palanca,hamlet,130550,Flavio Alfaro,-0.28333,-79.71421,25.23,34.1,64,Brigada móvil rural prioritaria
+Palma de Coco,hamlet,130551,San Francisco de Novillo,-0.18312,-79.86705,25.06,33.8,63,Brigada móvil rural prioritaria
+La Delicia,hamlet,130550,Flavio Alfaro,-0.25279,-79.756,23.74,32.0,60,Brigada móvil rural prioritaria
+Mayal,hamlet,130550,Flavio Alfaro,-0.27012,-79.75635,22.38,30.2,57,Brigada móvil rural prioritaria
+San Francisco de Novillo,village,130551,San Francisco de Novillo,-0.21478,-79.84814,22.11,29.8,56,Brigada móvil rural prioritaria
+Piojito,hamlet,130550,Flavio Alfaro,-0.31971,-79.7304,21.67,29.3,55,Brigada móvil rural prioritaria
+Palanquita,hamlet,130550,Flavio Alfaro,-0.30448,-79.7427,21.29,28.7,54,Brigada móvil rural prioritaria
+Rincones,hamlet,130551,San Francisco de Novillo,-0.24253,-79.80815,21.08,28.5,53,Brigada móvil rural prioritaria
+El Rosado,hamlet,130550,Flavio Alfaro,-0.26993,-79.77445,20.95,28.3,53,Brigada móvil rural prioritaria
+La Linea,hamlet,130550,Flavio Alfaro,-0.28501,-79.7619,20.83,28.1,53,Brigada móvil rural prioritaria
+El Belen,hamlet,130550,Flavio Alfaro,-0.25906,-79.78927,20.77,28.0,52,Brigada móvil rural prioritaria
+Las Hierbas,hamlet,130551,San Francisco de Novillo,-0.24033,-79.82627,20.34,27.5,52,Brigada móvil rural prioritaria
+Molina,hamlet,130551,San Francisco de Novillo,-0.23627,-79.84064,20.12,27.2,51,Brigada móvil rural prioritaria
+Boca del Oro,hamlet,130550,Flavio Alfaro,-0.52937,-79.77814,19.79,26.7,50,Brigada móvil rural prioritaria
+La Meneadera,hamlet,130550,Flavio Alfaro,-0.48232,-79.74986,19.32,26.1,49,Brigada móvil rural prioritaria
+Las Marias,hamlet,130551,San Francisco de Novillo,-0.23705,-79.86483,19.24,26.0,49,Brigada móvil rural prioritaria
+Barberan,hamlet,130550,Flavio Alfaro,-0.27025,-79.8039,18.79,25.4,48,Brigada móvil rural prioritaria
+La Tranca,hamlet,130550,Flavio Alfaro,-0.32324,-79.76248,18.34,24.8,46,Brigada móvil rural prioritaria
+La Crespa,hamlet,130550,Flavio Alfaro,-0.33641,-79.75753,18.15,24.5,46,Brigada móvil rural prioritaria
+Mata de Cafe,hamlet,130550,Flavio Alfaro,-0.48128,-79.76118,18.15,24.5,46,Brigada móvil rural prioritaria
+Pailones,hamlet,130550,Flavio Alfaro,-0.51663,-79.79106,17.77,24.0,45,Brigada quincenal / canalización
+Quindecito,hamlet,130551,San Francisco de Novillo,-0.26463,-79.8389,17.3,23.4,44,Brigada quincenal / canalización
+Los Higuerones,hamlet,130551,San Francisco de Novillo,-0.28109,-79.82055,16.73,22.6,42,Brigada quincenal / canalización
+San Augustin,hamlet,130550,Flavio Alfaro,-0.49349,-79.78455,16.66,22.5,42,Brigada quincenal / canalización
+Limón,hamlet,130552,Zapallo,-0.48333,-80.03333,16.65,22.5,42,Brigada quincenal / canalización
+Lazaro,hamlet,130551,San Francisco de Novillo,-0.2631,-79.86974,16.29,22.0,41,Brigada quincenal / canalización
+Yescas,hamlet,130552,Zapallo,-0.46093,-80.03934,16.11,21.7,41,Brigada quincenal / canalización
+La Tigrera,hamlet,130550,Flavio Alfaro,-0.42276,-79.76396,15.87,21.4,40,Brigada quincenal / canalización
+Quiñones,hamlet,130550,Flavio Alfaro,-0.34529,-79.77949,15.52,21.0,39,Brigada quincenal / canalización
+La Palma,hamlet,130552,Zapallo,-0.47513,-80.02584,15.47,20.9,39,Brigada quincenal / canalización
+El Golpe,hamlet,130550,Flavio Alfaro,-0.29573,-79.82124,15.36,20.7,39,Brigada quincenal / canalización
+La Dicha,hamlet,130551,San Francisco de Novillo,-0.28178,-79.84687,15.2,20.5,38,Brigada quincenal / canalización
+Piche,hamlet,130550,Flavio Alfaro,-0.27514,-79.92165,14.57,19.7,37,Brigada quincenal / canalización
+Catala,hamlet,130550,Flavio Alfaro,-0.28152,-79.93266,14.08,19.0,36,Brigada quincenal / canalización
+Rodriguez,hamlet,130550,Flavio Alfaro,-0.37207,-79.78469,13.94,18.8,35,Brigada quincenal / canalización
+La Avispa,hamlet,130550,Flavio Alfaro,-0.40336,-79.78347,13.58,18.3,34,Brigada quincenal / canalización
+Turriaga,hamlet,130552,Zapallo,-0.48927,-79.98921,13.19,17.8,33,Brigada quincenal / canalización
+Grano de Oro,hamlet,130550,Flavio Alfaro,-0.38699,-79.79295,12.69,17.1,32,Brigada quincenal / canalización
+10 de Agosto,hamlet,130552,Zapallo,-0.46429,-80.00313,12.68,17.1,32,Brigada quincenal / canalización
+Montero,hamlet,130550,Flavio Alfaro,-0.45631,-79.80567,12.48,16.8,32,Brigada quincenal / canalización
+El Moral,hamlet,130552,Zapallo,-0.49985,-79.96098,12.2,16.5,31,Brigada quincenal / canalización
+Tiwinza,hamlet,130552,Zapallo,-0.43801,-80.00558,11.7,15.8,30,Brigada quincenal / canalización
+Tropezon,hamlet,130550,Flavio Alfaro,-0.47213,-79.82477,11.67,15.8,30,Brigada quincenal / canalización
+Roldan,hamlet,130550,Flavio Alfaro,-0.43747,-79.80718,11.52,15.6,29,Brigada quincenal / canalización
+Pacho,hamlet,130550,Flavio Alfaro,-0.50206,-79.87134,11.43,15.4,29,Brigada quincenal / canalización
+Trinidad,hamlet,130550,Flavio Alfaro,-0.31124,-79.94703,11.42,15.4,29,Brigada quincenal / canalización
+La Codicia,hamlet,130550,Flavio Alfaro,-0.30424,-79.89864,11.25,15.2,28,Brigada quincenal / canalización
+Reyes,hamlet,130552,Zapallo,-0.41585,-80.00615,11.24,15.2,28,Brigada quincenal / canalización
+Los Angeles de la Cantera,hamlet,130552,Zapallo,-0.46622,-79.98214,10.89,14.7,28,Brigada quincenal / canalización
+Zapallo,village,130552,Zapallo,-0.44687,-79.99394,10.86,14.7,28,Brigada quincenal / canalización
+Guillermo,hamlet,130550,Flavio Alfaro,-0.39602,-79.81001,10.68,14.4,27,Brigada quincenal / canalización
+Zapallito,hamlet,130552,Zapallo,-0.4555,-79.98553,10.5,14.2,27,Brigada quincenal / canalización
+Marcos,hamlet,130550,Flavio Alfaro,-0.33607,-79.84205,10.44,14.1,26,Brigada quincenal / canalización
+La Cantera,hamlet,130552,Zapallo,-0.4757,-79.96731,10.42,14.1,26,Brigada quincenal / canalización
+La Morenita,hamlet,130550,Flavio Alfaro,-0.33096,-79.85494,9.99,13.5,25,Brigada quincenal / canalización
+Entrada de Monos,hamlet,130552,Zapallo,-0.44411,-79.98517,9.85,13.3,25,Brigada quincenal / canalización
+El Descanso de los Romeros,hamlet,130550,Flavio Alfaro,-0.47936,-79.85786,9.81,13.2,25,Brigada quincenal / canalización
+Las Piedras,hamlet,130552,Zapallo,-0.478,-79.95477,9.77,13.2,25,Brigada quincenal / canalización
+Toquilla de Arriba,hamlet,130550,Flavio Alfaro,-0.48972,-79.91912,9.52,12.9,24,Brigada quincenal / canalización
+La Morena,hamlet,130550,Flavio Alfaro,-0.32362,-79.90781,9.07,12.2,23,Brigada quincenal / canalización
+El Tambo,hamlet,130550,Flavio Alfaro,-0.3293,-79.87652,9.04,12.2,23,Brigada quincenal / canalización
+Pozas Largas,hamlet,130550,Flavio Alfaro,-0.42492,-79.82687,9.02,12.2,23,Brigada quincenal / canalización
+Tigre,hamlet,130552,Zapallo,-0.43062,-79.98223,8.98,12.1,23,Brigada quincenal / canalización
+El Salto,hamlet,130550,Flavio Alfaro,-0.32956,-79.93284,8.94,12.1,23,Brigada quincenal / canalización
+Barberani,hamlet,130550,Flavio Alfaro,-0.41155,-79.82599,8.88,12.0,22,Brigada quincenal / canalización
+Camarones,hamlet,130552,Zapallo,-0.44801,-79.97238,8.82,11.9,22,Brigada quincenal / canalización
+Estero Bajo,hamlet,130552,Zapallo,-0.46458,-79.95772,8.79,11.9,22,Brigada quincenal / canalización
+Góngora,hamlet,130552,Zapallo,-0.47573,-79.93034,8.31,11.2,21,Brigada quincenal / canalización
+El Mono,hamlet,130552,Zapallo,-0.43478,-79.97371,8.26,11.2,21,Brigada quincenal / canalización
+Toquilla de Abajo,hamlet,130550,Flavio Alfaro,-0.47657,-79.90266,7.94,10.7,20,Demanda intramural directa
+San Roque,hamlet,130550,Flavio Alfaro,-0.39092,-79.84207,7.24,9.8,18,Demanda intramural directa
+El Guineo,hamlet,130552,Zapallo,-0.44083,-79.96,7.23,9.8,18,Demanda intramural directa
+Facundo,hamlet,130550,Flavio Alfaro,-0.46591,-79.89214,6.92,9.3,17,Demanda intramural directa
+Las Cañas,hamlet,130552,Zapallo,-0.45561,-79.9409,6.85,9.2,17,Demanda intramural directa
+Hostaiza,hamlet,130552,Zapallo,-0.45951,-79.91808,6.2,8.4,16,Demanda intramural directa
+Pozones,hamlet,130550,Flavio Alfaro,-0.41499,-79.95982,6.13,8.3,16,Demanda intramural directa
+El Coello,hamlet,130552,Zapallo,-0.43436,-79.94933,5.85,7.9,15,Demanda intramural directa
+Ciriaco Arriba,hamlet,130550,Flavio Alfaro,-0.367,-79.9388,5.63,7.6,14,Demanda intramural directa
+Aguas Coloradas,hamlet,130550,Flavio Alfaro,-0.42875,-79.86115,5.59,7.5,14,Demanda intramural directa
+La Cumbre,hamlet,130550,Flavio Alfaro,-0.36231,-79.88369,5.35,7.2,14,Demanda intramural directa
+Las Lajas,hamlet,130550,Flavio Alfaro,-0.39107,-79.86139,5.16,7.0,13,Demanda intramural directa
+Victor,hamlet,130550,Flavio Alfaro,-0.37349,-79.88065,4.48,6.0,11,Demanda intramural directa
+Frejoles,hamlet,130550,Flavio Alfaro,-0.44147,-79.91154,4.09,5.5,10,Demanda intramural directa
+San Pablo,hamlet,130550,Flavio Alfaro,-0.40531,-79.93443,3.21,4.3,8,Demanda intramural directa
+Sacon,hamlet,130550,Flavio Alfaro,-0.37939,-79.89347,3.17,4.3,8,Demanda intramural directa
+La Bramadora,hamlet,130550,Flavio Alfaro,-0.41963,-79.9286,3.02,4.1,8,Demanda intramural directa
+Playones,hamlet,130550,Flavio Alfaro,-0.43073,-79.89898,2.93,4.0,8,Demanda intramural directa
+Mata de Platano,hamlet,130550,Flavio Alfaro,-0.39574,-79.92974,2.88,3.9,7,Demanda intramural directa
+Rancho Quemado,hamlet,130550,Flavio Alfaro,-0.38049,-79.90674,2.75,3.7,7,Demanda intramural directa
+Ciriaco Abajo,hamlet,130550,Flavio Alfaro,-0.38595,-79.92056,2.71,3.7,7,Demanda intramural directa
+Raspadura,hamlet,130550,Flavio Alfaro,-0.40995,-79.88344,2.52,3.4,6,Demanda intramural directa
+Flavio Alfaro,town,130550,Flavio Alfaro,-0.40461,-79.90491,0.1,0.1,5,Demanda intramural directa

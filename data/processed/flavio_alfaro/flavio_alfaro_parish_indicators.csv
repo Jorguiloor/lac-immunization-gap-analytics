@@ -1,0 +1,4 @@
+dpa_parroquia,nombre,tipo_parroquia,area_km2,pop_2022,pop_2025,urban_pop_2025,rural_pop_2025,density_2022,density_2025,rural_pct,infant_cohort_2025,target_hexa3_doses,target_srp2_doses,dist_cabecera_cs_km,est_travel_min,n_recintos_osm,outreach_priority_score,outreach_tier
+130550,Flavio Alfaro,Urbana (Cabecera Cantonal) y Periferia Rural Matriz,980.43,19956,20232,8427,11805,20.35,20.64,58.3,320,288,304,0.1,5,73,32.1,Moderada (Intramural + Periferia)
+130551,San Francisco de Novillo,Parroquia Rural,261.12,2770,2808,0,2808,10.61,10.75,100.0,44,40,42,22.11,51,18,94.3,Crítica (Brigada Móvil Mensual)
+130552,Zapallo,Parroquia Rural,101.88,3689,3740,0,3740,36.21,36.71,100.0,59,54,57,10.86,25,23,59.5,Alta (Barrido Rural)

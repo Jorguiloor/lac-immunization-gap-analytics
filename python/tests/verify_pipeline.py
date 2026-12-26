@@ -84,9 +84,18 @@ def verify_flavio_alfaro_datasets() -> int:
         FA_DIR / "cs_fa_backtest_2025.csv",
         FA_DIR / "cs_fa_annual_forecast_2026_2027.csv",
         FA_DIR / "cs_fa_monthly_supply_plan_2026.csv",
+        FA_DIR / "flavio_alfaro_parishes.geojson",
+        FA_DIR / "flavio_alfaro_parish_indicators.csv",
+        FA_DIR / "flavio_alfaro_recintos_distance.csv",
+        FA_DIR / "geovisualizador_flavio_alfaro.html",
     ]
     for f in required_fa:
         assert f.exists(), f"Archivo Flavio Alfaro faltante: {f}"
+
+    p_ind = pd.read_csv(FA_DIR / "flavio_alfaro_parish_indicators.csv")
+    assert set(p_ind["dpa_parroquia"].astype(str)) == {"130550", "130551", "130552"}
+    assert int(p_ind["pop_2022"].sum()) == 26415, "Suma parroquial Censo 2022 != 26,415"
+    assert abs(float(p_ind["area_km2"].sum()) - 1343.43) < 0.05, "Suma área parroquial != 1,343.43 km2"
 
     m = pd.read_csv(FA_DIR / "cs_flavio_alfaro_monthly_2021_2024.csv")
     # 25 biológicos x 48 meses = 1,200 registros exactos tras corregir erratas MSP 2021 ('ffipv_2', 'bcg_364_dias', 'hb_ 24 horas')

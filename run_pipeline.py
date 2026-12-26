@@ -75,10 +75,14 @@ def main() -> None:
 
     fa_dir = PROJECT_ROOT / "data" / "Flavio Alfaro Data"
     if fa_dir.exists():
-        run_step("11/12 ETL micro-territorial y densidad poblacional CS Flavio Alfaro (Python)", [py_exe, "python/flavio_alfaro/etl_flavio_alfaro.py"])
-        run_step("12/12 Estacionalidad, backtest 2025 y plan logístico 2026–2027 CS Flavio Alfaro (R)", [rscript_exe, "r/flavio_alfaro/01_flavio_alfaro_forecast_and_seasonality.R"])
+        run_step("11/13 ETL micro-territorial y densidad poblacional CS Flavio Alfaro (Python)", [py_exe, "python/flavio_alfaro/etl_flavio_alfaro.py"])
+        run_step("12/13 Estacionalidad, backtest 2025 y plan logístico 2026–2027 CS Flavio Alfaro (R)", [rscript_exe, "r/flavio_alfaro/01_flavio_alfaro_forecast_and_seasonality.R"])
+        geo_cmd = [py_exe, "python/flavio_alfaro/build_geovisualizador_flavio_alfaro.py"]
+        if args.skip_download:
+            geo_cmd.append("--skip-download")
+        run_step("13/13 Geovisualizador territorial estilo INEC DPA 1305 (Python GIS/Leaflet)", geo_cmd)
     else:
-        print("\n[PIPELINE] Omitiendo pasos 11–12 (no se encontró carpeta local 'data/Flavio Alfaro Data').")
+        print("\n[PIPELINE] Omitiendo pasos 11–13 (no se encontró carpeta local 'data/Flavio Alfaro Data').")
 
     run_step("QA Suite automatizada de verificación multi-escala", [py_exe, "python/tests/verify_pipeline.py"])
     print("\nPipeline multi-escala completado y verificado exitosamente.")

@@ -40,7 +40,7 @@ Sistema reproducible de analítica en salud pública, econometría de panel y mo
 ```text
 lac-immunization-gap-analytics/
 ├── README.md                              # Documentación general multi-escala
-├── run_pipeline.py                        # Orquestador reproducible de 12 pasos + QA
+├── run_pipeline.py                        # Orquestador reproducible de 13 pasos + QA
 ├── requirements.txt                       # Dependencias de Python
 ├── install_packages.R                     # Instalación automatizada de paquetes R
 ├── docs/
@@ -51,7 +51,7 @@ lac-immunization-gap-analytics/
 │   ├── Flavio Alfaro Data/                # Archivos originales MSP 2021–2025 (solo lectura)
 │   └── processed/
 │       ├── lac/                           # 13 datasets verificados para América Latina
-│       └── flavio_alfaro/                 # 9 datasets verificados para CS Flavio Alfaro
+│       └── flavio_alfaro/                 # 13 artefactos verificados + WebGIS HTML estilo INEC
 ├── python/
 │   ├── ingest/download_owid_wuenic.py     # Ingesta global OWID WUENIC
 │   ├── analytics/build_immunization_metrics.py # Brechas y alertas globales (195 países)
@@ -63,7 +63,8 @@ lac-immunization-gap-analytics/
 │   │   └── app_latam_streamlit.py         # Dashboard Regional LATAM (5 pestañas, puerto 8501)
 │   ├── flavio_alfaro/                     # Módulo micro-territorial CS Flavio Alfaro (001247)
 │   │   ├── etl_flavio_alfaro.py
-│   │   └── app_flavio_alfaro_streamlit.py # Dashboard Micro-Territorial (4 pestañas, puerto 8502)
+│   │   ├── build_geovisualizador_flavio_alfaro.py # WebGIS estilo INEC (DPA 1305, 3 parroquias, 114 recintos)
+│   │   └── app_flavio_alfaro_streamlit.py # Dashboard + Geovisualizador INEC (5 pestañas, puerto 8502)
 │   └── tests/verify_pipeline.py           # Suite QA (compilación, esquemas y cotas matemáticas)
 └── r/
     ├── 01_auditoria_eda.R

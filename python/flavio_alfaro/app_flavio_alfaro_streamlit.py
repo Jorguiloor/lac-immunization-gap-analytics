@@ -13,6 +13,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+import streamlit.components.v1 as components
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 PROC = PROJECT_ROOT / "data" / "processed" / "flavio_alfaro"
@@ -35,6 +36,8 @@ def load_data() -> dict[str, pd.DataFrame]:
         "bt25": pd.read_csv(PROC / "cs_fa_backtest_2025.csv"),
         "fc": pd.read_csv(PROC / "cs_fa_annual_forecast_2026_2027.csv"),
         "plan26": pd.read_csv(PROC / "cs_fa_monthly_supply_plan_2026.csv"),
+        "parishes": pd.read_csv(PROC / "flavio_alfaro_parish_indicators.csv"),
+        "recintos": pd.read_csv(PROC / "flavio_alfaro_recintos_distance.csv"),
     }
 
 
@@ -47,6 +50,9 @@ season_df = d["season"]
 bt25_df = d["bt25"]
 fc_df = d["fc"]
 plan26_df = d["plan26"]
+parishes_df = d["parishes"]
+recintos_df = d["recintos"]
+geovis_html = (PROC / "geovisualizador_flavio_alfaro.html").read_text(encoding="utf-8")
 
 st.title("CS Flavio Alfaro (Manabí) — Vigilancia Micro-Territorial y Densidad Poblacional (2021–2027)")
 st.caption(
@@ -67,12 +73,51 @@ c3.metric("Dosis Físicas CS (2025)", f"{latest_row['total_doses_applied']:,.0f}
 c4.metric("Esquema Comparable (sin fIPV)", f"{latest_row['comparable_core_doses']:,.0f}", f"{latest_row['comparable_doses_per_1000_hab']:.1f} / 1,000 hab")
 c5.metric("Cobertura Local Penta/Hexa 3", f"{latest_row['est_cov_penta_hexa_3_pct']:.1f}%", f"vs Ecuador WUENIC {latest_row.get('ecuador_wuenic_dtp3_pct', float('nan')):.0f}%")
 
-tab1, tab2, tab3, tab4 = st.tabs([
-    "1. Densidad Poblacional y Carga Comparable",
-    "2. Cobertura Local vs. Benchmark Ecuador (WUENIC)",
-    "3. Serie Mensual (1,200 obs), Estacionalidad y Deserción",
-    "4. Backtest 2025 y Plan Cadena de Frío 2026–2027",
+tab_geo, tab1, tab2, tab3, tab4 = st.tabs([
+    "🗺️ 1. Geovisualizador Territorial INEC (DPA 1305)",
+    "2. Densidad Poblacional y Carga Comparable",
+    "3. Cobertura Local vs. Benchmark Ecuador (WUENIC)",
+    "4. Serie Mensual (1,200 obs), Estacionalidad y Deserción",
+    "5. Backtest 2025 y Plan Cadena de Frío 2026–2027",
 ])
+
+# --- TAB GEO: GEOVISUALIZADOR ESTILO INEC ---
+with tab_geo:
+    col_hdr, col_dl = st.columns([3.5, 1.0])
+    with col_hdr:
+        st.markdown(
+            "**Geovisualizador Cartográfico y Censal del Cantón Flavio Alfaro (`DPA 1305`)** — "
+            "Polígonos parroquiales oficiales (`130550 Flavio Alfaro`, `130551 San Francisco de Novillo`, `130552 Zapallo`), "
+            "5 mapas base, selector coroplético, anillos de captación (`5`, `12` y `20.68 km`), `114` recintos rurales verificados y cédula dinámica al hacer clic."
+        )
+    with col_dl:
+        st.download_button(
+            label="⬇️ Descargar WebGIS (.html)",
+            data=geovis_html,
+            file_name="geovisualizador_flavio_alfaro_1305.html",
+            mime="text/html",
+            width="stretch",
+        )
+
+    components.html(geovis_html, height=690, scrolling=False)
+
+    cg1, cg2 = st.columns([1.15, 1.0])
+    with cg1:
+        st.subheader("Indicadores Censales y de Prioridad Extramural por Parroquia DPA")
+        st.dataframe(
+            parishes_df[[
+                "dpa_parroquia", "nombre", "area_km2", "pop_2022", "pop_2025",
+                "density_2025", "rural_pct", "infant_cohort_2025", "dist_cabecera_cs_km",
+                "outreach_priority_score", "outreach_tier"
+            ]],
+            width="stretch",
+        )
+    with cg2:
+        st.subheader("114 Recintos y Comunidades Rurales según Distancia al CS 001247")
+        st.dataframe(
+            recintos_df[["name", "parish_name", "dist_cs_km", "est_road_km", "est_travel_min", "strategy"]],
+            width="stretch",
+        )
 
 # --- TAB 1: DENSIDAD POBLACIONAL Y CARGA COMPARABLE ---
 with tab1:

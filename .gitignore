@@ -17,6 +17,7 @@ data/raw/*.csv
 data/raw/*.json
 data/raw/lac/*.csv
 data/raw/lac/*.json
+data/raw/flavio_alfaro_gis/*.json
 data/Flavio Alfaro Data/*.zip
 data/Flavio Alfaro Data/*.rar
 data/processed/*.csv
