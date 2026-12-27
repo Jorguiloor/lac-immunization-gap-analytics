@@ -85,6 +85,7 @@ def verify_flavio_alfaro_datasets() -> int:
         FA_DIR / "cs_fa_annual_forecast_2026_2027.csv",
         FA_DIR / "cs_fa_monthly_supply_plan_2026.csv",
         FA_DIR / "flavio_alfaro_parishes.geojson",
+        FA_DIR / "flavio_alfaro_urban_rural.geojson",
         FA_DIR / "flavio_alfaro_parish_indicators.csv",
         FA_DIR / "flavio_alfaro_recintos_distance.csv",
         FA_DIR / "geovisualizador_flavio_alfaro.html",
