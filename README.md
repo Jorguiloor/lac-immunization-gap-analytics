@@ -31,7 +31,7 @@ A reproducible public health analytics, panel econometrics, and time-series fore
 | **Multi-Scale Analytics** | Python + R | `pandas`, `numpy`, `tidyverse` | IA2030 gaps, zero-dose, dropout rates, `doses/km²` density, and PAHO Risk Index |
 | **Panel Econometrics** | R | `sandwich` (`vcovCL`), `lmtest`, `broom` | Country fixed effects with country-clustered robust SEs and regime decomposition |
 | **Time-Series & Ensemble** | R + Python | `tsibble`, `fable`, `feasts`, `scikit-learn` | `scaled_logit` ETS/ARIMA, recursive `h=1..3` ML, R+Python ensemble, cold-chain planning |
-| **Dashboards, WebGIS & QA** | Python | `streamlit`, `plotly`, `Leaflet`, `py_compile` | 2 interactive dashboards (`8501` LATAM, `8502` Flavio Alfaro), WebGIS HTML, and QA suite |
+| **Dashboards, WebGIS & QA** | Python | `streamlit`, `plotly`, `folium`, `streamlit-folium` | 2 interactive dashboards (`8501` LATAM, `8502` Flavio Alfaro), pure-Python WebGIS, and QA suite |
 
 ---
 
@@ -51,7 +51,7 @@ lac-immunization-gap-analytics/
 │   ├── Flavio Alfaro Data/                # Original MSP 2021–2025 archives (read-only)
 │   └── processed/
 │       ├── lac/                           # 13 verified datasets for Latin America
-│       └── flavio_alfaro/                 # 13 verified artifacts + INEC-style WebGIS HTML
+│       └── flavio_alfaro/                 # 15 verified CSV + GeoJSON artifacts (100% Python/R)
 ├── python/
 │   ├── ingest/download_owid_wuenic.py     # Global OWID WUENIC ingestion
 │   ├── analytics/build_immunization_metrics.py # Global gaps & alerts (195 countries)
@@ -63,7 +63,8 @@ lac-immunization-gap-analytics/
 │   │   └── app_latam_streamlit.py         # Regional LATAM Dashboard (5 tabs, port 8501)
 │   ├── flavio_alfaro/                     # Micro-territorial module CS Flavio Alfaro (001247)
 │   │   ├── etl_flavio_alfaro.py
-│   │   ├── build_geovisualizador_flavio_alfaro.py # INEC-style WebGIS (DPA 1305, 3 parishes, 114 recintos)
+│   │   ├── build_geovisualizador_flavio_alfaro.py # Pure-Python GIS ETL (GeoJSON/CSV, DPA 1305)
+│   │   ├── geovisualizador_folium.py      # 100% Python WebGIS (folium + streamlit-folium)
 │   │   └── app_flavio_alfaro_streamlit.py # Micro-Territorial Dashboard + WebGIS (5 tabs, port 8502)
 │   └── tests/verify_pipeline.py           # Automated QA suite (syntax, schemas, math bounds)
 └── r/

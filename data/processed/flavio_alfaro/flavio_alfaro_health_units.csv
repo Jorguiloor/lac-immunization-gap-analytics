@@ -1,0 +1,3 @@
+unicodigo,nombre,tipo,nivel,institucion,distrito,parroquia_dpa,direccion,lat,lon,rol_vacunal
+001247,Centro de Salud Tipo B Flavio Alfaro,CENTRO DE SALUD TIPO B,Nivel 1 · Atención Primaria Ambulatoria,MSP,13D07,130550,Calles Rafael Alcívar y Sucre / Amazonas (junto al Mercado Central),-0.40518,-79.90559,"Eje rector cantonal (97.4% de dosis 2025): Hexavalente, Neumococo, Rotavirus, SRP 1/2, Fiebre Amarilla, Varicela, DPT, bOPV, VPH, TDAP."
+001413,Hospital Básico San Andrés,HOSPITAL BÁSICO,Nivel 2 · Atención Hospitalaria y Neonatal,MSP,13D07,130550,"Av. Carlos Alberto Aray, junto a la Vía E38",-0.40424,-79.90988,Profilaxis neonatal intrahospitalaria en partos institucionales (BCG y Hepatitis B Cero dentro de las primeras 24 horas).

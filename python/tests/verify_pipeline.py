@@ -86,12 +86,16 @@ def verify_flavio_alfaro_datasets() -> int:
         FA_DIR / "cs_fa_monthly_supply_plan_2026.csv",
         FA_DIR / "flavio_alfaro_parishes.geojson",
         FA_DIR / "flavio_alfaro_urban_rural.geojson",
+        FA_DIR / "flavio_alfaro_streets.geojson",
+        FA_DIR / "flavio_alfaro_health_units.csv",
         FA_DIR / "flavio_alfaro_parish_indicators.csv",
         FA_DIR / "flavio_alfaro_recintos_distance.csv",
-        FA_DIR / "geovisualizador_flavio_alfaro.html",
     ]
     for f in required_fa:
         assert f.exists(), f"Archivo Flavio Alfaro faltante: {f}"
+
+    html_leftovers = [p for p in PROJECT_ROOT.rglob("*.html") if ".venv" not in p.parts and ".git" not in p.parts]
+    assert len(html_leftovers) == 0, f"Se detectaron archivos HTML no permitidos: {html_leftovers}"
 
     p_ind = pd.read_csv(FA_DIR / "flavio_alfaro_parish_indicators.csv")
     assert set(p_ind["dpa_parroquia"].astype(str)) == {"130550", "130551", "130552"}
