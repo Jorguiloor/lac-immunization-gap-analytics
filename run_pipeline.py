@@ -2,9 +2,10 @@
 Orquestador reproducible multi-escala de extremo a extremo (Python + R):
   - Escala 1 (Global): 195 países + 24 agregados internacionales (OMS/UNICEF WUENIC vía OWID)
   - Escala 2 (Regional): 20 países de América Latina (WUENIC + OMS DTP1/MCV2 + ONU WPP + Banco Mundial)
-  - Escala 3 (Micro-Territorial): CS Flavio Alfaro 001247, Manabí, Ecuador (MSP 2021–2025 + INEC Censo 2022)
+  - Escala 3A (Micro-Territorial Costa): CS Flavio Alfaro 001247, Manabí (MSP 2021–2025 + INEC DPA 1305)
+  - Escala 3B (Micro-Territorial Sierra): CS Calderón 001756, Distrito 17D02 Quito (MSP 2021–2025 + INEC DPA 170155)
 
-Ejecuta secuencialmente los 12 pasos y cierra con la suite QA de verificación matemática.
+Ejecuta secuencialmente los 16 pasos y cierra con la suite QA de verificación matemática.
 """
 
 from __future__ import annotations
@@ -75,14 +76,21 @@ def main() -> None:
 
     fa_dir = PROJECT_ROOT / "data" / "Flavio Alfaro Data"
     if fa_dir.exists():
-        run_step("11/13 ETL micro-territorial y densidad poblacional CS Flavio Alfaro (Python)", [py_exe, "python/flavio_alfaro/etl_flavio_alfaro.py"])
-        run_step("12/13 Estacionalidad, backtest 2025 y plan logístico 2026–2027 CS Flavio Alfaro (R)", [rscript_exe, "r/flavio_alfaro/01_flavio_alfaro_forecast_and_seasonality.R"])
+        run_step("11/16 ETL micro-territorial Costa: CS Flavio Alfaro 001247 (Python)", [py_exe, "python/flavio_alfaro/etl_flavio_alfaro.py"])
+        run_step("12/16 Estacionalidad, backtest 2025 y plan 2026–2027 CS Flavio Alfaro (R)", [rscript_exe, "r/flavio_alfaro/01_flavio_alfaro_forecast_and_seasonality.R"])
         geo_cmd = [py_exe, "python/flavio_alfaro/build_geovisualizador_flavio_alfaro.py"]
         if args.skip_download:
             geo_cmd.append("--skip-download")
-        run_step("13/13 Geovisualizador territorial estilo INEC DPA 1305 (Python GIS/Leaflet)", geo_cmd)
+        run_step("13/16 Geovisualizador INEC a nivel de casa DPA 1305 Flavio Alfaro (Python GIS)", geo_cmd)
+
+        run_step("14/16 ETL micro-territorial Sierra: CS Calderón 001756 Quito (Python)", [py_exe, "python/calderon/etl_calderon.py"])
+        run_step("15/16 Estacionalidad, backtest 2025 y plan 2026–2027 CS Calderón (R)", [rscript_exe, "r/calderon/01_calderon_forecast_and_seasonality.R"])
+        geo_ca_cmd = [py_exe, "python/calderon/build_geovisualizador_calderon.py"]
+        if args.skip_download:
+            geo_ca_cmd.append("--skip-download")
+        run_step("16/16 Geovisualizador INEC a nivel de casa DPA 170155 Calderón Quito (Python GIS)", geo_ca_cmd)
     else:
-        print("\n[PIPELINE] Omitiendo pasos 11–13 (no se encontró carpeta local 'data/Flavio Alfaro Data').")
+        print("\n[PIPELINE] Omitiendo pasos 11–16 (no se encontró carpeta local 'data/Flavio Alfaro Data').")
 
     run_step("QA Suite automatizada de verificación multi-escala", [py_exe, "python/tests/verify_pipeline.py"])
     print("\nPipeline multi-escala completado y verificado exitosamente.")

@@ -12,10 +12,14 @@ Este documento detalla las definiciones matemáticas, el flujo reproducible de *
    * Pronósticos `2026–2030` en R `fable` con transformación `scaled_logit`, intervención `ARIMA_COVID` y calibración empírica de intervalos (`IC 80%`/`95%`).
    * Econometría de efectos fijos con errores robustos clusterizados por país (`sandwich::vcovCL` HC1) para medir erosión pre-COVID (`2016–2019`), choque COVID (`2020–2022`) y recuperación (`2023–2025`).
    * *Backtesting* recursivo multi-paso `h=1..3` en Python (`Ridge`, `RandomForest`, `HistGBM`), **Ensemble Híbrido `50/50` (R + Python)**, carga proyectada de niños no vacunados e **Índice de Vulnerabilidad OPS/PAHO** (`5` Tiers).
-3. **Pasos 11–12 (Escala Micro-Territorial — CS Flavio Alfaro `001247`, Manabí, `2021–2027`):**
+3. **Pasos 11–13 (Escala Micro-Territorial Costa — CS Flavio Alfaro `001247`, Manabí, `2021–2027`):**
    * Lectura XML en memoria (modo solo lectura) de los paquetes MSP `2021–2024` (`.zip`, formato ancho mensual) y `2025` (`.rar`, formato largo anual con transición `Pentavalente + fIPV → Hexavalente`).
-   * Integración demográfica con Censos INEC `2010` (`25,004` hab) y `2022` (`26,415` hab; `1,343.43 km²`; `19.66 hab/km²`; `68.5%` rural dispersa; radio equivalente $R_{\text{eq}} = \sqrt{A/\pi} = 20.68\text{ km}$).
+   * Integración demográfica con Censos INEC `2010` (`25,004` hab) y `2022` (`26,415` hab; `1,343.43 km²`; `19.66 hab/km²`; `68.5%` rural dispersa; radio equivalente $R_{\text{eq}} = \sqrt{A/\pi} = 20.68\text{ km}$) + Geovisualizador INEC (`DPA 1305`, `297` manzanas, `15,935` edificaciones).
    * Estacionalidad mensual (`48` meses), *backtesting* mensual$\rightarrow$anual contra el cierre real `2025`, proyección `2026–2027` y plan mensual de abastecimiento de cadena de frío `2026` (`+10%` margen de reserva).
+4. **Pasos 14–16 (Escala Micro-Territorial Sierra — CS Calderón `001756`, Distrito `17D02` Quito, `2021–2027`):**
+   * Análisis contrastivo de **hiper-densidad periurbana en parroquia rural de la Sierra** (`DPA 170155` Calderón: `250,877` hab Censo INEC 2022 en `78.10 km²` = **`3,212.3 hab/km²`**, radio equivalente $R_{\text{eq}} = 4.99\text{ km}$, la parroquia rural más poblada del Ecuador).
+   * Extracción verificada de `1,200` observaciones mensuales (`2021–2024`) y serie anual (`2021–2025`) para el **CS Tipo B Calderón (`001756`)** junto con la red parroquial MSP (`001766 Carapungo 2`, `001764 San Juan`, `001767 Marianitas`, `001763 San José de Morán`, `001765 Carapungo 1` y `020848 Hospital General Docente de Calderón`).
+   * Geovisualizador INEC 100% Python (`DPA 170155`: `534` sectores censales, `2,687` manzanas censales de 15 dígitos y huellas vectoriales individuales 2026 de cada casa/edificación indexadas mediante grilla espacial 2D).
 
 ---
 

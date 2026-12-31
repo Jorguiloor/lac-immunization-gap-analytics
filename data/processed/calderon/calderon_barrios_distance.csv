@@ -1,0 +1,37 @@
+name,place_type,zona_id,zona_nombre,nearest_cs_code,lat,lon,dist_cs_km,est_road_km,est_travel_min,strategy
+Comuna Santa Anita de Oyacoto,village,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.0442,-78.3976,6.76,8.65,22,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Cushigera,hamlet,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.04369,-78.43048,6.34,8.12,20,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Madrigal,hamlet,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.04883,-78.43353,5.84,7.48,19,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Lotización San Vicente,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.05113,-78.41119,5.56,7.12,18,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Los Pinos,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.05235,-78.42156,5.3,6.78,17,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Bello Horizonte,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.05396,-78.4289,5.18,6.63,17,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+El Pacpo,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.05566,-78.43522,5.16,6.6,16,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Ciudad Bicentenario,quarter,Z5_SAN_JOSE_MORAN,San José de Morán Noroccidente (CS 001763),001763,-0.06577,-78.4518,5.07,6.49,16,Red parroquial (Centro de Salud San José de Morán) + coordinación 17D02
+Las Laderas de San Francisco,quarter,Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,-0.06313,-78.40785,4.38,5.61,14,Red parroquial (Centro de Salud Marianitas) + coordinación 17D02
+Santa Clara Alto,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.06464,-78.43794,4.33,5.54,14,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+San Juan de Calderón,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.06362,-78.42982,4.15,5.31,13,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Fuerzas Unidas,quarter,Z5_SAN_JOSE_MORAN,San José de Morán Noroccidente (CS 001763),001763,-0.06862,-78.43979,4.03,5.16,13,Red parroquial (Centro de Salud San José de Morán) + coordinación 17D02
+Lotización Colinas de Bellavista,quarter,Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,-0.06836,-78.40449,4.0,5.12,13,Red parroquial (Centro de Salud Marianitas) + coordinación 17D02
+Bellavista,quarter,Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,-0.06478,-78.41698,3.95,5.06,13,Red parroquial (Centro de Salud San Juan de Calderón) + coordinación 17D02
+Hernando Parra,neighbourhood,Z6_CARAPUNGO_OESTE,Carapungo Occidental / Entrada Panamericana (CS 001765),001765,-0.10674,-78.45513,3.8,4.86,12,Red parroquial (Centro de Salud Carapungo 1) + coordinación 17D02
+Nueva Ciudad,quarter,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.13053,-78.40968,3.65,4.67,12,Barrido periurbano / comunas CS Calderón 001756
+San José de Morán,suburb,Z5_SAN_JOSE_MORAN,San José de Morán Noroccidente (CS 001763),001763,-0.07538,-78.43627,3.18,4.07,10,Red parroquial (Centro de Salud San José de Morán) + coordinación 17D02
+Ciudadela Carapungo,suburb,Z2_CARAPUNGO_ESTE,Carapungo Consolidado Este (CS 001766),001766,-0.0932,-78.4481,3.03,3.88,10,Red parroquial (Centro de Salud Carapungo 2) + coordinación 17D02
+San Francisco de Oyacoto,hamlet,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.10693,-78.39583,2.97,3.8,10,Barrido periurbano / comunas CS Calderón 001756
+Llano Grande,suburb,Z6_CARAPUNGO_OESTE,Carapungo Occidental / Entrada Panamericana (CS 001765),001765,-0.11199,-78.44479,2.9,3.71,9,Red parroquial (Centro de Salud Carapungo 1) + coordinación 17D02
+Tinallo,quarter,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.12175,-78.41248,2.63,3.37,8,Barrido periurbano / comunas CS Calderón 001756
+Marantha,quarter,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.12116,-78.43095,2.57,3.29,8,Barrido periurbano / comunas CS Calderón 001756
+Luz y Vida / Paredes,neighbourhood,Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,-0.0789,-78.4254,2.38,3.05,8,Red parroquial (Centro de Salud Marianitas) + coordinación 17D02
+Comuna San Miguel del Común,village,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.1095,-78.4048,2.15,2.75,7,Demanda intramural directa CS Calderón 001756
+Santa Anita,hamlet,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.09789,-78.40333,2.05,2.62,7,Demanda intramural directa CS Calderón 001756
+Marianitas de Calderón,suburb,Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,-0.0826,-78.4182,1.97,2.52,6,Red parroquial (Centro de Salud Marianitas) + coordinación 17D02
+La Capilla,quarter,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.11469,-78.4126,1.92,2.46,6,Demanda intramural directa CS Calderón 001756
+Zabala,quarter,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.1089,-78.4362,1.89,2.42,6,Demanda intramural directa CS Calderón 001756
+Marianitas,suburb,Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,-0.08413,-78.41874,1.79,2.29,6,Red parroquial (Centro de Salud Marianitas) + coordinación 17D02
+Llano Grande Oriental (Borde Calderón),neighbourhood,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.1145,-78.4268,1.71,2.19,5,Demanda intramural directa CS Calderón 001756
+Rinconada del Sol II,neighbourhood,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.11131,-78.43186,1.69,2.16,5,Demanda intramural directa CS Calderón 001756
+Corredor Giovanni Calles,quarter,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.0914,-78.4321,1.5,1.92,5,Demanda intramural directa CS Calderón 001756
+Bellavista de Calderón,quarter,Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,-0.0884,-78.4275,1.44,1.84,5,Red parroquial (Centro de Salud Marianitas) + coordinación 17D02
+San Miguel del Común,village,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.0937,-78.41146,1.33,1.7,4,Demanda intramural directa CS Calderón 001756
+San Miguel de Común Bajo,hamlet,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.09895,-78.41175,1.11,1.42,4,Demanda intramural directa CS Calderón 001756
+Cabecera Central de Calderón,suburb,Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,-0.1002,-78.4219,0.03,0.04,3,Demanda intramural directa CS Calderón 001756

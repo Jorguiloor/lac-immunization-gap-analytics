@@ -1,0 +1,7 @@
+zona_id,zona_nombre,unicodigo_cabecera,establecimiento_cabecera,n_sectores_inec,n_sectores_dispersos_999,n_manzanas_inec,n_edificaciones,n_edificaciones_dispersas_999,disperso_edif_pct,pop_2022_est,pop_2025_est,msp_doses_2025,penta_hexa_3_2025,srp_2_2025,dist_cs_calderon_km,outreach_priority_score,outreach_tier
+Z1_CALDERON_CENTRO,Calderón Centro Matriz (CS 001756),001756,Centro de Salud Tipo B Calderón,120,1,525,14635,148,1.0,75466,80439,16487,825,907,0.0,69.0,Crítica (Micro-planificación por Manzana + Comunas 999)
+Z2_CARAPUNGO_ESTE,Carapungo Consolidado Este (CS 001766),001766,Centro de Salud Carapungo 2,76,0,328,5626,0,0.0,29011,30923,7681,394,531,2.91,54.7,Alta (Barrido Urbano/Periurbano por Sector)
+Z3_SAN_JUAN_COMUNAS_NORTE,San Juan y Comunas Norte / Oyacoto (CS 001764),001764,Centro de Salud San Juan de Calderón,70,2,509,7600,155,2.0,39190,41772,6618,329,438,4.15,65.7,Crítica (Micro-planificación por Manzana + Comunas 999)
+Z4_MARIANITAS_ESTE,Marianitas y Comunas Orientales (CS 001767),001767,Centro de Salud Marianitas,75,1,437,6883,67,1.0,35493,37831,6291,329,334,1.99,56.9,Alta (Barrido Urbano/Periurbano por Sector)
+Z5_SAN_JOSE_MORAN,San José de Morán Noroccidente (CS 001763),001763,Centro de Salud San José de Morán,91,1,435,7423,60,0.8,38277,40799,5968,318,275,3.18,60.7,Alta (Barrido Urbano/Periurbano por Sector)
+Z6_CARAPUNGO_OESTE,Carapungo Occidental / Entrada Panamericana (CS 001765),001765,Centro de Salud Carapungo 1,102,0,453,6485,0,0.0,33440,35644,2383,149,114,3.45,57.9,Alta (Barrido Urbano/Periurbano por Sector)

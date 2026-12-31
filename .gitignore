@@ -18,6 +18,10 @@ data/raw/*.json
 data/raw/lac/*.csv
 data/raw/lac/*.json
 data/raw/flavio_alfaro_gis/*.json
+data/raw/flavio_alfaro_gis/*.gz
+data/raw/calderon_gis/*.json
+data/raw/calderon_gis/*.gz
+data/raw/calderon_gis/*.part
 data/Flavio Alfaro Data/*.zip
 data/Flavio Alfaro Data/*.rar
 data/processed/*.csv

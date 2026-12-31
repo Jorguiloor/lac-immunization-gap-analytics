@@ -2,7 +2,8 @@
 Suite automatizada de verificación multi-escala (código, integridad de esquemas y cotas matemáticas)
 para lac-immunization-gap-analytics:
   - Módulo Regional América Latina (20 países, 13 artefactos)
-  - Módulo Micro-Territorial CS Flavio Alfaro 001247, Manabí (8 artefactos)
+  - Módulo Micro-Territorial Costa: CS Flavio Alfaro 001247, Manabí (18 artefactos)
+  - Módulo Micro-Territorial Sierra: CS Calderón 001756, Distrito 17D02 Quito (17 artefactos)
 """
 
 from __future__ import annotations
@@ -14,6 +15,7 @@ import pandas as pd
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 LAC_DIR = PROJECT_ROOT / "data" / "processed" / "lac"
 FA_DIR = PROJECT_ROOT / "data" / "processed" / "flavio_alfaro"
+CA_DIR = PROJECT_ROOT / "data" / "processed" / "calderon"
 
 EXPECTED_LATAM_20 = {
     "ARG", "BOL", "BRA", "CHL", "COL", "CRI", "CUB", "DOM", "ECU", "SLV",
@@ -85,6 +87,9 @@ def verify_flavio_alfaro_datasets() -> int:
         FA_DIR / "cs_fa_annual_forecast_2026_2027.csv",
         FA_DIR / "cs_fa_monthly_supply_plan_2026.csv",
         FA_DIR / "flavio_alfaro_parishes.geojson",
+        FA_DIR / "flavio_alfaro_inec_sectores.geojson",
+        FA_DIR / "flavio_alfaro_inec_manzanas.geojson",
+        FA_DIR / "flavio_alfaro_buildings.parquet",
         FA_DIR / "flavio_alfaro_urban_rural.geojson",
         FA_DIR / "flavio_alfaro_streets.geojson",
         FA_DIR / "flavio_alfaro_health_units.csv",
@@ -96,6 +101,10 @@ def verify_flavio_alfaro_datasets() -> int:
 
     html_leftovers = [p for p in PROJECT_ROOT.rglob("*.html") if ".venv" not in p.parts and ".git" not in p.parts]
     assert len(html_leftovers) == 0, f"Se detectaron archivos HTML no permitidos: {html_leftovers}"
+
+    bdf = pd.read_parquet(FA_DIR / "flavio_alfaro_buildings.parquet")
+    assert len(bdf) > 15000, f"Se esperaban >15,000 casas individuales en Flavio Alfaro, encontradas: {len(bdf)}"
+    assert (bdf["area_m2"] > 0).all(), "Área de techo inválida en edificaciones"
 
     p_ind = pd.read_csv(FA_DIR / "flavio_alfaro_parish_indicators.csv")
     assert set(p_ind["dpa_parroquia"].astype(str)) == {"130550", "130551", "130552"}
@@ -123,13 +132,71 @@ def verify_flavio_alfaro_datasets() -> int:
     return len(required_fa)
 
 
+def verify_calderon_datasets() -> int:
+    if not CA_DIR.exists():
+        return 0
+
+    required_ca = [
+        CA_DIR / "cs_calderon_monthly_2021_2024.csv",
+        CA_DIR / "cs_calderon_annual_2021_2025.csv",
+        CA_DIR / "parroquia_calderon_network_2021_2025.csv",
+        CA_DIR / "calderon_demographics_2021_2027.csv",
+        CA_DIR / "calderon_density_kpis.csv",
+        CA_DIR / "cs_calderon_monthly_seasonality.csv",
+        CA_DIR / "cs_calderon_backtest_2025.csv",
+        CA_DIR / "cs_calderon_annual_forecast_2026_2027.csv",
+        CA_DIR / "cs_calderon_monthly_supply_plan_2026.csv",
+        CA_DIR / "calderon_parish.geojson",
+        CA_DIR / "calderon_inec_sectores.geojson",
+        CA_DIR / "calderon_inec_manzanas.geojson",
+        CA_DIR / "calderon_buildings.parquet",
+        CA_DIR / "calderon_streets.geojson",
+        CA_DIR / "calderon_health_units.csv",
+        CA_DIR / "calderon_zone_indicators.csv",
+        CA_DIR / "calderon_barrios_distance.csv",
+    ]
+    for f in required_ca:
+        assert f.exists(), f"Archivo Calderón faltante: {f}"
+
+    html_leftovers = [p for p in PROJECT_ROOT.rglob("*.html") if ".venv" not in p.parts and ".git" not in p.parts]
+    assert len(html_leftovers) == 0, f"Se detectaron archivos HTML no permitidos: {html_leftovers}"
+
+    bdf = pd.read_parquet(CA_DIR / "calderon_buildings.parquet")
+    assert len(bdf) > 25000, f"Se esperaban >25,000 edificaciones individuales en Calderón (170155), encontradas: {len(bdf)}"
+    assert (bdf["area_m2"] > 0).all(), "Área de techo inválida en edificaciones de Calderón"
+
+    z_ind = pd.read_csv(CA_DIR / "calderon_zone_indicators.csv", dtype={"unicodigo_cabecera": str})
+    assert len(z_ind) == 6, f"Se esperaban 6 Zonas Operativas MSP en Calderón, encontradas: {len(z_ind)}"
+    assert int(z_ind["n_manzanas_inec"].sum()) == 2687, "Suma de manzanas INEC != 2,687 en Calderón 170155"
+    assert int(z_ind["n_sectores_inec"].sum()) == 534, "Suma de sectores INEC != 534 en Calderón 170155"
+
+    m = pd.read_csv(CA_DIR / "cs_calderon_monthly_2021_2024.csv")
+    assert len(m) == 1200, f"Se esperaban 1,200 filas mensuales en CS Calderón (001756), encontradas: {len(m)}"
+    assert set(m["unicodigo"].astype(str).str.zfill(6)) == {"001756"}
+    assert (m["doses"] >= 0).all()
+
+    k = pd.read_csv(CA_DIR / "calderon_density_kpis.csv")
+    assert list(k["year"]) == [2021, 2022, 2023, 2024, 2025]
+    assert k["fIPV_2"].loc[k["year"] == 2021].notna().all(), "fIPV_2 en 2021 sigue nulo en CS Calderón"
+    assert (k["density_hab_km2"] > 3100.0).all(), "Densidad de Calderón fuera de rango esperado (>3,100 hab/km2)"
+
+    fc = pd.read_csv(CA_DIR / "cs_calderon_annual_forecast_2026_2027.csv")
+    assert (fc["lower_95"] <= fc["lower_80"]).all()
+    assert (fc["lower_80"] <= fc["point_doses"]).all()
+    assert (fc["point_doses"] <= fc["upper_80"]).all()
+    assert (fc["upper_80"] <= fc["upper_95"]).all()
+
+    return len(required_ca)
+
+
 def main() -> None:
     n_py = check_python_syntax()
     n_lac = verify_latam_datasets()
     n_fa = verify_flavio_alfaro_datasets()
+    n_ca = verify_calderon_datasets()
     print(
         f"[VERIFICACIÓN MULTI-ESCALA OK] {n_py} scripts Python compilados | "
-        f"{n_lac} artefactos LATAM + {n_fa} artefactos CS Flavio Alfaro validados matemáticamente."
+        f"{n_lac} artefactos LATAM + {n_fa} artefactos CS Flavio Alfaro + {n_ca} artefactos CS Calderón validados matemáticamente."
     )
 
 
