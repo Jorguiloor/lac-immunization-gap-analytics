@@ -2,11 +2,12 @@
 Geovisualizador Territorial y Censal Estilo INEC (DPA 170155 — Parroquia Rural Calderón, DMQ Quito)
 100% en Python (`folium` + `streamlit-folium` + `pydeck` / MapLibre GL), sin plantillas HTML manuales.
 
-Integra las 4 escalas cartográficas oficiales del Geovisualizador INEC en la Región Sierra:
-  1. Parroquia Rural Oficial INEC (`170155` Calderón · 250,877 hab Censo 2022 en 78.10 km² = 3,212.3 hab/km²)
-  2. Sectores Censales Oficiales INEC (`534` sectores: Consolidados Amanzanados vs. Rurales Dispersos `999` / Comunas)
-  3. Manzanas Censales Oficiales INEC (`2,687` manzanas de 15 dígitos con conteo exacto de casas y CS MSP más cercano)
-  4. Edificaciones / Casas Individuales (huellas vectoriales reales 2026 de cada casa con área m² y distancia al CS 001756)
+Arquitectura anti-parpadeo de alta estabilidad:
+  - Aislamiento reactivo con `@st.fragment` (los clics en el mapa NO recargan las demás pestañas del dashboard).
+  - Renderizado vectorial en HTML5 `<canvas>` (`prefer_canvas=True`) para mover miles de casas a 60 FPS sin saturar el DOM SVG.
+  - Desacoplamiento entre `ca_sector_anchor` (malla vecinal cargada) y `ca_pinned_point` (casa seleccionada via `feature_group_to_add`),
+    evitando que el `<iframe>` de Leaflet se destruya o pierda el zoom al hacer clic de casa en casa.
+  - Detección de flanco (`edge-trigger`) en buscador, zonas y `on_change` para eliminar bucles de `st.rerun()`.
 """
 
 from __future__ import annotations
@@ -22,6 +23,8 @@ import pydeck as pdk
 import streamlit as st
 from streamlit_folium import st_folium
 
+
+MAP_KEY_CA = "calderon_inec_house_level_folium"
 
 SECTOR_METRIC_SPECS = {
     "n_edificaciones": {
@@ -150,13 +153,17 @@ def select_viewport_houses_geojson(
     center_lon: float,
     max_houses: int,
     sel_zona: str,
-) -> tuple[dict, int]:
-    """Selecciona las `max_houses` edificaciones reales más cercanas al foco para renderizado vectorial fluido."""
+) -> tuple[dict, int, float]:
+    """Selecciona las `max_houses` edificaciones más cercanas al ancla vecinal y retorna su radio efectivo en km."""
     work_df = buildings_df if sel_zona == "ALL" else buildings_df[buildings_df["zona_id"] == sel_zona]
     if work_df.empty:
         work_df = buildings_df
     d2 = (work_df["lat"] - center_lat) ** 2 + (work_df["lon"] - center_lon) ** 2
-    sub = work_df.iloc[np.argsort(d2.to_numpy())[:max_houses]]
+    order = np.argsort(d2.to_numpy())[:max_houses]
+    sub = work_df.iloc[order]
+    furthest_row = sub.iloc[-1]
+    mesh_radius_km = haversine_km(center_lat, center_lon, float(furthest_row["lat"]), float(furthest_row["lon"]))
+
     features = []
     for row in sub.itertuples(index=False):
         fill_hex, border_hex, zone_desc = HOUSE_ZONE_COLORS_HEX.get(
@@ -177,7 +184,7 @@ def select_viewport_houses_geojson(
             },
             "geometry": {"type": "Polygon", "coordinates": [row.coords]},
         })
-    return {"type": "FeatureCollection", "features": features}, len(features)
+    return {"type": "FeatureCollection", "features": features}, len(features), max(0.35, mesh_radius_km)
 
 
 def select_viewport_manzanas_geojson(
@@ -185,7 +192,7 @@ def select_viewport_manzanas_geojson(
     center_lat: float,
     center_lon: float,
     sel_zona: str,
-    max_manzanas: int = 1200,
+    max_manzanas: int = 850,
 ) -> tuple[dict, int]:
     feats = manzanas_gj["features"]
     if sel_zona != "ALL":
@@ -197,6 +204,22 @@ def select_viewport_manzanas_geojson(
             + (f["properties"]["center_lon"] - center_lon) ** 2,
         )[:max_manzanas]
     return {"type": "FeatureCollection", "features": feats}, len(feats)
+
+
+def select_viewport_streets_geojson(
+    streets_gj: dict,
+    center_lat: float,
+    center_lon: float,
+    max_streets: int = 350,
+) -> dict:
+    feats = streets_gj["features"]
+    if len(feats) > max_streets:
+        feats = sorted(
+            feats,
+            key=lambda f: (f["properties"]["center_lat"] - center_lat) ** 2
+            + (f["properties"]["center_lon"] - center_lon) ** 2,
+        )[:max_streets]
+    return {"type": "FeatureCollection", "features": feats}
 
 
 def inspect_clicked_house_or_point(
@@ -238,6 +261,7 @@ def inspect_clicked_house_or_point(
         sec_code = str(cand["inec_sector"])
         zona_nombre = str(cand["zona_nombre"])
         plat, plon = float(cand["lat"]), float(cand["lon"])
+        roof_coords = cand["coords"]
     else:
         b_id = f"Predio libre a <24m (casa más cercana: {cand['building_id']} a {int(round(cand_dist_m))} m)"
         b_area = 0.0
@@ -257,15 +281,17 @@ def inspect_clicked_house_or_point(
         else:
             inec_zone = "RURAL_DISPERSO"
         plat, plon = lat, lon
+        roof_coords = None
 
     _, _, zone_label = HOUSE_ZONE_COLORS_HEX.get(inec_zone, ("", "", "Rural Disperso 999"))
 
     nearest_street, min_st_m = None, 999999.0
     for st_f in gis["streets_gj"]["features"]:
         sp = st_f["properties"]
-        dm = haversine_km(plat, plon, sp["center_lat"], sp["center_lon"]) * 1000.0
-        if dm < min_st_m:
-            min_st_m, nearest_street = dm, sp["name"]
+        if abs(sp["center_lat"] - plat) <= 0.012 and abs(sp["center_lon"] - plon) <= 0.012:
+            dm = haversine_km(plat, plon, sp["center_lat"], sp["center_lon"]) * 1000.0
+            if dm < min_st_m:
+                min_st_m, nearest_street = dm, sp["name"]
 
     barrios_df = gis["barrios_df"]
     b_dists = [(haversine_km(plat, plon, float(r["lat"]), float(r["lon"])), r["name"]) for _, r in barrios_df.iterrows()]
@@ -278,6 +304,7 @@ def inspect_clicked_house_or_point(
     return {
         "matched_house": in_roof,
         "building_id": b_id,
+        "roof_coords": roof_coords,
         "area_m2": b_area,
         "lat": plat,
         "lon": plon,
@@ -307,6 +334,47 @@ def inspect_clicked_house_or_point(
     }
 
 
+def _fly_to_ca(lat: float, lon: float, zoom: int, recenter_mesh: bool = True) -> None:
+    """Mueve la cámara de Leaflet dinámicamente sin recargar el iframe cuando la malla ya cubre el punto."""
+    seq = int(st.session_state.get("ca_nav_seq", 0)) + 1
+    st.session_state["ca_nav_seq"] = seq
+    jitter = (seq % 2) * 1e-7
+    anc = st.session_state["ca_sector_anchor"]
+    rad_km = float(st.session_state.get("ca_mesh_radius_km", 0.85))
+    if recenter_mesh and haversine_km(lat, lon, anc[0], anc[1]) > max(0.30, rad_km * 0.75):
+        st.session_state["ca_sector_anchor"] = (round(lat, 4), round(lon, 4))
+        st.session_state["ca_init_center"] = [round(lat, 6), round(lon, 6)]
+        st.session_state["ca_init_zoom"] = zoom
+        st.session_state["ca_dyn_center"] = None
+        st.session_state["ca_dyn_zoom"] = None
+    else:
+        st.session_state["ca_dyn_center"] = [round(lat, 6) + jitter, round(lon, 6)]
+        st.session_state["ca_dyn_zoom"] = zoom
+
+
+def _on_calderon_map_click() -> None:
+    """Callback ejecutado ANTES de renderizar el fragmento: procesa el clic en 1 solo pase sin st.rerun()."""
+    ev = st.session_state.get(MAP_KEY_CA) or {}
+    lc = ev.get("last_clicked")
+    if not lc or lc.get("lat") is None or lc.get("lng") is None:
+        return
+    pt = (round(float(lc["lat"]), 6), round(float(lc["lng"]), 6))
+    if pt == st.session_state.get("ca_last_raw_click"):
+        return
+    st.session_state["ca_last_raw_click"] = pt
+    st.session_state["ca_pinned_point"] = pt
+
+    anc = st.session_state["ca_sector_anchor"]
+    rad_km = float(st.session_state.get("ca_mesh_radius_km", 0.85))
+    # Solo desplaza la malla vecinal si el usuario hizo clic fuera del área actualmente cargada
+    if haversine_km(pt[0], pt[1], anc[0], anc[1]) > max(0.35, rad_km * 0.85):
+        st.session_state["ca_sector_anchor"] = (round(pt[0], 4), round(pt[1], 4))
+        st.session_state["ca_init_center"] = [pt[0], pt[1]]
+        st.session_state["ca_init_zoom"] = 18
+        st.session_state["ca_dyn_center"] = None
+        st.session_state["ca_dyn_zoom"] = None
+
+
 def render_pydeck_houses(
     gis: dict,
     center_lat: float,
@@ -315,6 +383,7 @@ def render_pydeck_houses(
     extrude_3d: bool,
     sel_zona: str,
     max_webgl_houses: int,
+    enable_3d_click: bool,
 ) -> int:
     """Renderiza en GPU WebGL (MapLibre GL) decenas de miles de casas individuales + 2,687 manzanas INEC."""
     bdf = gis["buildings_df"]
@@ -346,7 +415,7 @@ def render_pydeck_houses(
         get_line_color=[0, 119, 182, 190],
         get_line_width=3,
         line_width_min_pixels=1,
-        pickable=True,
+        pickable=enable_3d_click,
     )
     houses_layer = pdk.Layer(
         "PolygonLayer",
@@ -401,61 +470,60 @@ def render_pydeck_houses(
             "style": {"backgroundColor": "#0b2545", "color": "white", "fontSize": "12px"},
         },
     )
-    sel_state = st.pydeck_chart(
-        deck,
-        height=580,
-        width="stretch",
-        on_select="rerun",
-        selection_mode="single-object",
-        key="ca_pydeck_all_houses",
-    )
-    objs = sel_state.selection.get("objects", {}) if hasattr(sel_state, "selection") and sel_state.selection else {}
-    for obj_list in objs.values():
-        if obj_list and isinstance(obj_list[0], dict):
-            item = obj_list[0]
-            if "coords" in item and item["coords"]:
-                pt = item["coords"][0]
-                st.session_state["ca_pinned_point"] = (float(pt[1]), float(pt[0]))
-            elif "lat" in item and "lon" in item:
-                st.session_state["ca_pinned_point"] = (float(item["lat"]), float(item["lon"]))
+    if enable_3d_click:
+        sel_state = st.pydeck_chart(
+            deck,
+            height=580,
+            width="stretch",
+            on_select="rerun",
+            selection_mode="single-object",
+            key="ca_pydeck_all_houses_interactive",
+        )
+        objs = sel_state.selection.get("objects", {}) if hasattr(sel_state, "selection") and sel_state.selection else {}
+        for obj_list in objs.values():
+            if obj_list and isinstance(obj_list[0], dict):
+                item = obj_list[0]
+                if "coords" in item and item["coords"]:
+                    pt = item["coords"][0]
+                    st.session_state["ca_pinned_point"] = (float(pt[1]), float(pt[0]))
+                elif "lat" in item and "lon" in item:
+                    st.session_state["ca_pinned_point"] = (float(item["lat"]), float(item["lon"]))
+    else:
+        st.pydeck_chart(deck, height=580, width="stretch", key="ca_pydeck_all_houses_smooth")
     return len(work_df)
 
 
-def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) -> None:
-    """Renderiza el Geovisualizador Censal INEC (DPA 170155 Calderón, Quito) a nivel de casa 100% en Python."""
-    gis = load_gis_layers(proc_dir)
+@st.fragment
+def _render_calderon_map_fragment(gis: dict) -> None:
     parish_gj = gis["parish_gj"]
     sectores_gj = gis["sectores_gj"]
     manzanas_gj = gis["manzanas_gj"]
     streets_gj = gis["streets_gj"]
     buildings_df = gis["buildings_df"]
     units_df = gis["units_df"]
-    zones_df = gis["zones_df"]
     barrios_df = gis["barrios_df"]
 
     cs_row = units_df[units_df["unicodigo"] == "001756"].iloc[0]
-    cs_lat, cs_lon = float(cs_row["lat"]), float(cs_row["lon"])
+    cs_lat, cs_lon = round(float(cs_row["lat"]), 6), round(float(cs_row["lon"]), 6)
 
-    if "ca_map_center" not in st.session_state:
-        st.session_state["ca_map_center"] = [cs_lat, cs_lon]
-        st.session_state["ca_map_zoom"] = 17
+    if "ca_sector_anchor" not in st.session_state:
+        st.session_state["ca_sector_anchor"] = (round(cs_lat, 4), round(cs_lon, 4))
+        st.session_state["ca_init_center"] = [cs_lat, cs_lon]
+        st.session_state["ca_init_zoom"] = 17
+        st.session_state["ca_dyn_center"] = None
+        st.session_state["ca_dyn_zoom"] = None
+        st.session_state["ca_nav_seq"] = 0
+        st.session_state["ca_mesh_radius_km"] = 0.85
         st.session_state["ca_basemap"] = "Satelital Híbrido + Calles (Ver Cada Casa z=21)"
         st.session_state["ca_transparent_parish"] = True
         st.session_state["ca_pinned_point"] = (cs_lat, cs_lon)
+        st.session_state["ca_last_raw_click"] = None
+        st.session_state["ca_last_sel_place"] = None
+        st.session_state["ca_last_zona"] = "ALL"
 
     total_houses = len(buildings_df)
-    zone_vc = buildings_df["inec_zone"].value_counts()
-    n_cs_main_h = int(zone_vc.get("AMANZANADO_CS_CALDERON", 0))
-    n_red_h = int(zone_vc.get("AMANZANADO_RED_PARROQUIAL", 0))
-    n_disp_h = int(zone_vc.get("RURAL_DISPERSO", 0))
     n_streets = len(streets_gj["features"])
     n_barrios = len(barrios_df)
-
-    s1, s2, s3, s4 = st.columns(4)
-    s1.metric("Casas / Edificaciones Reales", f"{total_houses:,}", "Polígonos satelitales 2026 en DPA 170155")
-    s2.metric("Amanzanado CS Calderón 001756", f"{n_cs_main_h:,}", f"+ {n_red_h:,} en red Carapungo/Morán/San Juan")
-    s3.metric("Casas Comunas / Disperso (999)", f"{n_disp_h:,}", f"{100 * n_disp_h / max(1, total_houses):.1f}% rural disperso Sierra")
-    s4.metric("Cartografía Oficial INEC WFS", f"{len(manzanas_gj['features']):,} Manzanas", f"{len(sectores_gj['features'])} Sectores Censales")
 
     nav1, nav2, nav3, nav4 = st.columns([1.3, 1.8, 0.95, 0.85])
     with nav1:
@@ -467,7 +535,8 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
         sel_zona = st.selectbox("Zona Operativa MSP / Jurisdicción INEC", list(zone_opts.keys()), format_func=lambda k: zone_opts[k])
 
     with nav2:
-        search_items = ["(Buscar Manzana INEC 15 díg, Calle/Avenida, Barrio/Comuna o CS MSP...)"]
+        default_search = "(Buscar Manzana INEC 15 díg, Calle/Avenida, Barrio/Comuna o CS MSP...)"
+        search_items = [default_search]
         search_coords: dict[str, tuple[float, float, int]] = {}
         for _, u in units_df.iterrows():
             lbl = f"🏥 MSP {u['unicodigo']} · {u['nombre']} ({int(u['doses_2025']):,} dosis 2025)"
@@ -495,33 +564,38 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
     with nav3:
         st.write("")
         if st.button("🏠 Ver Casas CS 001756 (z=18)", width="stretch"):
-            st.session_state["ca_map_center"] = [cs_lat, cs_lon]
-            st.session_state["ca_map_zoom"] = 18
             st.session_state["ca_basemap"] = "Satelital Híbrido + Calles (Ver Cada Casa z=21)"
             st.session_state["ca_transparent_parish"] = True
             st.session_state["ca_pinned_point"] = (cs_lat, cs_lon)
+            _fly_to_ca(cs_lat, cs_lon, 18, recenter_mesh=True)
 
     with nav4:
         st.write("")
         if st.button("🌐 Vista Parroquial", width="stretch"):
-            st.session_state["ca_map_center"] = [-0.0835, -78.4235]
-            st.session_state["ca_map_zoom"] = 13
             st.session_state["ca_basemap"] = "INEC Institucional · Topográfico Sierra (Esri)"
             st.session_state["ca_transparent_parish"] = False
+            _fly_to_ca(-0.0835, -78.4235, 13, recenter_mesh=False)
 
-    if sel_place in search_coords:
-        plat, plon, pzoom = search_coords[sel_place]
-        st.session_state["ca_map_center"] = [plat, plon]
-        st.session_state["ca_map_zoom"] = pzoom
-        st.session_state["ca_basemap"] = "Satelital Híbrido + Calles (Ver Cada Casa z=21)"
-        st.session_state["ca_transparent_parish"] = True
-        st.session_state["ca_pinned_point"] = (plat, plon)
-    elif sel_zona != "ALL" and st.session_state.get("ca_last_zona") != sel_zona:
-        zlat, zlon = zone_centers[sel_zona]
-        st.session_state["ca_map_center"] = [zlat, zlon]
-        st.session_state["ca_map_zoom"] = 16
-        st.session_state["ca_pinned_point"] = (zlat, zlon)
-    st.session_state["ca_last_zona"] = sel_zona
+    # Edge-trigger: solo dispara cuando el usuario CAMBIA realmente el elemento seleccionado en el buscador o zona
+    if sel_place != st.session_state.get("ca_last_sel_place"):
+        st.session_state["ca_last_sel_place"] = sel_place
+        if sel_place in search_coords:
+            plat, plon, pzoom = search_coords[sel_place]
+            st.session_state["ca_basemap"] = "Satelital Híbrido + Calles (Ver Cada Casa z=21)"
+            st.session_state["ca_transparent_parish"] = True
+            st.session_state["ca_pinned_point"] = (plat, plon)
+            _fly_to_ca(plat, plon, pzoom, recenter_mesh=True)
+
+    if sel_zona != st.session_state.get("ca_last_zona"):
+        st.session_state["ca_last_zona"] = sel_zona
+        if sel_zona != "ALL":
+            zlat, zlon = zone_centers[sel_zona]
+            st.session_state["ca_pinned_point"] = (zlat, zlon)
+            st.session_state["ca_sector_anchor"] = (round(zlat, 4), round(zlon, 4))
+            st.session_state["ca_init_center"] = [zlat, zlon]
+            st.session_state["ca_init_zoom"] = 16
+            st.session_state["ca_dyn_center"] = None
+            st.session_state["ca_dyn_zoom"] = None
 
     col_ctrl, col_map, col_insp = st.columns([1.08, 2.32, 1.25])
 
@@ -530,7 +604,7 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
         engine_mode = st.radio(
             "Modo de Visualización Python",
             [
-                "🗺️ Satelital + Casas (Folium · Clic en Casa)",
+                "🗺️ Satelital + Casas (Folium Estable · Sin Recarga)",
                 f"🏙️ WebGL 3D · Malla Masiva ({total_houses:,} Casas)",
             ],
         )
@@ -553,34 +627,53 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
 
         st.markdown("**Capas Censales Oficiales INEC**")
         show_houses = st.checkbox(f"🏠 Edificaciones / Cada Casa ({total_houses:,})", value=True)
-        max_houses_focus = st.slider("Casas visibles alrededor del foco", 800, 5000, 2800, step=400)
+        max_houses_focus = st.slider("Casas cargadas en malla activa", 800, 4400, 2000, step=400)
         show_manzanas = st.checkbox(f"🟦 Manzanas Censales INEC ({len(manzanas_gj['features']):,})", value=True)
         show_sectores = st.checkbox(f"📐 Sectores Censales INEC ({len(sectores_gj['features'])})", value=False)
-        show_streets = st.checkbox(f"🛣️ Red Vial con Nombre ({n_streets})", value=False)
+        show_streets = st.checkbox(f"🛣️ Calles cercanas al foco ({n_streets} total)", value=False)
         show_parish = st.checkbox("🗺️ Límite Parroquial DPA 170155", value=True)
         show_units = st.checkbox("🏥 Red 7 Unidades MSP (Distrito 17D02)", value=True)
         show_barrios = st.checkbox(f"🏘️ Barrios y Comunas ({n_barrios})", value=True)
         show_heat = st.checkbox("🔥 Mapa de Calor de Hiper-Densidad", value=False)
 
-    map_center = list(st.session_state["ca_map_center"])
-    map_zoom = int(st.session_state["ca_map_zoom"])
+    anchor_lat, anchor_lon = st.session_state["ca_sector_anchor"]
+    pinned_lat, pinned_lon = st.session_state["ca_pinned_point"]
+    inspected_info = inspect_clicked_house_or_point(pinned_lat, pinned_lon, gis, cs_lat, cs_lon)
 
     with col_map:
         if engine_mode.startswith("🏙️"):
-            c_w1, c_w2 = st.columns([1.2, 1.0])
+            c_w1, c_w2, c_w3 = st.columns([1.1, 1.0, 0.9])
             with c_w1:
-                extrude_3d = st.toggle("Extrusión 3D de techos de viviendas (MapLibre INEC)", value=True)
+                extrude_3d = st.toggle("Extrusión 3D de techos (MapLibre)", value=True)
             with c_w2:
-                max_wgl = st.slider("Casas simultáneas en GPU WebGL", 10000, max(15000, total_houses), min(30000, total_houses), step=5000)
-            n_rendered = render_pydeck_houses(gis, map_center[0], map_center[1], map_zoom, extrude_3d, sel_zona, max_wgl)
+                enable_3d_click = st.toggle("Clic para fijar cédula en 3D", value=False)
+            with c_w3:
+                max_wgl = st.slider("Casas en GPU", 8000, total_houses, min(20000, total_houses), step=4000)
+            n_rendered = render_pydeck_houses(
+                gis,
+                anchor_lat,
+                anchor_lon,
+                int(st.session_state["ca_init_zoom"]),
+                extrude_3d,
+                sel_zona,
+                max_wgl,
+                enable_3d_click,
+            )
             st.caption(
-                f"🏙️ **Motor WebGL MapLibre (`pydeck` en Python):** Renderizando **{n_rendered:,} casas individuales** "
-                f"y **{len(manzanas_gj['features']):,} manzanas oficiales INEC** de Calderón (`Cian = Amanzanado CS Calderón 001756`, "
-                "`Verde = Amanzanado Red Parroquial`, `Ámbar = Comunas / Rural Disperso 999`)."
+                f"🏙️ **Motor WebGL MapLibre (`pydeck` fluido sin recargas accidentales):** Rotación, paneo y *tooltips* 100% en GPU sobre "
+                f"**{n_rendered:,} casas individuales** y **{len(manzanas_gj['features']):,} manzanas INEC**."
             )
         else:
             bm_cfg = BASEMAP_SPECS[sel_basemap]
-            fmap = folium.Map(location=map_center, zoom_start=map_zoom, tiles=None, max_zoom=21, control_scale=True)
+            # prefer_canvas=True dibuja miles de casas en un solo <canvas> HTML5 a 60 FPS sin congelar el navegador
+            fmap = folium.Map(
+                location=st.session_state["ca_init_center"],
+                zoom_start=int(st.session_state["ca_init_zoom"]),
+                tiles=None,
+                max_zoom=21,
+                control_scale=True,
+                prefer_canvas=True,
+            )
             if bm_cfg["tiles"] == "OpenStreetMap":
                 folium.TileLayer("OpenStreetMap", max_native_zoom=19, max_zoom=21).add_to(fmap)
             else:
@@ -634,16 +727,10 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
                     ),
                 ).add_to(fmap)
 
-            focus_lat, focus_lon = (
-                st.session_state["ca_pinned_point"]
-                if st.session_state["ca_pinned_point"] is not None
-                else (map_center[0], map_center[1])
-            )
-
             shown_mzn_cnt = 0
             if show_manzanas:
                 sub_mzn_gj, shown_mzn_cnt = select_viewport_manzanas_geojson(
-                    manzanas_gj, focus_lat, focus_lon, sel_zona, max_manzanas=1200
+                    manzanas_gj, anchor_lat, anchor_lon, sel_zona, max_manzanas=850
                 )
                 folium.GeoJson(
                     sub_mzn_gj,
@@ -651,7 +738,7 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
                     style_function=lambda f: {
                         "fillColor": "#00a8e8" if f["properties"]["nearest_cs_code"] == "001756" else "#52b788",
                         "color": "#00b4d8" if f["properties"]["nearest_cs_code"] == "001756" else "#2d6a4f",
-                        "weight": 1.5,
+                        "weight": 1.4,
                         "fillOpacity": 0.11 if transparent_fill else 0.30,
                     },
                     tooltip=folium.GeoJsonTooltip(
@@ -662,17 +749,18 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
 
             shown_houses_cnt = 0
             if show_houses:
-                houses_gj, shown_houses_cnt = select_viewport_houses_geojson(
-                    buildings_df, focus_lat, focus_lon, max_houses_focus, sel_zona
+                houses_gj, shown_houses_cnt, mesh_rad_km = select_viewport_houses_geojson(
+                    buildings_df, anchor_lat, anchor_lon, max_houses_focus, sel_zona
                 )
+                st.session_state["ca_mesh_radius_km"] = mesh_rad_km
                 folium.GeoJson(
                     houses_gj,
                     name="Casas / Edificaciones Individuales",
                     style_function=lambda f: {
                         "fillColor": f["properties"]["fill_hex"],
                         "color": f["properties"]["border_hex"],
-                        "weight": 1.3,
-                        "fillOpacity": 0.54,
+                        "weight": 1.2,
+                        "fillOpacity": 0.52,
                     },
                     tooltip=folium.GeoJsonTooltip(
                         fields=["building_id", "zone_desc", "inec_manzana", "inec_sector", "area_m2", "dist_cs_label"],
@@ -681,9 +769,10 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
                 ).add_to(fmap)
 
             if show_streets:
+                sub_streets_gj = select_viewport_streets_geojson(streets_gj, anchor_lat, anchor_lon, max_streets=350)
                 folium.GeoJson(
-                    streets_gj,
-                    name="Calles y Avenidas de Calderón",
+                    sub_streets_gj,
+                    name="Calles Cercanas",
                     style_function=lambda _: {"color": "#ffffff", "weight": 2.0, "opacity": 0.72},
                     tooltip=folium.GeoJsonTooltip(fields=["name", "dist_cs_m"], aliases=["Calle/Av.:", "Dist. CS 001756 (m):"]),
                 ).add_to(fmap)
@@ -703,10 +792,7 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
                     ).add_to(fmap)
 
             if show_heat:
-                sample_heat = buildings_df[["lat", "lon"]]
-                if len(sample_heat) > 15000:
-                    sample_heat = sample_heat.iloc[::2]
-                HeatMap(sample_heat.to_numpy().tolist(), radius=13, blur=11, max_zoom=15).add_to(fmap)
+                HeatMap(buildings_df[["lat", "lon"]].iloc[::3].to_numpy().tolist(), radius=13, blur=11, max_zoom=15).add_to(fmap)
 
             if show_units:
                 for _, u in units_df.iterrows():
@@ -724,82 +810,113 @@ def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) 
                         tooltip=f"MSP {uc} · {u['nombre']} ({int(u['doses_2025']):,} dosis 2025)",
                     ).add_to(fmap)
 
-            if st.session_state["ca_pinned_point"] is not None:
-                plat, plon = st.session_state["ca_pinned_point"]
-                folium.CircleMarker(
-                    location=[plat, plon],
-                    radius=8.5,
-                    color="#ffffff",
-                    weight=2.5,
+            # Capa dinámica ultraligera (~1 KB): actualiza el pin y el borde de la casa clicada SIN recargar el mapa base ni perder tu zoom
+            fg_sel = folium.FeatureGroup(name="Casa Seleccionada")
+            if inspected_info["roof_coords"] is not None:
+                folium.Polygon(
+                    locations=[[pt[1], pt[0]] for pt in inspected_info["roof_coords"]],
+                    color="#ff006e",
+                    weight=3.2,
                     fill=True,
-                    fill_color="#ff006e",
-                    fill_opacity=1.0,
-                    tooltip="📍 Casa / Domicilio Seleccionado en Calderón",
-                ).add_to(fmap)
+                    fill_color="#ffbe0b",
+                    fill_opacity=0.65,
+                    tooltip=f"🏠 {inspected_info['building_id']} ({inspected_info['area_m2']} m²)",
+                ).add_to(fg_sel)
+            folium.CircleMarker(
+                location=[inspected_info["lat"], inspected_info["lon"]],
+                radius=8.0,
+                color="#ffffff",
+                weight=2.5,
+                fill=True,
+                fill_color="#ff006e",
+                fill_opacity=1.0,
+                tooltip=f"📍 {inspected_info['building_id']}",
+            ).add_to(fg_sel)
 
-            map_event = st_folium(
+            st_folium(
                 fmap,
                 height=580,
-                width=None,
+                use_container_width=True,
                 returned_objects=["last_clicked"],
-                key="calderon_inec_house_level_folium",
+                feature_group_to_add=fg_sel,
+                center=st.session_state["ca_dyn_center"],
+                zoom=st.session_state["ca_dyn_zoom"],
+                on_change=_on_calderon_map_click,
+                key=MAP_KEY_CA,
             )
             st.caption(
-                f"🏠 **Nivel Vivienda INEC activo (Sierra · DPA 170155):** Dibujando **{shown_houses_cnt:,} polígonos de casas individuales** "
-                f"y **{shown_mzn_cnt:,} manzanas INEC** alrededor del punto seleccionado (de `{total_houses:,}` edificaciones en Calderón; "
-                "`Cian = Amanzanado Directo CS Calderón 001756`, `Verde = Amanzanado Red Parroquial`, `Ámbar = Comunas / Rural Disperso 999`). "
-                "**Haz clic en cualquier casa o comuna** para inspeccionar su cédula censal INEC."
+                f"⚡ **Modo Canvas Estable sin parpadeo:** Malla activa de **{shown_houses_cnt:,} casas** y **{shown_mzn_cnt:,} manzanas INEC** "
+                "(puedes hacer zoom libremente con la rueda y hacer clic de casa en casa sin que el mapa se reinicie; si haces clic en un barrio lejano, "
+                "la malla vecinal se desplaza automáticamente hacia allá)."
             )
-
-            if map_event and map_event.get("last_clicked"):
-                clat = float(map_event["last_clicked"]["lat"])
-                clon = float(map_event["last_clicked"]["lng"])
-                if st.session_state["ca_pinned_point"] != (clat, clon):
-                    st.session_state["ca_pinned_point"] = (clat, clon)
-                    st.rerun()
 
     with col_insp:
-        if st.session_state["ca_pinned_point"] is not None:
-            plat, plon = st.session_state["ca_pinned_point"]
-            info = inspect_clicked_house_or_point(plat, plon, gis, cs_lat, cs_lon)
-            st.markdown("#### 🏠 Cédula de Vivienda / Casa INEC")
-            if info["inec_zone"] == "AMANZANADO_CS_CALDERON":
-                st.info(f"**🏙️ {info['zone_label']}**\n\n**ID:** `{info['building_id']}`")
-            elif info["inec_zone"] == "AMANZANADO_RED_PARROQUIAL":
-                st.success(f"**🏘️ {info['zone_label']}**\n\n**ID:** `{info['building_id']}`")
-            else:
-                st.warning(f"**🌿 {info['zone_label']}**\n\n**ID:** `{info['building_id']}`")
+        st.markdown("#### 🏠 Cédula de Vivienda / Casa INEC")
+        if inspected_info["inec_zone"] == "AMANZANADO_CS_CALDERON":
+            st.info(f"**🏙️ {inspected_info['zone_label']}**\n\n**ID:** `{inspected_info['building_id']}`")
+        elif inspected_info["inec_zone"] == "AMANZANADO_RED_PARROQUIAL":
+            st.success(f"**🏘️ {inspected_info['zone_label']}**\n\n**ID:** `{inspected_info['building_id']}`")
+        else:
+            st.warning(f"**🌿 {inspected_info['zone_label']}**\n\n**ID:** `{inspected_info['building_id']}`")
 
-            k1, k2 = st.columns(2)
-            k1.metric("Dist. CS 001756", info["dist_cs_label"])
-            k2.metric("Área Techo", f"{info['area_m2']:.1f} m²" if info["area_m2"] > 0 else "Predio")
+        k1, k2 = st.columns(2)
+        k1.metric("Dist. CS 001756", inspected_info["dist_cs_label"])
+        k2.metric("Área Techo", f"{inspected_info['area_m2']:.1f} m²" if inspected_info["area_m2"] > 0 else "Predio")
 
-            mzn_extra = f" ({info['manzana_houses']} casas)" if info["manzana_houses"] is not None else ""
-            sec_extra = f" ({info['sector_houses']} casas)" if info["sector_houses"] is not None else ""
-            st.markdown(
-                f"- **Parroquia DPA:** `170155` · Calderón (DMQ Quito)\n"
-                f"- **Zona MSP:** {info['zona_nombre']}\n"
-                f"- **Manzana INEC:** `{info['inec_manzana']}`{mzn_extra}\n"
-                f"- **Sector Censal INEC:** `{info['inec_sector']}`{sec_extra}\n"
-                f"- **Referencia Vial:** {info['reference']}\n"
-                f"- **Traslado al CS 001756:** {info['time_label']}\n"
-                f"- **GPS:** `{info['lat']:.6f}, {info['lon']:.6f}`\n"
-                f"- **Acción MSP:** {info['strategy']}"
+        mzn_extra = f" ({inspected_info['manzana_houses']} casas)" if inspected_info["manzana_houses"] is not None else ""
+        sec_extra = f" ({inspected_info['sector_houses']} casas)" if inspected_info["sector_houses"] is not None else ""
+        st.markdown(
+            f"- **Parroquia DPA:** `170155` · Calderón (DMQ Quito)\n"
+            f"- **Zona MSP:** {inspected_info['zona_nombre']}\n"
+            f"- **Manzana INEC:** `{inspected_info['inec_manzana']}`{mzn_extra}\n"
+            f"- **Sector Censal INEC:** `{inspected_info['inec_sector']}`{sec_extra}\n"
+            f"- **Referencia Vial:** {inspected_info['reference']}\n"
+            f"- **Traslado al CS 001756:** {inspected_info['time_label']}\n"
+            f"- **GPS:** `{inspected_info['lat']:.6f}, {inspected_info['lon']:.6f}`\n"
+            f"- **Acción MSP:** {inspected_info['strategy']}"
+        )
+        b1, b2 = st.columns(2)
+        with b1:
+            if st.button("🛰️ Zoom Casa (z=20)", width="stretch"):
+                st.session_state["ca_basemap"] = "Satelital Híbrido + Calles (Ver Cada Casa z=21)"
+                st.session_state["ca_transparent_parish"] = True
+                _fly_to_ca(inspected_info["lat"], inspected_info["lon"], 20, recenter_mesh=False)
+        with b2:
+            st.link_button(
+                "Google Maps ↗",
+                f"https://www.google.com/maps?q={inspected_info['lat']:.6f},{inspected_info['lon']:.6f}",
+                width="stretch",
             )
-            b1, b2 = st.columns(2)
-            with b1:
-                if st.button("🛰️ Zoom Casa (z=20)", width="stretch"):
-                    st.session_state["ca_map_center"] = [info["lat"], info["lon"]]
-                    st.session_state["ca_map_zoom"] = 20
-                    st.session_state["ca_basemap"] = "Satelital Híbrido + Calles (Ver Cada Casa z=21)"
-                    st.session_state["ca_transparent_parish"] = True
-                    st.rerun()
-            with b2:
-                st.link_button(
-                    "Google Maps ↗",
-                    f"https://www.google.com/maps?q={info['lat']:.6f},{info['lon']:.6f}",
-                    width="stretch",
-                )
+        if st.button("🔄 Centrar malla de casas en este punto", width="stretch"):
+            st.session_state["ca_sector_anchor"] = (round(inspected_info["lat"], 4), round(inspected_info["lon"], 4))
+            st.session_state["ca_init_center"] = [inspected_info["lat"], inspected_info["lon"]]
+            st.session_state["ca_init_zoom"] = 18
+            st.session_state["ca_dyn_center"] = None
+            st.session_state["ca_dyn_zoom"] = None
+
+
+def render_geovisualizador_calderon_tab(proc_dir: Path, latest_kpis: pd.Series) -> None:
+    """Renderiza el Geovisualizador Censal INEC (DPA 170155 Calderón, Quito) a nivel de casa 100% en Python."""
+    gis = load_gis_layers(proc_dir)
+    sectores_gj = gis["sectores_gj"]
+    manzanas_gj = gis["manzanas_gj"]
+    buildings_df = gis["buildings_df"]
+    zones_df = gis["zones_df"]
+    barrios_df = gis["barrios_df"]
+
+    total_houses = len(buildings_df)
+    zone_vc = buildings_df["inec_zone"].value_counts()
+    n_cs_main_h = int(zone_vc.get("AMANZANADO_CS_CALDERON", 0))
+    n_red_h = int(zone_vc.get("AMANZANADO_RED_PARROQUIAL", 0))
+    n_disp_h = int(zone_vc.get("RURAL_DISPERSO", 0))
+
+    s1, s2, s3, s4 = st.columns(4)
+    s1.metric("Casas / Edificaciones Reales", f"{total_houses:,}", "Polígonos satelitales 2026 en DPA 170155")
+    s2.metric("Amanzanado CS Calderón 001756", f"{n_cs_main_h:,}", f"+ {n_red_h:,} en red Carapungo/Morán/San Juan")
+    s3.metric("Casas Comunas / Disperso (999)", f"{n_disp_h:,}", f"{100 * n_disp_h / max(1, total_houses):.1f}% rural disperso Sierra")
+    s4.metric("Cartografía Oficial INEC WFS", f"{len(manzanas_gj['features']):,} Manzanas", f"{len(sectores_gj['features'])} Sectores Censales")
+
+    _render_calderon_map_fragment(gis)
 
     cg1, cg2 = st.columns([1.25, 0.95])
     with cg1:
